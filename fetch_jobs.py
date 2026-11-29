@@ -848,6 +848,7 @@ def fetch_himalayas():
     Links use the posting's applicationLink unchanged, per their API terms.
     """
     out, seen = [], set()
+    failed_pages = 0
     dropped = {"title": [], "location": []}
     from urllib.parse import quote_plus
     floor = datetime.now(timezone.utc).timestamp() - HIMALAYAS_DAYS * 86400
@@ -856,10 +857,17 @@ def fetch_himalayas():
         for page in range(1, HIMALAYAS_MAX_PAGES + 1):
             url = (f"https://himalayas.app/jobs/api/search?q={query}"
                    f"&country=US&sort=recent&page={page}")
-            try:
-                jobs = get_json(url).get("jobs", [])
-            except Exception as e:
-                print(f"Himalayas {query} page {page} failed: {e}", file=sys.stderr)
+            jobs = None
+            for attempt in range(1, 4):  # retry: a throttled page is not the end
+                try:
+                    jobs = get_json(url).get("jobs", [])
+                    break
+                except Exception as e:
+                    print(f"Himalayas {query} page {page} attempt {attempt} "
+                          f"failed: {e}", file=sys.stderr)
+                    time.sleep(3 * attempt)
+            if jobs is None:
+                failed_pages += 1
                 break
             for r in jobs:
                 jid = str(r.get("guid") or r.get("applicationLink") or "")
@@ -899,7 +907,7 @@ def fetch_himalayas():
     # Shows up in the Actions log so a missing job can be traced to its filter.
     print(f"Himalayas: {len(seen)} seen, {len(dropped['title'])} dropped on title, "
           f"{len(dropped['location'])} on location, {len(out) - len(kept)} in normalize, "
-          f"{len(kept)} kept")
+          f"{len(kept)} kept, {failed_pages} searches cut short by errors")
     for why, rows in dropped.items():
         for t in rows[:60]:
             print(f"  Himalayas dropped ({why}): {t}")
@@ -1225,7 +1233,7 @@ def fetch_adzuna():
 # page of results), so a role scrolls off them within days even though it is
 # still open. Keep what we saw earlier for CARRY_DAYS after it last appeared.
 CARRY_SOURCES = {"We Work Remotely", "Dribbble", "Remote OK", "Jobicy",
-                 "Coroflot", "Adzuna"}
+                 "Coroflot", "Adzuna", "Himalayas"}
 CARRY_DAYS = 21
 
 
@@ -1281,6 +1289,15 @@ def main():
             elif name == "Company boards":
                 got = [j for j in got if ATS_TITLE_RE.search(j["title"])
                        and not ATS_SKIP_RE.search(j["title"])]
+        # A source that suddenly returns under half of what it had last time
+        # was most likely throttled or half-loaded: keep the earlier postings.
+        old_n = sum(1 for j in prev_jobs.values() if j["source"] == name)
+        if old_n >= 20 and len(got) < old_n * 0.5:
+            print(f"{name}: only {len(got)} vs {old_n} last run, "
+                  f"merging in the previous postings", file=sys.stderr)
+            have = {j["id"] for j in got}
+            got = got + [j for j in prev_jobs.values()
+                         if j["source"] == name and j["id"] not in have]
         got = [j for j in got if title_ok(name, j["title"])]
         counts[name] = len(got)
         for j in got:
