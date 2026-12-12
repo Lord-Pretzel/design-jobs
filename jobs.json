@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12T17:59:29+00:00",
+ "updated": "2026-12-12T23:53:42+00:00",
  "counts": {
   "Aquent": 64,
   "Company boards": 177,
   "Coroflot": 16,
-  "We Work Remotely": 28,
+  "We Work Remotely": 30,
   "Dribbble": 33,
   "Remote OK": 1,
   "Jobicy": 50,
-  "Himalayas": 941
+  "Himalayas": 942
  },
  "jobs": [
   {
@@ -2946,13 +2946,13 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Company boards:brex:8782440002",
+   "id": "Company boards:brex:8782450002",
    "source": "Company boards",
    "title": "Senior Brand Designer",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8782440002?gh_jid=8782440002",
-   "city": "New York",
-   "state": "NY",
+   "url": "https://www.brex.com/careers/8782450002?gh_jid=8782450002",
+   "city": "San Francisco",
+   "state": "CA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -2973,13 +2973,13 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Company boards:brex:8782450002",
+   "id": "Company boards:brex:8782440002",
    "source": "Company boards",
    "title": "Senior Brand Designer",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8782450002?gh_jid=8782450002",
-   "city": "San Francisco",
-   "state": "CA",
+   "url": "https://www.brex.com/careers/8782440002?gh_jid=8782440002",
+   "city": "New York",
+   "state": "NY",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -3106,13 +3106,13 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Company boards:brex:8777949002",
+   "id": "Company boards:brex:8777938002",
    "source": "Company boards",
    "title": "Staff Product Designer",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8777949002?gh_jid=8777949002",
-   "city": "San Francisco",
-   "state": "CA",
+   "url": "https://www.brex.com/careers/8777938002?gh_jid=8777938002",
+   "city": "New York",
+   "state": "NY",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -3156,13 +3156,13 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Company boards:brex:8777938002",
+   "id": "Company boards:brex:8777949002",
    "source": "Company boards",
    "title": "Staff Product Designer",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8777938002?gh_jid=8777938002",
-   "city": "New York",
-   "state": "NY",
+   "url": "https://www.brex.com/careers/8777949002?gh_jid=8777949002",
+   "city": "San Francisco",
+   "state": "CA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -4207,14 +4207,14 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Company boards:dropbox:8404838",
+   "id": "Company boards:dropbox:8404841",
    "source": "Company boards",
    "title": "Product Designer",
    "company": "Dropbox",
-   "url": "https://jobs.dropbox.com/listing/8404838?gh_jid=8404838",
+   "url": "https://jobs.dropbox.com/listing/8404841?gh_jid=8404841",
    "city": "",
    "state": "",
-   "country": "",
+   "country": "Canada",
    "workplace": "remote",
    "type": "Unknown",
    "industry": "Technology & Software",
@@ -4225,7 +4225,7 @@
    "tags": [
     "Prototyping"
    ],
-   "description": "Role Description This past year, Dropbox took a major step in its evolution from file storage to action. We launched a new experience that brings AI-powered action directly to the files and context people already have\u2014helping them move from finding and understanding information to getting work done. As a Lead Product Designer on Smarter Dropbox, you\u2019ll help define what comes next. You\u2019ll set a compelling design vision and lead strategic initiatives that turn customer needs into thoughtful, intuitive experiences across platforms. You will deliver high-quality designs that meet a range of customer needs: people using AI for the first time alongside people deeply familiar with AI paradigms. This is an opportunity to shape both the product and the team: raising the bar for craft and storytelling, exploring AI-first ways of working, and helping others do their best work. Ultimately, your work will help make Dropbox a trusted place where customers can put their content to work and turn it into meaningful outcomes. Responsibilities Define the right problems: Identify opportunities to meaningfully improve how customers work and drive business growth. Turn broad, ambiguous challenges into clear problems and a focused direction for multiple teams. Lead from concept to launch: Own strategic design projects from early exploration through delivery. Build support for bold ideas grounded in customer needs, and guide the team toward solutions that make a meaningful difference. Deliver exceptional designs: Create thoughtful, polished, easy-to-use experiences that make complex workflows feel \u2026  people collaborate across time zones and organizational boundaries. Durable Skills AI fluency means using these tools to amplify human judgment, not replace it. We believe people with these skills will thrive as work and technology continue to evolve: Awareness: U nderstand yourself and others . Judgment: E valuat e information and mak e decisions in complex situations . Adaptability: L earn, adjust, and stay effective through change . Connection: C ommunicat e , collaborat e , and build trust . To learn more about why these skills matter and what the data shows about thriving through change, read this blog post from our Chief People Officer, Melanie Rosenwasser. Compensation US Zone 1 This role is not available in Zone 1 US Zone 2 $182,500 \u2014 $246,900 USD US Zone 3 $162,200 \u2014 $219,400 USD",
+   "description": "Role Description This past year, Dropbox took a major step in its evolution from file storage to action. We launched a new experience that brings AI-powered action directly to the files and context people already have\u2014helping them move from finding and understanding information to getting work done. As a Lead Product Designer on Smarter Dropbox, you\u2019ll help define what comes next. You\u2019ll set a compelling design vision and lead strategic initiatives that turn customer needs into thoughtful, intuitive experiences across platforms. You will deliver high-quality designs that meet a range of customer needs: people using AI for the first time alongside people deeply familiar with AI paradigms. This is an opportunity to shape both the product and the team: raising the bar for craft and storytelling, exploring AI-first ways of working, and helping others do their best work. Ultimately, your work will help make Dropbox a trusted place where customers can put their content to work and turn it into meaningful outcomes. Responsibilities Define the right problems: Identify opportunities to meaningfully improve how customers work and drive business growth. Turn broad, ambiguous challenges into clear problems and a focused direction for multiple teams. Lead from concept to launch: Own strategic design projects from early exploration through delivery. Build support for bold ideas grounded in customer needs, and guide the team toward solutions that make a meaningful difference. Deliver exceptional designs: Create thoughtful, polished, easy-to-use experiences that make complex workflows feel \u2026 Experience leading design projects on remote or distributed teams, helping people collaborate across time zones and organizational boundaries. Durable Skills AI fluency means using these tools to amplify human judgment, not replace it. We believe people with these skills will thrive as work and technology continue to evolve: Awareness: U nderstand yourself and others . Judgment: E valuat e information and mak e decisions in complex situations . Adaptability: L earn, adjust, and stay effective through change . Connection: C ommunicat e , collaborat e , and build trust . To learn more about why these skills matter and what the data shows about thriving through change, read this blog post from our Chief People Officer, Melanie Rosenwasser. Compensation Canada Pay Range $160,700 \u2014 $217,300 CAD",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12"
   },
@@ -4305,14 +4305,14 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Company boards:samsara:8358687",
+   "id": "Company boards:samsara:8358689",
    "source": "Company boards",
    "title": "Lead Product Designer",
    "company": "Samsara",
-   "url": "https://www.samsara.com/company/careers/roles/8358687?gh_jid=8358687",
+   "url": "https://www.samsara.com/company/careers/roles/8358689?gh_jid=8358689",
    "city": "",
    "state": "",
-   "country": "",
+   "country": "Canada",
    "workplace": "remote",
    "type": "Unknown",
    "industry": "Technology & Software",
@@ -4822,6 +4822,32 @@
    "last_seen": "2026-12-12"
   },
   {
+   "id": "Company boards:twitch:8792309002",
+   "source": "Company boards",
+   "title": "Director, Head of Creative",
+   "company": "Twitch",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792309002",
+   "city": "San Francisco",
+   "state": "CA",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Gaming",
+   "posted": "2026-09-09",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Branding",
+    "Presentations",
+    "E-commerce"
+   ],
+   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-12"
+  },
+  {
    "id": "Company boards:twitch:8792843002",
    "source": "Company boards",
    "title": "Director, Head of Creative",
@@ -4855,32 +4881,6 @@
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8792844002",
    "city": "Seattle",
    "state": "WA",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Gaming",
-   "posted": "2026-09-09",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Branding",
-    "Presentations",
-    "E-commerce"
-   ],
-   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "id": "Company boards:twitch:8792309002",
-   "source": "Company boards",
-   "title": "Director, Head of Creative",
-   "company": "Twitch",
-   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792309002",
-   "city": "San Francisco",
-   "state": "CA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -5506,16 +5506,16 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Company boards:instacart:8394152",
+   "id": "Company boards:instacart:8394157",
    "source": "Company boards",
    "title": "Senior Product Designer II - Commerce & Retailer Platform",
    "company": "Instacart",
-   "url": "https://instacart.careers/job/?gh_jid=8394152",
+   "url": "https://instacart.careers/job/?gh_jid=8394157",
    "city": "",
    "state": "",
-   "country": "",
+   "country": "Canada",
    "workplace": "remote",
-   "type": "Unknown",
+   "type": "Full-time",
    "industry": "Retail & E-commerce",
    "posted": "2026-11-16",
    "pay": "",
@@ -5528,7 +5528,7 @@
     "Accessibility",
     "Branding"
    ],
-   "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we\u2019re building the team to help push our shopping cart forward. If you\u2019re ready to do the best work of your life, come join our table. Instacart is a Flex First team There\u2019s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work\u2014whether it\u2019s from home, an office, or your favorite coffee shop\u2014while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Overview Every day, millions of people use Instacart to get the essentials they need, and along the way they discover new ways to save and earn rewards. Our payments, loyalty, offers and retailer storefront teams power those moments, with a mission to make affordability and financial ease accessible to all through experiences that feel seamless and rewarding. Instacart powers grocery shopping in two ways: the Instacart marketplace, where customers shop across many retailer \u2026 highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here . Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please rea d more about our benefits offerings here . For US based candidates, the base pay ranges for a successful candidate are listed below. CA, NY, CT, NJ $203,000 \u2014 $214,000 USD WA $194,000 \u2014 $205,000 USD OR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI $185,000 \u2014 $195,000 USD All other states $169,000 \u2014 $178,500 USD",
+   "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we\u2019re building the team to help push our shopping cart forward. If you\u2019re ready to do the best work of your life, come join our table. Instacart is a Flex First team There\u2019s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work\u2014whether it\u2019s from home, an office, or your favorite coffee shop\u2014while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Overview Every day, millions of people use Instacart to get the essentials they need, and along the way they discover new ways to save and earn rewards. Our payments, loyalty, offers and retailer storefront teams power those moments, with a mission to make affordability and financial ease accessible to all through experiences that feel seamless and rewarding. Instacart powers grocery shopping in two ways: the Instacart marketplace, where customers shop across many retailer \u2026 ship workflows. #LI-remote Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here . Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia. Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings here . For Canadian based candidates, the base pay ranges for a successful candidate are listed below. CAN $171,000 \u2014 $180,500 CAD",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12"
   },
@@ -6584,6 +6584,56 @@
    ],
    "description": "Headquarters: Remote URL: https://seatgeek.com/ What you\u2019ll do Deeply understand the needs, motivations, and behaviors of fans, sellers, teams, and artists Set direction by creating clear and impactful strategies while also sweating the details through execution and launch Balance speed and quality with a focus on driving impact through both optimizations and 0-1 product development Demonstrate outstanding design skills and a passion for experimentation, data, and systems thinking Collaboratively improve our component systems to ensure consistent, high quality experiences What you have 4+ years of experience Excellent craftsmanship An understanding of the technical and logistical obstacles that create friction during live experiences The mindset of a challenge, changemaker, and innovator 4+ hours of overlap with a 9:30am-5:30pm East Coast workday A passion for live experiences Perks Equity stake Discretionary annual bonus Flexible work environment, allowing you to work as many days a week in the office as you\u2019d like or 100% remotely A WFH stipend to support your home office setup Unlimited PTO Up to 16 weeks of fully-paid family leave 401(k) matching Student loan matching program Health, vision, dental, and life insurance Up to $25k towards family building, reproductive health services and Gender-affirming care $500 per year for wellness expenses Subscriptions to Headspace (meditation), Headspace Care (therapy), and One Medical $360 per quarter to spend on tickets to live events Annual subscription to Spotify, Apple Music, or Amazon music To apply: https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
    "first_seen": "",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth",
+   "source": "We Work Remotely",
+   "title": "Product Designer, Growth",
+   "company": "Anthropic",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Technology & Software",
+   "posted": "2026-12-12",
+   "pay": "$305,000 \u2014 $460,000 USD",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Prototyping",
+    "Email",
+    "Presentations"
+   ],
+   "description": "Headquarters: New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Growth at Anthropic is about helping people discover what Claude can do and make it part of how they work, from someone's first session to an entire company rolling out Claude. We're a small design team working across all of Anthropic's products, on problems that often don't have established playbooks, because the products and the capabilities behind them change so quickly. We drive growth by making the product itself better, favoring foundational changes and new product experiences over small optimizations. Our focus spans whatever most limits Anthropic's growth, and priorities can shift quickly. As a senior Product Designer on Growth, you'll own how Claude grows with people who use it for their everyday work. You'll dig into why some people make Claude a habit and others don't, find the real bottlenecks, and lead the product changes that move them. You'll set the vision for this area, partner closely with product, engineering, and data science, and raise the quality bar for the designers around you. We're looking for designers who thrive in ambiguity and pair sharp diagnostic judgment with exceptional craft. You f \u2026 his research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences. Come work with us! Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: Learn about our policy for using AI in our application process. To apply: https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking",
+   "source": "We Work Remotely",
+   "title": "Senior Product Designer - Personal Banking",
+   "company": "Mercury",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Finance & Insurance",
+   "posted": "2026-12-12",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Branding"
+   ],
+   "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1883, Warren Johnson patented the first electric room thermostat \u2014 a small dial that could sense a room's temperature and adjust the furnace to match it. Before that, keeping a building warm meant someone shoveling coal by hand, checking a thermometer, and guessing. The thermostat didn't just make heating more efficient; it made it invisible. People no longer managed their own comfort by hand; the system quietly did it for them, adjusting to match their lives instead of the other way around. We think personal finance deserves the same shift. Most banking still asks people to manage it by hand \u2014 watching balances, remembering subscriptions, deciding where every dollar should sit. A side project, a growing family, a first rental, a goal years out \u2014 each has its own rhythm, and money should shape itself around that rhythm, not the other way around. The people we design Personal Banking for are ambitious \u2014 founders, builders, people shaping a financial life that doesn't look like anyone else's. We're looking for a Senior Product Designer to help build that future with us. *Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC. What you'll do: Own Personal Banking's core experiences Rethink what personal finance can look like as technology and customer needs evolve, rather than defaulting to how banking has always worked Own design across PB's core experiences, agentic banking features, a \u2026 about a role. #LI-KS2 Total Rewards The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits. Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate\u2019s experience, expertise, geographic location, and internal pay equity relative to peers. Our target new hire base salary ranges for this role are the following : US employees (any location): $189,000 \u2014 $236,200 USD Canadian employees (any location): $178,600 \u2014 $223,200 CAD To apply: https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "first_seen": "2026-12-12",
    "last_seen": "2026-12-12"
   },
   {
@@ -7984,7 +8034,7 @@
     "Email",
     "E-commerce"
    ],
-   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ice - Employment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RMTMuODMuMjE3LjU0 when applying to show you read the job post completely (#RMTMuODMuMjE3LjU0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ployment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RNTcuMTU0LjIyMC4zNQ== when applying to show you read the job post completely (#RNTcuMTU0LjIyMC4zNQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-12"
   },
@@ -8230,33 +8280,6 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Jobicy:154773",
-   "source": "Jobicy",
-   "title": "Senior Product Designer, Design Systems",
-   "company": "DuckDuckGo",
-   "url": "https://jobicy.com/jobs/154773-senior-product-designer-design-systems",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-12-08",
-   "pay": "USD 178,500-178,500 / yearly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Design systems",
-    "Figma",
-    "Prototyping",
-    "Accessibility",
-    "Email"
-   ],
-   "description": "Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 300+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, annual revenue now exceeds $100m USD and millions use our browser on on Mac , Windows , iOS , and Android , our search engine , and the DuckDuckGo subscription . We also offer private, useful, and optional AI, including Duck.ai , which lets you chat privately with ChatGPT, Claude, and other AIs, all in one place. Our culture of trust, inclusivity, and empowered project management underpins everything we do, where each team member takes full ownership of their projects, from scoping and execution to postmortem. If you're seeking end-to-end ownership of your work, you've come to the right place! Your Team and Role As a Senior Product Designer, Design Systems you'll be the first of its kind at DuckDuckGo. You'll take ownership of our design system at a pivotal moment, with a chance to define both a role and a roadmap from the ground up \u2014 helping build the process, not just step into one. You'll audit our existing system, lead projects that move it forward across platforms and products like Duck.ai and Search, as well as shape how we manage and scale it as we grow. Applying your hands-on design skills, you will autonomously lead highly impactful projects that scale across millions of users, and collaborate with team members at all levels to pioneer new solutions as we build out the privacy layer for the internet. From ideation to execution, you'll assess vague problems, propose high-impact sol \u2026  Oversight and Accountability: The AI technology is designed to support our hiring team by providing insights and summaries of applications and evaluations of test projects against scoring rubrics. All final evaluations and hiring decisions, however, will be made by our hiring team, who will consider the AI's input alongside other factors. Transparency: We believe in transparency regarding our hiring practices. If you have any questions about how AI is used in our recruitment process, please feel free to reach out to us. By submitting your application, you acknowledge and consent to the use of AI technology in our review process. If you would like to request an alternative selection process, please contact us as at careers@duckduckgo.com . Thank you for your interest in joining DuckDuckGo!",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12"
-  },
-  {
    "id": "Jobicy:167869",
    "source": "Jobicy",
    "title": "Senior Creative Associate",
@@ -8380,6 +8403,33 @@
    ],
    "description": "About Us SharkNinja is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively impact people\u2019s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven track record of bringing disruptive innovation to market and developing one consumer product after another has allowed SharkNinja to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than 4,100 associates, the company\u2019s products are sold at key retailers, online and offline, and through distributors around the world. AI at SharkNinja At SharkNinja, we\u2019re building an AI-native culture. We\u2019re not waiting for the future; we\u2019re creating it. Our people are expected to experiment boldly, adopt new tools, and continuously raise what\u2019s possible to create meaningful impact for our consumers. If you believe the best way to do your job hasn\u2019t been invented yet, you\u2019ll fit right in. In the role of Marketing Specialist, Amazon US , you will be at the center of elevating SharkNinja\u2019s Amazon marketing efforts to the next level. We are focused on innovating this space to create a competitive advantage for our business and you will be at the center of this exciting journey. The role will be responsible for supporting the development and delivery of integrated media campaigns that create brand awareness, drive consumer engagement, and maximize commercial impact within the US business unit. You will have a strong understanding of  \u2026 ary SharkNinja Candidate Privacy Notice For candidates based in all regions , please refer to this Candidate Privacy Notice . For candidates based in China , please refer to this Candidate Privacy Notice . For candidates based in Vietnam , please refer to this Candidate Privacy Notice . We do not discriminate on the basis of race, religion, color, national origin, sex, gender, gender expression, sexual orientation, age, marital status, veteran status, disability, or any other class protected by legislation, and local law. SharkNinja will consider reasonable accommodations consistent with legislation, and local law. If you require a reasonable accommodation to participate in the job application or interview process, please contact SharkNinja People & Culture at accommodations@sharkninja.com",
    "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "Jobicy:154773",
+   "source": "Jobicy",
+   "title": "Senior Product Designer, Design Systems",
+   "company": "DuckDuckGo",
+   "url": "https://jobicy.com/jobs/154773-senior-product-designer-design-systems",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-08",
+   "pay": "USD 178,500-178,500 / yearly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Design systems",
+    "Figma",
+    "Prototyping",
+    "Accessibility",
+    "Email"
+   ],
+   "description": "Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 300+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, annual revenue now exceeds $100m USD and millions use our browser on on Mac , Windows , iOS , and Android , our search engine , and the DuckDuckGo subscription . We also offer private, useful, and optional AI, including Duck.ai , which lets you chat privately with ChatGPT, Claude, and other AIs, all in one place. Our culture of trust, inclusivity, and empowered project management underpins everything we do, where each team member takes full ownership of their projects, from scoping and execution to postmortem. If you're seeking end-to-end ownership of your work, you've come to the right place! Your Team and Role As a Senior Product Designer, Design Systems you'll be the first of its kind at DuckDuckGo. You'll take ownership of our design system at a pivotal moment, with a chance to define both a role and a roadmap from the ground up \u2014 helping build the process, not just step into one. You'll audit our existing system, lead projects that move it forward across platforms and products like Duck.ai and Search, as well as shape how we manage and scale it as we grow. Applying your hands-on design skills, you will autonomously lead highly impactful projects that scale across millions of users, and collaborate with team members at all levels to pioneer new solutions as we build out the privacy layer for the internet. From ideation to execution, you'll assess vague problems, propose high-impact sol \u2026  Oversight and Accountability: The AI technology is designed to support our hiring team by providing insights and summaries of applications and evaluations of test projects against scoring rubrics. All final evaluations and hiring decisions, however, will be made by our hiring team, who will consider the AI's input alongside other factors. Transparency: We believe in transparency regarding our hiring practices. If you have any questions about how AI is used in our recruitment process, please feel free to reach out to us. By submitting your application, you acknowledge and consent to the use of AI technology in our review process. If you would like to request an alternative selection process, please contact us as at careers@duckduckgo.com . Thank you for your interest in joining DuckDuckGo!",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-12"
   },
   {
@@ -13139,7 +13189,7 @@
    "workplace": "remote",
    "type": "Contract",
    "industry": "Not stated",
-   "posted": "2026-11-19",
+   "posted": "2026-12-12",
    "pay": "",
    "start": "",
    "duration": "",
@@ -14975,6 +15025,32 @@
    "last_seen": "2026-12-12"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/schoolai/jobs/principal-product-designer",
+   "source": "Himalayas",
+   "title": "Principal Product Designer",
+   "company": "SchoolAI",
+   "url": "https://himalayas.app/companies/schoolai/jobs/principal-product-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-12",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Prototyping",
+    "Design systems",
+    "Accessibility",
+    "Branding"
+   ],
+   "description": "About SchoolAI SchoolAI is a K-12 AI platform used by teachers and students every day. We help teachers see what each student needs and give students support that fits them. We're a small, fast team that ships often and builds with AI at every step. Values We want everyone at SchoolAI to make a competitive wage, have fun, and do good. As we build out the team, we optimize for, and invest in, great people who: \ud83e\ude84 Make Magic: You're making magic when you dream big, sweat the details, make the complex look elegant, and the final result is one that puts a smile on everyone's face. People are drawn to working with you and your work. \u2600\ufe0f Rise to the Moment: You're rising to the moment when you show up, answer the call, make the extra effort, and appreciate the fact that we are working with the coolest technology, in the biggest space it\u2019ll impact, and we\u2019re in pole position. \ud83d\udd17 Connect the Dots: You've done the work to prioritize, understand, and tie your work to your team, to students, and to the people who support them. You're driving tangible outcomes and can connect your work to meaningful, tangible business results and goals. You're connecting the dots when you've thought deeply and have a throughline narrative for your work. \ud83d\ude80 Make High Leverage Bets: Always consider the board in front of you \u2013 using data, instinct, honed expertise, and user problems to pick the best move and maximize the impact of every resource. When the moment is right \u2013 go all in. \u27a1\ufe0f Simplify and Go: Cut through the noise. Focus on what\u2019s essential and act with urgency. Speed is your ally, simplicity your  \u2026 m, plus learning science basics (scaffolding, formative assessment). Building and running a design system. Accessibility rules for ed-tech. Student privacy and state AI rules that shape the product (parent consent, grade limits). AI-assisted design and prototyping tools. You use them daily. Background 7+ years of product design experiencewith shipped work on complex, data-heavy products. A portfolio that shows both fast prototyping and polished, shipped work. Has managed or formally mentored at least one designer. Nice to have Experience in ed-tech or K-12. Former teacher or close work with teachers. Can build front-end prototypes in code. What this role is not (yet) Not the owner of all marketing design. You partner with marketing on brand, you don't run it. Originally posted on Himalayas",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/ethos/jobs/staff-designer-consumer-channel-growth",
    "source": "Himalayas",
    "title": "Staff Designer, Consumer Channel Growth",
@@ -14996,30 +15072,6 @@
     "Email"
    ],
    "description": "About Ethos Ethos (Nasdaq: $LIFE) is a leading life insurance technology company on a mission to protect families by democratizing access to life insurance and empowering agents at scale. With its robust three-sided technology platform, Ethos is transforming the life insurance experience for consumers, agents, and carriers alike. Ethos offers instant, accessible products and a seamless online process that requires no medical exams and just a few health questions; it eliminates traditional barriers, making it easier than ever for everyone to protect their families. Ethos is redefining how life insurance is bought, sold, and underwritten. Design at Ethos Design at Ethos plays an instrumental role in shaping every aspect of the product. We work across the organization to develop novel solutions to large, interesting challenges, and build world class products that create real value for real people. You will experiment, invent, and occasionally fail but most importantly, you will make and impact and grow in your craft. About the Role We\u2019re looking for a seasoned designer to help us evolve our Ethos growth experiences. As part of a team, you\u2019ll help set the bar for quality and impact for the team. You\u2019ll work across a variety of products and experiences, including: Landing pages, home pages, and unique experiences that drive growth for channels including social media, affiliates and search engines creating compelling designs that bridge the gap between marketing and product Setting up and designing within thematic frameworks for fast and deliberate improvement test that optimize  \u2026 national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. Pursuant to the SF Fair Chance Ordinance, we will consider employment for qualified applicants with arrests and conviction records. To learn more about what information we collect and how it may be used, please refer to our California Candidate Privacy Notice. Recruitment Notice: Please be aware of recruitment scams. All legitimate communication from our team will only come from email addresses ending in @ethos.com or @getethos.com. We will never ask for payment, banking details, or sensitive personal information during the hiring process. If you are contacted by someone claiming to represent us from a different email address, please treat it as fraudulent. Originally posted on Himalayas",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/mercury/jobs/senior-product-designer-personal-banking",
-   "source": "Himalayas",
-   "title": "Senior Product Designer - Personal Banking",
-   "company": "Mercury",
-   "url": "https://himalayas.app/companies/mercury/jobs/senior-product-designer-personal-banking?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Finance & Insurance",
-   "posted": "2026-12-12",
-   "pay": "USD 189,000-236,200 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Branding"
-   ],
-   "description": "In 1883, Warren Johnson patented the first electric room thermostat \u2014 a small dial that could sense a room's temperature and adjust the furnace to match it. Before that, keeping a building warm meant someone shoveling coal by hand, checking a thermometer, and guessing. The thermostat didn't just make heating more efficient; it made it invisible. People no longer managed their own comfort by hand; the system quietly did it for them, adjusting to match their lives instead of the other way around. We think personal finance deserves the same shift. Most banking still asks people to manage it by hand \u2014 watching balances, remembering subscriptions, deciding where every dollar should sit. A side project, a growing family, a first rental, a goal years out \u2014 each has its own rhythm, and money should shape itself around that rhythm, not the other way around. The people we design Personal Banking for are ambitious \u2014 founders, builders, people shaping a financial life that doesn't look like anyone else's. We're looking for a Senior Product Designer to help build that future with us. * Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC. What you'll do: Own Personal Banking's core experiences Rethink what personal finance can look like as technology and customer needs evolve, rather than defaulting to how banking has always worked Own design across PB's core experiences, agentic banking features, and new value creation \u2014 conceiving and shipping each end to end, and owning the strategy behind that  \u2026 icants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role. Total Rewards The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits. Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate\u2019s experience, expertise, geographic location, and internal pay equity relative to peers. Our target new hire base salary ranges for this role are the following : US employees (any location): $189,000\u2014$236,200 USD Canadian employees (any location): $178,600\u2014$223,200 CAD Originally posted on Himalayas",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12"
   },
@@ -18250,31 +18302,6 @@
    ],
    "description": "The Keep is building the main street of tabletop gaming and we want your help! The Designer shapes how The Keep looks and feels. The Keep is where tabletop players find games, run their home tables, and get through a convention weekend without losing track of anything, and understanding how people actually move through those moments is key to the work. This engagement covers the product end-to-end, plus the design system that holds it together. Responsibilities 01 | Product Design Design the product end-to-end, from rough idea to finished screen. End-to-end: design from flows and wireframes through finished screens. Events and coordination: design registration, scheduling, ticketing, and day-of tools. Layouts: design the screens and how they are laid out. 02 | Design System Keep the product coherent as it grows. The system: build it and maintain it. Consistency: keep it visually consistent as more of it ships. Mobile: make the mobile version as good as the desktop one. 03 | The Details The parts nobody demos are the parts people live in. The unglamorous states: empty, loading, error. Design the ones nobody thinks about. Speed: turn rough ideas into something we can look at. Experiences: Required Every item below is a screen. Craft: strong design craft and a good eye. Evidence: a portfolio of shipped work. Detail: meticulous, and it shows in the corners. Tabletop: familiarity with TTRPGs, because you game. Working style: comfort working directly with the CEO and the CTO. Also a Plus Convention attendance. If you go to gaming conventions, it shows in the work. The engagement  \u2026 own hours. Where: remote, with a preference for the Twin Cities so we can work together in person now and then. Other clients: you are free to work with them, including in tabletop, subject to confidentiality. The Keep is an equal opportunity employer. We do not discriminate based on race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status, or any other status protected by applicable law, and we hold to the same standard in how we select and work with contractors. If you need an accommodation to take part in the selection process, tell us and we will work with you. This posting is not an offer and does not create a contract. Any engagement is independent contract work, governed by a signed statement of work. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/emcd/jobs/design-lead",
-   "source": "Himalayas",
-   "title": "Design Lead",
-   "company": "EMCD",
-   "url": "https://himalayas.app/companies/emcd/jobs/design-lead?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-28",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Design systems",
-    "Web"
-   ],
-   "description": "EMCD is a global digital assets ecosystem building products across mining, fintech, and crypto infrastructure. We are looking for a Product Design Lead to own design across our Mining business unit, including Mining Pool, Monitoring, Firmware, regional products, and upcoming mining solutions. This is a playing lead role: you will manage a design function while remaining hands-on with product design and key visual work. Responsibilities Own product design across web and mobile products within BU Mining Create consistent UX patterns, navigation, cross-product journeys, and upsell flows Stay hands-on with UX/UI design while leading and reviewing the work of other designers Plan team workload, prioritize incoming requests, and coordinate shared design resources Own design quality from early concepts through development and release Develop and maintain the design system, keeping Figma aligned with production Improve design processes, task intake, handoff standards, and collaboration with Product and Engineering Define common design principles across key product scenarios such as payouts, monitoring, notifications, and account management Oversee key marketing design deliverables, including landing pages, CRM, event, and SMM materials Work with Product on experiments and use product data to improve customer journeys Introduce AI-assisted workflows where they can improve design speed and quality Requirements Experience leading product design across several live digital products Strong hands-on UX/UI skills across both web and mobile Experience designing complex products with multip \u2026 ng of product metrics, analytics, and experimentation Practical experience using AI tools in design workflows Russian and English at B2 level or higher Nice to Have Experience in crypto, mining, fintech, or B2B SaaS Experience building or migrating a design system, including Storybook or similar tools Experience with localization, multi-region products, or white-label solutions Experience with usability testing and product analytics What We Offer Fully remote work from anywhere in the world Flexible working hours focused on results 20 paid vacation days + 12 additional bonus days 100% paid sick leave Paid English lessons Support for courses, certifications, and professional development Significant ownership and influence over the design function within Mining Originally posted on Himalayas",
-   "first_seen": "2026-11-28",
    "last_seen": "2026-12-12"
   },
   {
@@ -22128,33 +22155,6 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/taxwell/jobs/senior-product-designer",
-   "source": "Himalayas",
-   "title": "Senior Product Designer",
-   "company": "Taxwell",
-   "url": "https://himalayas.app/companies/taxwell/jobs/senior-product-designer?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-10-13",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Prototyping",
-    "Branding",
-    "Presentations",
-    "Web"
-   ],
-   "description": "Taxwell helps everyday Americans get every tax advantage they deserve by finding credits and deductions they never even knew existed. Our tax preparation software offers easy guidance and ensures your maximum tax refund. We strive to build a team of like-minded experts in both tax and technology who align with our brand purpose, are advocates for our customers and have a fresh, non-traditional approach to the tax industry. Position Summary Taxwell is looking to hire a Senior Product Designer to join our mission of making it affordable and easy for individuals and businesses to digitally file their taxes. This individual will apply design principles and methodologies to elevate our experience, championing AI-native thinking across the product organization. They will collaborate closely with product management and development teams to build industry-leading experiences that achieve business objectives and elevate customer outcomes. For this role, we expect a level of AI fluency that shows clear evidence that AI is changing the role and improving outcomes. What You\u2019ll Do Design Excellence & Craft Create user experiences and interfaces for product prototypes in keeping with industry standards and best practices Translate user needs and business requirements into compelling experiences across web, mobile, and AI-driven touchpoints Create user journeys, user flows, wireframes, and interactive prototypes across multiple devices and interfaces Create low- and high-fidelity prototypes to communicate design intent, using AI-assisted tools to rapidly explore and iterate on concepts AI \u2026 ive, open, and inclusive atmosphere and a team that values your contributions. Taxwell is committed to providing an environment of mutual respect where equal employment opportunities are available to all applicants without regard to race, color, religion, sex, national origin, age, disability, marital status, sexual orientation, gender identity, veteran status, and any other status protected under applicable law. Taxwell considers information gathered in the hiring process, including information on this application, confidential, and only shares it on a need-to-know basis or as required by law. If you need assistance or accommodation due to a disability, you may contact us at or by calling 828-349-5887 to speak with a member of the HR Talent Acquisition team. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce",
    "source": "Himalayas",
    "title": "Product Designer, Mobile Commerce",
@@ -23771,29 +23771,6 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/teecom/jobs/designer-ii",
-   "source": "Himalayas",
-   "title": "Designer II",
-   "company": "TEECOM",
-   "url": "https://himalayas.app/companies/teecom/jobs/designer-ii?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-13",
-   "pay": "USD 85,000-110,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Accessibility"
-   ],
-   "description": "About the Position The Designer II is an entry-level contributor focused on strengthening discipline knowledge, advancing modeling capability, and taking greater ownership of coordination and documentation across projects. You\u2019ll apply workflows, tools, and BIM standards with increasing independence while supporting engineers and project teams in delivering coordinated construction documents. You\u2019ll contribute to project delivery through modeling, drawing updates, coordination support, documentation, and early QA activities. As your technical understanding grows, you\u2019ll take on more complex coordination and documentation responsibilities across Telecom/ICT, Audiovisual, Security, Acoustics, Network, Wi-Fi, and other technology disciplines as applicable. Working closely with engineering mentors, production staff, and project teams, you\u2019ll help maintain model quality, support coordination efforts, and reinforce TEECOM \u2019s BIM and documentation standards. You\u2019ll begin identifying coordination risks, improving model organization, and contributing to more efficient project workflows. This position reflects growing technical confidence, increased independence, and consistent application of TEECOM \u2019s modeling, coordination, and documentation standards. Developing Technical Execution and Coordination As a Designer II, your impact comes from growing independence, increasing coordination awareness, and your ability to maintain model health and documentation quality. You contribute in three key ways: Learn From Mentors and Project Teams You build independence by taking on modeling, doc \u2026 s. We are interested in every qualified candidate who is eligible to work in the United States. However, we are not able to sponsor visas. NOTICE TO THIRD PARTY AGENCIES: Please note that TEECOM does not accept unsolicited resumes from recruiters or employment agencies. In the absence of a signed Recruitment Fee Agreement, TEECOM will not consider or agree to payment of any referral compensation or recruiter fee. In the event a recruiter or agency submits a resume or candidate without a previously signed agreement, TEECOM explicitly reserves the right to pursue and hire those candidate(s) without any financial obligation to the recruiter or agency. Any unsolicited resumes, including those submitted to hiring managers, are deemed to be the property of TEECOM . Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/ux-woman/jobs/industrial-design-to-ux-design-career-changer-apprenticeship",
    "source": "Himalayas",
    "title": "Industrial Design to UX Design Career Changer Apprenticeship",
@@ -24804,6 +24781,32 @@
    "last_seen": "2026-12-12"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/certara/jobs/senior-product-designer",
+   "source": "Himalayas",
+   "title": "Senior Product Designer",
+   "company": "Certara",
+   "url": "https://himalayas.app/companies/certara/jobs/senior-product-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Healthcare & Wellness",
+   "posted": "2026-12-12",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Prototyping",
+    "Design systems",
+    "Web"
+   ],
+   "description": "Overview Certara accelerates the potential of bringing medicines to market and to patients using biosimulation software, technology, and services to transform traditional drug discovery and development. Our clients include more than 2,400 biopharmaceutical companies, academic institutions, and regulatory agencies across 70 countries. What we are trying to solve: We are moving Phoenix to the cloud. This is a net new product with new workflows, not a part of the desktop application. The domain is complex, and the people who use it rely on the results for critical, often regulated, work. Today, internal users, subject matter experts, and customers work in the legacy product. Many of its workflows are hard to use, and users understandably resist change. Their feedback is valuable context, but it often reflects familiarity with the old way more than what the new product should be. As a SaaS product, we can be more opinionated: streamline steps and automate work that users do by hand today. The product is new, so we do not have the usage data and research base that a mature product has. Who the v1.0 user is still needs sharp definition. Initial designs and direction are in place. You will build on them, extend them, and help us make the next set of decisions with clarity and confidence. You will partner with one of our product and engineering teams building the new platform. Responsibilities What you will be doing Your main responsibility is to design and shape the first version of a new cloud product, working within the direction and design system already established. Design a n \u2026 , or website design. This is an early-stage product, so the role fits someone who enjoys shaping direction before everything is defined. We need someone who can handle a complex domain without perfect information, build on existing direction and a shared design system, and work with product to bring the user problem into focus. Certara bases all employment-related decision on merit, taking into consideration qualifications, skills, achievement, and performance. We treat all applicants and employees without regard to personal characteristics such as race, color, ethnicity, religion, sex, sexual orientation, age, nationality, marital status, pregnancy, physical or mental condition, genetic information, military service, or other characteristic protected by law. Originally posted on Himalayas",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/copy-of-senior-web-designer",
    "source": "Himalayas",
    "title": "Copy of Senior Web Designer",
@@ -24962,6 +24965,31 @@
    ],
    "description": "Stamm Media designs and builds interactive media and real-time visual experiences for tradeshows, corporate events, and permanent installations. Our work spans large-format LED walls, touchscreen applications, immersive environments, and sensor-driven installations. We bring complex ideas to life through motion, interaction, and physical space. We\u2019re looking for a designer who can visualize and communicate interactive experiences through storyboards, design mockups, and previsualizations. This role focuses on translating ideas and product messaging into clear, compelling experiences across kiosks, architectural displays, and multi-screen environments, as well as supporting web and mobile displays connected to those systems. You\u2019ll help define how audiences move through an experience\u2014what they see, how it responds, and how the story unfolds. What You\u2019ll Do Develop visual concepts, storyboards, and design mockups that define the structure and flow of interactive experiences Create previsualizations, motion studies, and layout mockups to communicate timing, behavior, and spatial context Translate product messaging and abstract ideas into clear visual experience designs Design interface layouts and visual systems for kiosks, touchscreen applications, and large-format displays Prepare organized, implementation-ready assets, including image and vector files, typography, and formatting specifications Collaborate closely with developers and creative leads to ensure the final built experience matches the original design vision Present and explain design concepts, storyboards, and mo \u2026 cross a range of display sizes and resolutions Ability to translate concepts and messaging into clear visual experiences Preferred Experience with motion design tools such as After Effects or similar Familiarity with 3D tools such as Blender, Cinema 4D, or similar for spatial mockups and previsualization Background in experiential design, exhibit design, immersive media, or installation-based work Familiarity with real-time platforms such as Unity or TouchDesigner Familiarity with audio editing or synchronizing visuals with sound Portfolio Required A portfolio is required for consideration. It should demonstrate strong visual thinking and the ability to communicate interactive or motion-based experiences. Applications without a portfolio will not be reviewed. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/emcd/jobs/design-lead",
+   "source": "Himalayas",
+   "title": "Design Lead",
+   "company": "EMCD",
+   "url": "https://himalayas.app/companies/emcd/jobs/design-lead?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-11-28",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Design systems",
+    "Web"
+   ],
+   "description": "EMCD is a global digital assets ecosystem building products across mining, fintech, and crypto infrastructure. We are looking for a Product Design Lead to own design across our Mining business unit, including Mining Pool, Monitoring, Firmware, regional products, and upcoming mining solutions. This is a playing lead role: you will manage a design function while remaining hands-on with product design and key visual work. Responsibilities Own product design across web and mobile products within BU Mining Create consistent UX patterns, navigation, cross-product journeys, and upsell flows Stay hands-on with UX/UI design while leading and reviewing the work of other designers Plan team workload, prioritize incoming requests, and coordinate shared design resources Own design quality from early concepts through development and release Develop and maintain the design system, keeping Figma aligned with production Improve design processes, task intake, handoff standards, and collaboration with Product and Engineering Define common design principles across key product scenarios such as payouts, monitoring, notifications, and account management Oversee key marketing design deliverables, including landing pages, CRM, event, and SMM materials Work with Product on experiments and use product data to improve customer journeys Introduce AI-assisted workflows where they can improve design speed and quality Requirements Experience leading product design across several live digital products Strong hands-on UX/UI skills across both web and mobile Experience designing complex products with multip \u2026 ng of product metrics, analytics, and experimentation Practical experience using AI tools in design workflows Russian and English at B2 level or higher Nice to Have Experience in crypto, mining, fintech, or B2B SaaS Experience building or migrating a design system, including Storybook or similar tools Experience with localization, multi-region products, or white-label solutions Experience with usability testing and product analytics What We Offer Fully remote work from anywhere in the world Flexible working hours focused on results 20 paid vacation days + 12 additional bonus days 100% paid sick leave Paid English lessons Support for courses, certifications, and professional development Significant ownership and influence over the design function within Mining Originally posted on Himalayas",
+   "first_seen": "2026-11-28",
    "last_seen": "2026-12-12"
   },
   {
@@ -25882,83 +25910,6 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/negativ-design/jobs/3d-motion-graphics-artist-junior",
-   "source": "Himalayas",
-   "title": "3D Motion Graphics Artist - Junior",
-   "company": "Negativ Design",
-   "url": "https://himalayas.app/companies/negativ-design/jobs/3d-motion-graphics-artist-junior?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-19",
-   "pay": "USD 50,000-65,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Motion",
-    "3D",
-    "Adobe CC",
-    "Branding"
-   ],
-   "description": "The 3D Motion Graphics Artist at Negativ Design is a dynamic creative role responsible for conceptualizing and producing visually stunning motion graphics and 3D animations that bring stories to life. This position involves working collaboratively with clients and internal teams to deliver captivating visual content that aligns with strategic goals and enhances brand presence. The role combines creativity, technical expertise, and project management to deliver animations that engage and inspire audiences across various platforms. Responsibilities Creative Direction & Animation Development: Develop creative concepts and execute high-quality 3D animations and motion graphics for diverse projects. Lead brainstorming sessions to establish animation direction and visual storytelling strategies. Stay updated on animation trends and technologies to create innovative solutions. 3D Design & Motion Graphics Execution: Create 3D models, textures, and animations using industry-standard tools (e.g., Cinema 4D, Redshift). Design dynamic motion graphics and video assets for digital and broadcast platforms. Integrate 3D animations seamlessly with 2D motion graphics for cohesive visual narratives. Client Collaboration: Partner with clients to understand their vision, objectives, and brand identity for motion design projects. Present concepts, storyboards, and animations effectively, incorporating feedback to refine deliverables. Maintain clear communication with clients to ensure alignment and satisfaction throughout the project lifecycle. Project Management: Manage multiple animation proje \u2026 hift, After Effects, and Adobe Creative Suite. Portfolio showcasing innovative 3D motion graphics and animation projects. Exposure to modeling, texturing, lighting, and rendering for 3D animations. Understanding of animation principles, typography, and visual storytelling. Experience collaborating with clients and presenting creative concepts effectively. Ability to manage multiple projects and meet tight deadlines in a fast-paced environment. Strong teamwork, mentorship, and communication skills. Familiarity with emerging technologies like AR/VR and interactive 3D design is a plus. Highlights Craft compelling 3D motion graphics and animations that elevate client brands, collaborating with a talented team to deliver innovative visual content across platforms. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/qwoted/jobs/social-media-designer-data-analysis-visual-storytelling",
-   "source": "Himalayas",
-   "title": "Social Media Designer \u2014 Data Analysis & Visual Storytelling",
-   "company": "Qwoted",
-   "url": "https://himalayas.app/companies/qwoted/jobs/social-media-designer-data-analysis-visual-storytelling?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-11-28",
-   "pay": "USD 45-65 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Social",
-    "Adobe CC",
-    "Packaging",
-    "Illustration",
-    "Motion"
-   ],
-   "description": "Summary Qwoted connects journalists with the experts, brands, and small businesses who can actually help them tell a story. We're the matchmaker between \"I need a source by 3pm\" and \"I have exactly the person you need.\" Along the way, we end up sitting on a genuinely interesting pile of data about how PR and journalism actually work day to day, and we want someone who can turn that into stories worth sharing. We need a data-savvy storyteller to look at real patterns in how journalists request sources and how PR pros pitch them, then turn what you find into visuals and short write-ups that work on social and have a real shot at getting picked up by media outlets. You will use Qwoted 's internal network data and industry data to find these patterns and statistics that would be interesting to media and PR audiences. This role is about creating data-related content fordisplay on social channels. If you have the skill to work with raw data and you love to turn data into compelling visuals that create scroll-stopping experiences on social channels, this may be for you! What you'll do Create compelling content for social media channels Analyze Qwoted 's platform data (pitch activity, source requests, response rates, demographic patterns, beat trends, etc.) to find angles worth telling Build clean charts and graphics that are social media ready Write short, punchy captions and summaries that explain the \"so what\" in plain English, built for social feeds first Package findings with enough supporting data and context that a journalist could plausibly write a full story off of it (sta \u2026 social platforms Ability to create interactive visuals Newsroom or journalism background is a bonus East Coast hours or general US-based availability preferred for overlap with our team Technical Skills Working knowledge of data analysis tools (SQL, R, Python) and visualization platforms (Observable, Flourish, etc.) Experience with design and motion graphics tools (Adobe Illustrator, Photoshop, Premiere, After Effects; also Canva or Affinity), plus data visualization/mapping tools (Mapcreator, Flourish, Infogram, Esri, Observable) Familiarity with front-end frameworks/libraries such as Svelte, D3.js, and Three.js for building and organizing interactive projects Experience with cloud hosting and deployment tools (e.g., Google Cloud, Fastly) for publishing work Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/dlb-associates/jobs/ict-designer-ii-2060562464",
-   "source": "Himalayas",
-   "title": "ICT Designer II",
-   "company": "DLB Associates",
-   "url": "https://himalayas.app/companies/dlb-associates/jobs/ict-designer-ii-2060562464?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-22",
-   "pay": "USD 63,000-76,650 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Presentations"
-   ],
-   "description": "DLB Associates is a premier engineering and consulting firm specializing in innovative, mission-critical solutions across hyperscale data centers, advanced infrastructure, and high-performance building systems. With over four decades of expertise, we partner with some of the world\u2019s most influential companies to design and optimize environments that demand precision, scalability, and resilience. Join us and be part of a team where your voice matters, your work makes an impact, and your growth is a shared priority. Position Title : ICTDesignerII Position Location : Remote - workvirtually fromanywhere in the United States Salary DLB recognizes salary ranges from jobboardsdo not necessarily reflect our pay ranges. In many instances we out-compete those ranges for well-qualified candidates. Job Summary TheICTDesignerIIwill have the opportunity to work with senior design staff to advance their ICT design skills for commercial building design and construction. They will learn, through hands-on application, how to design a wide variety of low voltage projects. This person will work as part of the Engineering Team and interact closely with the Project Management Team to produce construction documents,assistin projectspecificationsandassistin the construction administration process. TheICTDesignerIIwillreceive general instructions on routine work, detailed instructions on new projects,tasksor assignments. May work independently, consistently exercising discretion and independent judgment on individual work, or may work under immediate supervision. May serve as lead on routine projec \u2026 enge yourself and redefine standards in the AEC industry? Apply now and join our award-winning team!\u200b \u200bNOTICE TO THIRD PARTY AGENCIES: DLB does not accept unsolicited resumes from recruiters, employment agencies, or other staffing services. Unsolicited resumes include any resume or hiring document sent to DLB in the absence of a signed Service Agreement where DLB has expressly requested recruitment/staffing services specific to the position at hand. Any unsolicited resumes, including those submitted to hiring managers or other business leaders, will become the property of DLB and DLB will have the right to hire that candidate without reservation \u2013 no fee or other compensation will be owed or paid to the recruiter, employment agency, or other staffing service. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/prenetics/jobs/video-editor",
    "source": "Himalayas",
    "title": "Video Editor",
@@ -26038,6 +25989,32 @@
    "last_seen": "2026-12-12"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/negativ-design/jobs/3d-motion-graphics-artist-junior",
+   "source": "Himalayas",
+   "title": "3D Motion Graphics Artist - Junior",
+   "company": "Negativ Design",
+   "url": "https://himalayas.app/companies/negativ-design/jobs/3d-motion-graphics-artist-junior?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-11-19",
+   "pay": "USD 50,000-65,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Motion",
+    "3D",
+    "Adobe CC",
+    "Branding"
+   ],
+   "description": "The 3D Motion Graphics Artist at Negativ Design is a dynamic creative role responsible for conceptualizing and producing visually stunning motion graphics and 3D animations that bring stories to life. This position involves working collaboratively with clients and internal teams to deliver captivating visual content that aligns with strategic goals and enhances brand presence. The role combines creativity, technical expertise, and project management to deliver animations that engage and inspire audiences across various platforms. Responsibilities Creative Direction & Animation Development: Develop creative concepts and execute high-quality 3D animations and motion graphics for diverse projects. Lead brainstorming sessions to establish animation direction and visual storytelling strategies. Stay updated on animation trends and technologies to create innovative solutions. 3D Design & Motion Graphics Execution: Create 3D models, textures, and animations using industry-standard tools (e.g., Cinema 4D, Redshift). Design dynamic motion graphics and video assets for digital and broadcast platforms. Integrate 3D animations seamlessly with 2D motion graphics for cohesive visual narratives. Client Collaboration: Partner with clients to understand their vision, objectives, and brand identity for motion design projects. Present concepts, storyboards, and animations effectively, incorporating feedback to refine deliverables. Maintain clear communication with clients to ensure alignment and satisfaction throughout the project lifecycle. Project Management: Manage multiple animation proje \u2026 hift, After Effects, and Adobe Creative Suite. Portfolio showcasing innovative 3D motion graphics and animation projects. Exposure to modeling, texturing, lighting, and rendering for 3D animations. Understanding of animation principles, typography, and visual storytelling. Experience collaborating with clients and presenting creative concepts effectively. Ability to manage multiple projects and meet tight deadlines in a fast-paced environment. Strong teamwork, mentorship, and communication skills. Familiarity with emerging technologies like AR/VR and interactive 3D design is a plus. Highlights Craft compelling 3D motion graphics and animations that elevate client brands, collaborating with a talented team to deliver innovative visual content across platforms. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-12"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/pocketwatch-inc/jobs/digital-animator-gen-ai-and-compositing-temporary",
    "source": "Himalayas",
    "title": "Digital Animator - Gen AI and Compositing (Temporary)",
@@ -26086,6 +26063,33 @@
    ],
    "description": "Bonfire Labs is a creative studio born and bred in San Francisco. We develop strategy, brand platforms, integrated campaigns, broadcast spots, web content, social, launch films, product and educational films, popcorn...we make it all. We have long-running collaborative partnerships with many of the best brands in the world. In the parlance of our times, we\u2019re scalable as hell. Our flexible model lets us fit process, talent, and timeline to any given project. We are always looking to work with talented motion artists either on a project basis or potentially temp to perm. Must haves: A reel that shows a diversity of style and strength in motion and design Extremely strong After Effects skills Proficient in Mocha AE for planar tracking and screen replacement Good Illustrator knowledge Excellent attention to detail and creative communications skills Unfortunately, we are not able to offer visa sponsorship for this role. Must have authorization to work in the US. Pluses: Cinema 4D knowledge. Storyboarding and design skills. After Effects expressions knowledge Originally posted on Himalayas",
    "first_seen": "2026-11-30",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/qwoted/jobs/social-media-designer-data-analysis-visual-storytelling",
+   "source": "Himalayas",
+   "title": "Social Media Designer \u2014 Data Analysis & Visual Storytelling",
+   "company": "Qwoted",
+   "url": "https://himalayas.app/companies/qwoted/jobs/social-media-designer-data-analysis-visual-storytelling?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-11-28",
+   "pay": "USD 45-65 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Social",
+    "Adobe CC",
+    "Packaging",
+    "Illustration",
+    "Motion"
+   ],
+   "description": "Summary Qwoted connects journalists with the experts, brands, and small businesses who can actually help them tell a story. We're the matchmaker between \"I need a source by 3pm\" and \"I have exactly the person you need.\" Along the way, we end up sitting on a genuinely interesting pile of data about how PR and journalism actually work day to day, and we want someone who can turn that into stories worth sharing. We need a data-savvy storyteller to look at real patterns in how journalists request sources and how PR pros pitch them, then turn what you find into visuals and short write-ups that work on social and have a real shot at getting picked up by media outlets. You will use Qwoted 's internal network data and industry data to find these patterns and statistics that would be interesting to media and PR audiences. This role is about creating data-related content fordisplay on social channels. If you have the skill to work with raw data and you love to turn data into compelling visuals that create scroll-stopping experiences on social channels, this may be for you! What you'll do Create compelling content for social media channels Analyze Qwoted 's platform data (pitch activity, source requests, response rates, demographic patterns, beat trends, etc.) to find angles worth telling Build clean charts and graphics that are social media ready Write short, punchy captions and summaries that explain the \"so what\" in plain English, built for social feeds first Package findings with enough supporting data and context that a journalist could plausibly write a full story off of it (sta \u2026 social platforms Ability to create interactive visuals Newsroom or journalism background is a bonus East Coast hours or general US-based availability preferred for overlap with our team Technical Skills Working knowledge of data analysis tools (SQL, R, Python) and visualization platforms (Observable, Flourish, etc.) Experience with design and motion graphics tools (Adobe Illustrator, Photoshop, Premiere, After Effects; also Canva or Affinity), plus data visualization/mapping tools (Mapcreator, Flourish, Infogram, Esri, Observable) Familiarity with front-end frameworks/libraries such as Svelte, D3.js, and Three.js for building and organizing interactive projects Experience with cloud hosting and deployment tools (e.g., Google Cloud, Fastly) for publishing work Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
    "last_seen": "2026-12-12"
   },
   {
@@ -28544,6 +28548,80 @@
    ],
    "description": "Bloom is a full-service workplace design consultancy, proudly supporting Poppy & Peonies in their search for a Director of Brand & Social to join their dynamic team. As Talent Advisors, we serve as the bridge between our Bloom Partner and you throughout the recruitment process. At Bloom , we don\u2019t rely on automated tools to sift through applications\u2014every resume is carefully reviewed by a real person to ensure a fair and consistent interview process. If selected, you\u2019ll join Poppy & Peonies directly as a valued member of their team. We\u2019re excited to consider your application! Please note that applications will be accepted throughout the holiday season. Thank you for your patience and interest in this opportunity! Hi, I\u2019m Natalie Dusome, Founder and CEO of Poppy & Peonies, a fun and energetic brand that believes styles and function should co-exist. We\u2019re passionate about creating practical pieces that help make life a little easier and lighten the load, literally. Building Poppy & Peonies has been a wild adventure. The journey began when my daughter Poppy was born and my accessories no longer worked with my new life as a mom, I needed bags with pockets and organization that looked cool and had functionality. I couldn\u2019t find it, so I decided to create it, and in 2015 Poppy & Peonies was born. We\u2019ve come a long way in five years \u2013 from filling orders in my basement to appearing on Dragons\u2019 Den, and now, expanding into new product categories and collaborating with some exciting influencers and brands. I\u2019d be lying if I said it\u2019s been nothing but smooth sailing, but thanks to ou \u2026 candidates. Every application is reviewed by a human, every interview is conducted by a human, and all hiring decisions are made by people, not automated systems. Human judgment, care, and accountability are central to how we hire. About Bloom Bloom is a full-service workplace design consultancy representing Poppy & Peonies at they build their team. As Talent Advisors, we will be the liaison between our Bloom Partner and yourself during this recruitment process. We do not use fancy tech to search through resumes at Bloom ; every resume is reviewed by a human to ensure that we attain a consistent and equitable interview process. You will directly join our client\u2019s team if you are selected as the successful candidate. We look forward to seeing your application! Originally posted on Himalayas",
    "first_seen": "2026-11-30",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/taxwell/jobs/senior-product-designer",
+   "source": "Himalayas",
+   "title": "Senior Product Designer",
+   "company": "Taxwell",
+   "url": "https://himalayas.app/companies/taxwell/jobs/senior-product-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-10-13",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Prototyping",
+    "Branding",
+    "Presentations",
+    "Web"
+   ],
+   "description": "Taxwell helps everyday Americans get every tax advantage they deserve by finding credits and deductions they never even knew existed. Our tax preparation software offers easy guidance and ensures your maximum tax refund. We strive to build a team of like-minded experts in both tax and technology who align with our brand purpose, are advocates for our customers and have a fresh, non-traditional approach to the tax industry. Position Summary Taxwell is looking to hire a Senior Product Designer to join our mission of making it affordable and easy for individuals and businesses to digitally file their taxes. This individual will apply design principles and methodologies to elevate our experience, championing AI-native thinking across the product organization. They will collaborate closely with product management and development teams to build industry-leading experiences that achieve business objectives and elevate customer outcomes. For this role, we expect a level of AI fluency that shows clear evidence that AI is changing the role and improving outcomes. What You\u2019ll Do Design Excellence & Craft Create user experiences and interfaces for product prototypes in keeping with industry standards and best practices Translate user needs and business requirements into compelling experiences across web, mobile, and AI-driven touchpoints Create user journeys, user flows, wireframes, and interactive prototypes across multiple devices and interfaces Create low- and high-fidelity prototypes to communicate design intent, using AI-assisted tools to rapidly explore and iterate on concepts AI \u2026 ive, open, and inclusive atmosphere and a team that values your contributions. Taxwell is committed to providing an environment of mutual respect where equal employment opportunities are available to all applicants without regard to race, color, religion, sex, national origin, age, disability, marital status, sexual orientation, gender identity, veteran status, and any other status protected under applicable law. Taxwell considers information gathered in the hiring process, including information on this application, confidential, and only shares it on a need-to-know basis or as required by law. If you need assistance or accommodation due to a disability, you may contact us at or by calling 828-349-5887 to speak with a member of the HR Talent Acquisition team. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/teecom/jobs/designer-ii",
+   "source": "Himalayas",
+   "title": "Designer II",
+   "company": "TEECOM",
+   "url": "https://himalayas.app/companies/teecom/jobs/designer-ii?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-11-13",
+   "pay": "USD 85,000-110,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Accessibility"
+   ],
+   "description": "About the Position The Designer II is an entry-level contributor focused on strengthening discipline knowledge, advancing modeling capability, and taking greater ownership of coordination and documentation across projects. You\u2019ll apply workflows, tools, and BIM standards with increasing independence while supporting engineers and project teams in delivering coordinated construction documents. You\u2019ll contribute to project delivery through modeling, drawing updates, coordination support, documentation, and early QA activities. As your technical understanding grows, you\u2019ll take on more complex coordination and documentation responsibilities across Telecom/ICT, Audiovisual, Security, Acoustics, Network, Wi-Fi, and other technology disciplines as applicable. Working closely with engineering mentors, production staff, and project teams, you\u2019ll help maintain model quality, support coordination efforts, and reinforce TEECOM \u2019s BIM and documentation standards. You\u2019ll begin identifying coordination risks, improving model organization, and contributing to more efficient project workflows. This position reflects growing technical confidence, increased independence, and consistent application of TEECOM \u2019s modeling, coordination, and documentation standards. Developing Technical Execution and Coordination As a Designer II, your impact comes from growing independence, increasing coordination awareness, and your ability to maintain model health and documentation quality. You contribute in three key ways: Learn From Mentors and Project Teams You build independence by taking on modeling, doc \u2026 s. We are interested in every qualified candidate who is eligible to work in the United States. However, we are not able to sponsor visas. NOTICE TO THIRD PARTY AGENCIES: Please note that TEECOM does not accept unsolicited resumes from recruiters or employment agencies. In the absence of a signed Recruitment Fee Agreement, TEECOM will not consider or agree to payment of any referral compensation or recruiter fee. In the event a recruiter or agency submits a resume or candidate without a previously signed agreement, TEECOM explicitly reserves the right to pursue and hire those candidate(s) without any financial obligation to the recruiter or agency. Any unsolicited resumes, including those submitted to hiring managers, are deemed to be the property of TEECOM . Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/dlb-associates/jobs/ict-designer-ii-2060562464",
+   "source": "Himalayas",
+   "title": "ICT Designer II",
+   "company": "DLB Associates",
+   "url": "https://himalayas.app/companies/dlb-associates/jobs/ict-designer-ii-2060562464?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-11-22",
+   "pay": "USD 63,000-76,650 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Presentations"
+   ],
+   "description": "DLB Associates is a premier engineering and consulting firm specializing in innovative, mission-critical solutions across hyperscale data centers, advanced infrastructure, and high-performance building systems. With over four decades of expertise, we partner with some of the world\u2019s most influential companies to design and optimize environments that demand precision, scalability, and resilience. Join us and be part of a team where your voice matters, your work makes an impact, and your growth is a shared priority. Position Title : ICTDesignerII Position Location : Remote - workvirtually fromanywhere in the United States Salary DLB recognizes salary ranges from jobboardsdo not necessarily reflect our pay ranges. In many instances we out-compete those ranges for well-qualified candidates. Job Summary TheICTDesignerIIwill have the opportunity to work with senior design staff to advance their ICT design skills for commercial building design and construction. They will learn, through hands-on application, how to design a wide variety of low voltage projects. This person will work as part of the Engineering Team and interact closely with the Project Management Team to produce construction documents,assistin projectspecificationsandassistin the construction administration process. TheICTDesignerIIwillreceive general instructions on routine work, detailed instructions on new projects,tasksor assignments. May work independently, consistently exercising discretion and independent judgment on individual work, or may work under immediate supervision. May serve as lead on routine projec \u2026 enge yourself and redefine standards in the AEC industry? Apply now and join our award-winning team!\u200b \u200bNOTICE TO THIRD PARTY AGENCIES: DLB does not accept unsolicited resumes from recruiters, employment agencies, or other staffing services. Unsolicited resumes include any resume or hiring document sent to DLB in the absence of a signed Service Agreement where DLB has expressly requested recruitment/staffing services specific to the position at hand. Any unsolicited resumes, including those submitted to hiring managers or other business leaders, will become the property of DLB and DLB will have the right to hire that candidate without reservation \u2013 no fee or other compensation will be owed or paid to the recruiter, employment agency, or other staffing service. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
    "last_seen": "2026-12-12"
   },
   {
