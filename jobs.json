@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:57:39+00:00",
+ "updated": "2026-12-23T17:39:45+00:00",
  "counts": {
   "Aquent": 56,
   "Company boards": 157,
@@ -7,7 +7,7 @@
   "We Work Remotely": 34,
   "Dribbble": 33,
   "Remote OK": 1,
-  "Jobicy": 61,
+  "Jobicy": 63,
   "Himalayas": 1031
  },
  "jobs": [
@@ -1618,13 +1618,13 @@
    "last_seen": "2026-12-23"
   },
   {
-   "id": "Company boards:ogilvy:4757364005",
+   "id": "Company boards:ogilvy:4757353005",
    "source": "Company boards",
    "title": "2027 Ogilvy Creative Summer Internship",
    "company": "Ogilvy",
-   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
-   "city": "Chicago",
-   "state": "IL",
+   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
+   "city": "New York",
+   "state": "NY",
    "country": "",
    "workplace": "hybrid",
    "type": "Unknown",
@@ -1643,13 +1643,13 @@
    "last_seen": "2026-12-23"
   },
   {
-   "id": "Company boards:ogilvy:4757353005",
+   "id": "Company boards:ogilvy:4757364005",
    "source": "Company boards",
    "title": "2027 Ogilvy Creative Summer Internship",
    "company": "Ogilvy",
-   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
-   "city": "New York",
-   "state": "NY",
+   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
+   "city": "Chicago",
+   "state": "IL",
    "country": "",
    "workplace": "hybrid",
    "type": "Unknown",
@@ -2309,18 +2309,18 @@
    "last_seen": "2026-12-23"
   },
   {
-   "id": "Company boards:stripe:8448104",
+   "id": "Company boards:stripe:8485545",
    "source": "Company boards",
    "title": "Product Designer, Revenue",
    "company": "Stripe",
-   "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+   "url": "https://stripe.com/jobs/search?gh_jid=8485545",
    "city": "",
    "state": "",
    "country": "",
    "workplace": "unknown",
    "type": "Unknown",
    "industry": "Finance & Insurance",
-   "posted": "2026-12-08",
+   "posted": "2026-12-17",
    "pay": "",
    "start": "",
    "duration": "",
@@ -2618,32 +2618,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "id": "Company boards:brex:8935731002",
-   "source": "Company boards",
-   "title": "Senior Product Designer, T&E",
-   "company": "Brex",
-   "url": "https://www.brex.com/careers/8935731002?gh_jid=8935731002",
-   "city": "New York",
-   "state": "NY",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Finance & Insurance",
-   "posted": "2026-11-09",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Prototyping",
-    "Design systems",
-    "Packaging",
-    "Email"
-   ],
-   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team for designers who want to build, not just talk about building. We ship constantly, use AI to move faster, and care deeply about craft. Product designers at Brex partner closely with Product, Engineering, Research, Data, and Go-to-Market teams to solve high-stakes proble \u2026 g or partnering on generative and evaluative research. Strong ability to translate complex product, technical, or business constraints into simple customer experiences. Compensation The expected salary range for this role is $192,000 - $240,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23"
-  },
-  {
    "id": "Company boards:brex:8919847002",
    "source": "Company boards",
    "title": "Senior Product Designer, T&E",
@@ -2670,13 +2644,39 @@
    "last_seen": "2026-12-23"
   },
   {
-   "id": "Company boards:brex:8782403002",
+   "id": "Company boards:brex:8935731002",
+   "source": "Company boards",
+   "title": "Senior Product Designer, T&E",
+   "company": "Brex",
+   "url": "https://www.brex.com/careers/8935731002?gh_jid=8935731002",
+   "city": "New York",
+   "state": "NY",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Finance & Insurance",
+   "posted": "2026-11-09",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Prototyping",
+    "Design systems",
+    "Packaging",
+    "Email"
+   ],
+   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team for designers who want to build, not just talk about building. We ship constantly, use AI to move faster, and care deeply about craft. Product designers at Brex partner closely with Product, Engineering, Research, Data, and Go-to-Market teams to solve high-stakes proble \u2026 g or partnering on generative and evaluative research. Strong ability to translate complex product, technical, or business constraints into simple customer experiences. Compensation The expected salary range for this role is $192,000 - $240,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "Company boards:brex:8782405002",
    "source": "Company boards",
    "title": "Staff Brand Designer",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8782403002?gh_jid=8782403002",
-   "city": "San Francisco",
-   "state": "CA",
+   "url": "https://www.brex.com/careers/8782405002?gh_jid=8782405002",
+   "city": "New York",
+   "state": "NY",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -2697,13 +2697,13 @@
    "last_seen": "2026-12-23"
   },
   {
-   "id": "Company boards:brex:8782405002",
+   "id": "Company boards:brex:8782403002",
    "source": "Company boards",
    "title": "Staff Brand Designer",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8782405002?gh_jid=8782405002",
-   "city": "New York",
-   "state": "NY",
+   "url": "https://www.brex.com/careers/8782403002?gh_jid=8782403002",
+   "city": "San Francisco",
+   "state": "CA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -3933,14 +3933,14 @@
    "last_seen": "2026-12-23"
   },
   {
-   "id": "Company boards:samsara:8358704",
+   "id": "Company boards:samsara:8358690",
    "source": "Company boards",
    "title": "Staff Product Designer",
    "company": "Samsara",
-   "url": "https://www.samsara.com/company/careers/roles/8358704?gh_jid=8358704",
+   "url": "https://www.samsara.com/company/careers/roles/8358690?gh_jid=8358690",
    "city": "",
    "state": "",
-   "country": "Canada",
+   "country": "",
    "workplace": "remote",
    "type": "Unknown",
    "industry": "Technology & Software",
@@ -3955,7 +3955,7 @@
     "Email",
     "Web"
    ],
-   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About this role: As a Staff Product Designer at Samsara, you will set a vision and ship work that shapes the way our customers and internal teams operate. You will partner closely with Product and Engineering leaders, set the interaction patterns and visual systems other designers build on, and build direct relationships with our most strategic customers. This is a remote role open to candidates residing in Canada. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact: helping to keep the l \u2026 quire any reasonable accommodations throughout the recruiting process. Our Commitment to Authenticity We use Tofu , a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara\u2019s Candidate Privacy Notice for more information. Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here .",
+   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About this role: As a Staff Product Designer at Samsara, you will set a vision and ship work that shapes the way our customers and internal teams operate. You will partner closely with Product and Engineering leaders, set the interaction patterns and visual systems other designers build on, and build direct relationships with our most strategic customers. This is a remote role open to candidates residing in the US. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact: helping to keep the l \u2026 quire any reasonable accommodations throughout the recruiting process. Our Commitment to Authenticity We use Tofu , a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara\u2019s Candidate Privacy Notice for more information. Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here .",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23"
   },
@@ -4370,32 +4370,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "id": "Company boards:twitch:8792843002",
-   "source": "Company boards",
-   "title": "Director, Head of Creative",
-   "company": "Twitch",
-   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792843002",
-   "city": "Los Angeles",
-   "state": "CA",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Gaming",
-   "posted": "2026-09-09",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Branding",
-    "Presentations",
-    "E-commerce"
-   ],
-   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23"
-  },
-  {
    "id": "Company boards:twitch:8792844002",
    "source": "Company boards",
    "title": "Director, Head of Creative",
@@ -4428,6 +4402,32 @@
    "company": "Twitch",
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8792309002",
    "city": "San Francisco",
+   "state": "CA",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Gaming",
+   "posted": "2026-09-09",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Branding",
+    "Presentations",
+    "E-commerce"
+   ],
+   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "Company boards:twitch:8792843002",
+   "source": "Company boards",
+   "title": "Director, Head of Creative",
+   "company": "Twitch",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792843002",
+   "city": "Los Angeles",
    "state": "CA",
    "country": "",
    "workplace": "onsite",
@@ -7468,8 +7468,61 @@
     "Email",
     "E-commerce"
    ],
-   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ployment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RMjAuMTIwLjIzMC4xOTY= when applying to show you read the job post completely (#RMjAuMTIwLjIzMC4xOTY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ployment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RNDguMjE3LjUzLjE5OQ== when applying to show you read the job post completely (#RNDguMjE3LjUzLjE5OQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-10",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "Jobicy:170810",
+   "source": "Jobicy",
+   "title": "Principal Product Designer (AI Experience)",
+   "company": "StackAdapt",
+   "url": "https://jobicy.com/jobs/170810-principal-product-designer-ai-experience",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Technology & Software",
+   "posted": "2026-12-23",
+   "pay": "USD 200,000-275,000 / yearly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Prototyping",
+    "Accessibility",
+    "Packaging",
+    "Branding"
+   ],
+   "description": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orchestrate high-impact campaigns across programmatic advertising and marketing channels. As a Principal Product Designer working on StackAdapt\u2019s AI experience team, Ivy, you\u2019ll own the end-to-end lifecycle of design projects of significant scope, complexity, and impact\u2014helping teams across the organization connect data, automation, and human insight into experiences that empower marketers to drive business growth. You\u2019ll drive influence across disciplines to identify problem spaces, propose strategic paths forward, and refine details before launch. Your work will bring clarity and cohesion to complex systems while elevating design standards across the product. StackAdapt\u2019s customers trust us to deliver powerful, intelligent, and automated tools that make their work simpler and more effective. We take pride in that\u2014and we\u2019re looking for designers who thrive at this intersection of complexity and clarity. StackAdapt is a Remote-First company, and we are open to candidates located anywhere in Canada or US for this position. What You'll Be Doing: Act with minimal direction, balancing competing trade-offs and elevating UX as a strategic partner Build and shape the design strategy for Ivy's \u2026 n accommodation, please let us know. We use artificial intelligence (AI) to streamline the resume reviews of candidates and assess their fit based on the criteria outlined in the job posting. We do not use AI to make any final hiring or interview decisions. About StackAdapt We've been recognized for our diverse and supportive workplace, high performing campaigns, award-winning customer service, and innovation. We've been awarded: G2 Top Software for 2026 2026 Best Workplaces\u2122 for Young Talent and in Canada by Great Place to Work\u00ae #1 DSP on G2 and leader in a number of categories including Cross-Channel Advertising 2026 Winner in the (CTV/OTT) Product/Platform category for the 2026 ADWEEK Tech Stack Awards To learn more about our privacy practices, please see our Privacy Policy . #LI-REMOTE",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "Jobicy:170806",
+   "source": "Jobicy",
+   "title": "Principal Product Designer",
+   "company": "StackAdapt",
+   "url": "https://jobicy.com/jobs/170806-principal-product-designer-3",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-23",
+   "pay": "USD 200,000-275,000 / yearly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Prototyping",
+    "Design systems",
+    "Accessibility",
+    "Packaging",
+    "Branding"
+   ],
+   "description": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orchestrate high-impact campaigns across programmatic advertising and marketing channels. As a Principal Product Designer at StackAdapt, you'll shape how our platform works end to end for the marketers who use it every day, from finding an audience and planning a campaign to launching, optimizing, and measuring it. You'll be an ongoing partner to Product, Engineering, and executive leadership: setting design direction across every product line, aligning teams around it, and carrying it through to what ships. AI is changing what our platform can do and how marketers want to work. You'll help decide what that means for StackAdapt: where AI takes on the work, where people stay in control, and how the experience earns trust. You'll keep that direction current as the technology moves, rather than locking in a plan that ages before it ships. This is our most senior individual contributor design role, and it's hands-on. You'll design and prototype the hardest problems yourself, set the bar for craft by example, and help grow the designers around you. It has no direct reports, and its influence reaches across the company. StackAdapt is a Remote-First company, and we are open to candidates loca \u2026 n accommodation, please let us know. We use artificial intelligence (AI) to streamline the resume reviews of candidates and assess their fit based on the criteria outlined in the job posting. We do not use AI to make any final hiring or interview decisions. About StackAdapt We've been recognized for our diverse and supportive workplace, high performing campaigns, award-winning customer service, and innovation. We've been awarded: G2 Top Software for 2026 2026 Best Workplaces\u2122 for Young Talent and in Canada by Great Place to Work\u00ae #1 DSP on G2 and leader in a number of categories including Cross-Channel Advertising 2026 Winner in the (CTV/OTT) Product/Platform category for the 2026 ADWEEK Tech Stack Awards To learn more about our privacy practices, please see our Privacy Policy . #LI-REMOTE",
+   "first_seen": "2026-12-23",
    "last_seen": "2026-12-23"
   },
   {
@@ -12261,33 +12314,6 @@
     "Illustration"
    ],
    "description": "At Prime Therapeutics (Prime), we are a different kind of PBM, with a purpose beyond profits and a unique ability to connect care for those we serve. Looking for a purpose-driven career? Come build the future of pharmacy with us. Job Posting Title Presentation Design, Principal- REMOTE Job Description The Principal Graphic/Presentation Designer leads and manages a range of complex creative solutions from concept through final execution. In addition, they will oversee a small team of graphic designers, ensuring work reflects strategic direction and meets brand guidelines. Responsibilities Support and execute business strategies through creative, presentation and digital design for internal and external materials; manage projects from initial creative kickoff through production Provide creative direction, cross-training and mentorship to small team of graphic designers Collaborate closely with creative team members, cross-functional partners and marketing leadership to transform business objectives into innovative creative solutions that further the development of our brand across platforms and channels Ensure client satisfaction by proactively managing expectations and providing timely, quality work; educate associates on cost-effective measures and processes; anticipate client critiques and provide rationale as well as multiple design concepts Present creative work, verbally expressing intention and clearly communicating visual ideas to clients, team members and leadership Other duties as assigned Minimum Qualifications Bachelor's degree in Graphic Design or related area of \u2026 erapeutics LLC is proud to be an equal opportunity and affirmative action employer. We encourage diverse candidates to apply, and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, sex (including pregnancy), national origin, disability, age, veteran status, or any other legally protected class under federal, state, or local law. We welcome people of different backgrounds, experiences, abilities, and perspectives including qualified applicants with arrest and conviction records and any qualified applicants requiring reasonable accommodations in accordance with the law. Prime Therapeutics LLC is a Tobacco-Free Workplace employer. Positions will be posted for a minimum of five consecutive workdays. Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/xsolla/jobs/graphic-designer-e-commerce-gaming",
-   "source": "Himalayas",
-   "title": "Graphic Designer \u2013 E-Commerce & Gaming",
-   "company": "Xsolla",
-   "url": "https://himalayas.app/companies/xsolla/jobs/graphic-designer-e-commerce-gaming?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Gaming",
-   "posted": "2026-12-02",
-   "pay": "USD 70,000-100,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "E-commerce",
-    "Figma",
-    "Adobe CC",
-    "Design systems",
-    "Accessibility"
-   ],
-   "description": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com. ABOUT YOU We are looking for a Graphic Designer \u2013 E-Commerce & Gaming who is highly collaborative, detail-oriented, and adaptable to join our creative team supporting high-velocity marketing work across e-commerce/corporate initiatives and gaming products . The best candidate will thrive in a fast-paced, highly collaborative environment and be excited to create performance-driven digital assets, evolve brand systems, and support multi-channel campaigns from concept to delivery . Strong visual design fundamentals (typography, composition, hierarchy, and brand consistency) are essential, along with experience producing assets for digital marketing, e-commerce experiences, and/or game marketing . The ability to manage multiple projects simultaneously, interpret stakeholder feedback quickly, and d \u2026 This includes 100% company-paid medical, dental, and vision plans, unlimited Flexible Time Off, and a personalized career roadmap for each employee. By investing in professional development through training and educational opportunities, we ensure that our team thrives both personally and professionally. Together, we\u2019re not just building a business; we\u2019re cultivating a community that values creativity, collaboration, and the transformative power of play. By submitting the following job application form, you consent to Xsolla processing your data for career-related inquiries and potential employment opportunities. We process your data in accordance with this Xsolla Privacy Notice for Job Applicants . Please direct any inquiries regarding your data privacy to . Originally posted on Himalayas",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-23"
   },
@@ -19907,6 +19933,30 @@
    "last_seen": "2026-12-23"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/handshake/jobs/visual-design-professional",
+   "source": "Himalayas",
+   "title": "Visual Design Professional",
+   "company": "Handshake",
+   "url": "https://himalayas.app/companies/handshake/jobs/visual-design-professional?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-06",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Branding",
+    "Art direction"
+   ],
+   "description": "Overview Handshake is recruiting exceptional visual design professionals who have a keen eye for aesthetics. As a Handshake AI fellowship participant, you\u2019ll help advance the creative capabilities of Large Language Models (LLMs) in visual storytelling, brand design, and professional communication. The Handshake AI Fellowship program runs all year, with opportunities varying by design specialization. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is not limited to developing domain-specific prompts/inputs and evaluating LLM responses. Dedicate time researching topics that are interesting to you, with the assistance of AI. Learn new skills while contributing to the changing world of AI across various disciplines. Placement into a project will be dependent on project availability. Qualifications Must have a bachelor's degree and have at least 2+ years of work experience in design Must have full-time work experience as a brand designer, product designer, digital designer, visual designer, creative or art directors Must have a design portfolio to showcase Ability to work independently and asynchronously within a distributed team and with AI research partners. Belief that your creative insight can surpass current AI in visualizing and explaining business concepts. Originally posted on Himalayas",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-23"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/netflix/jobs/senior-product-designer-commerce-xd",
    "source": "Himalayas",
    "title": "Senior Product Designer, Commerce XD",
@@ -21402,33 +21452,6 @@
     "Motion"
    ],
    "description": "Role : UX Design Lead Employment Type : Contract Workplace Type : 100% Remote (EST or CST time zone) Pay Rate : $45 - $65 per hour (based on experience and qualifications) We're seeking a Design Lead to join our team for a federal contract opportunity! The overall goal of this project is to enhance an existing data portal's user experience and access to critical data. These enhancements will enable the client to more seamlessly report on various programs that support vulnerable groups throughout the U.S. Experienced in user research and design at the lead level? Have a demonstrated history of working on 508-compliant interfaces in an Agile environment? We look forward to seeing your application! KEY RESPONSIBILITIES : Conduct user research to understand user needs, behaviors, and motivations. Ensure design patterns are followed by development team throughout the project. Develop user personas and scenarios based on research findings to represent the target audience and their goals. Create information architecture (e.g., sitemaps, navigation structures, and content organization) to ensure intuitive and efficient user journeys. Design wireframes and prototypes to visualize and communicate design concepts. Design interactive elements and behaviors (e.g, buttons, menus, forms, and animations) to enhance usability. Plan and conduct usability tests to evaluate the effectiveness of designs and gather feedback from users. Analyze test results and iterate designs based on findings. Collaborate with Technical Lead, Product Manager, and Development Team throughout the design process t \u2026 e at the lead level. Prior experience working within Agile framework and software development projects. Excellent communication skills (written and verbal). The following are preferred: Prior experience working in federal government contracting. Active Public Trust or HSPD-12 Tier 1/2 clearance. Must be willing to undergo a federal background check in accordance with client requirements. Comtech is an award winning, customer-oriented, full-service IT solutions provider serving the Civilian Federal Government, the Department of Defense and other Agencies. In the finance and medical sector, Comtech offers IT solutions to help financial and healthcare organizations comply with regulatory requirements and helps them reduce cost while increasing strategic agility. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
-   "source": "Himalayas",
-   "title": "Product Designer",
-   "company": "Silicon Valley Insight",
-   "url": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-10-24",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Prototyping",
-    "Design systems",
-    "Presentations",
-    "Web"
-   ],
-   "description": "At Silicon Valley Insight (SVI) we invest heavily in our people and provide them with the flexibility required in this day and age. We empower every team member to reach their fullest potential, which helps us propel our company forward together. We're not just here to implement solutions and bill clients. Instead, we are here to help our clients build their future. If you are looking for meaningful work, SVI is the place for you! We are looking for a Product Designer to join our rapidly growing and fully remote team. As a Product Designer at SVI, you will be laying the foundation for world-class solutions. You will have the opportunity to collaborate with a team, including solution architects, designers, and developers, to bring about solutions that delight our clients. To learn more about our culture and what you can expect at Silicon Valley Insight , check out our Careers page. What You Will Be Doing As part of a team, you will be shaping the right solution for the client with the right technology, at the right price point, and with the appropriate risk profile. Interview customers to understand their needs and synthesize that data into actionable recommendations. Help define the vision for user experience, collaborating with our Product teams to turn that vision into reality. Lead design projects through the product development lifecycle, working closely with Business Analysts, Developers and Architects to understand problems and iterate through the solution Plan and execute user research, deploying all the tools to understand user motivations, habits, and workflows Pro \u2026 ont of technology and know what is possible, so once we understand a clients business, we are able to discover ways of creating meaningful, transformational change. Eight years later, we have grown to over 25 employees and have delivered amazing results for clients including HP, Airtable, and Snoop Dogg. To learn more, please check out our website (siliconvalleyinsight.com) and subscribe to our social channels (@builtbySVI). SVI is committed to hiring and retaining a diverse workforce. We are an Equal Opportunity Employer and do not discriminate on the basis of race, color, religion, gender, sexual orientation, gender identity, national origin, age, veteran status, disability, or any other protected status. You must be authorized to work in the United States. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-23"
   },
@@ -24628,6 +24651,33 @@
    "last_seen": "2026-12-23"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
+   "source": "Himalayas",
+   "title": "Product Designer",
+   "company": "Silicon Valley Insight",
+   "url": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-10-24",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Prototyping",
+    "Design systems",
+    "Presentations",
+    "Web"
+   ],
+   "description": "At Silicon Valley Insight (SVI) we invest heavily in our people and provide them with the flexibility required in this day and age. We empower every team member to reach their fullest potential, which helps us propel our company forward together. We're not just here to implement solutions and bill clients. Instead, we are here to help our clients build their future. If you are looking for meaningful work, SVI is the place for you! We are looking for a Product Designer to join our rapidly growing and fully remote team. As a Product Designer at SVI, you will be laying the foundation for world-class solutions. You will have the opportunity to collaborate with a team, including solution architects, designers, and developers, to bring about solutions that delight our clients. To learn more about our culture and what you can expect at Silicon Valley Insight , check out our Careers page. What You Will Be Doing As part of a team, you will be shaping the right solution for the client with the right technology, at the right price point, and with the appropriate risk profile. Interview customers to understand their needs and synthesize that data into actionable recommendations. Help define the vision for user experience, collaborating with our Product teams to turn that vision into reality. Lead design projects through the product development lifecycle, working closely with Business Analysts, Developers and Architects to understand problems and iterate through the solution Plan and execute user research, deploying all the tools to understand user motivations, habits, and workflows Pro \u2026 ont of technology and know what is possible, so once we understand a clients business, we are able to discover ways of creating meaningful, transformational change. Eight years later, we have grown to over 25 employees and have delivered amazing results for clients including HP, Airtable, and Snoop Dogg. To learn more, please check out our website (siliconvalleyinsight.com) and subscribe to our social channels (@builtbySVI). SVI is committed to hiring and retaining a diverse workforce. We are an Equal Opportunity Employer and do not discriminate on the basis of race, color, religion, gender, sexual orientation, gender identity, national origin, age, veteran status, disability, or any other protected status. You must be authorized to work in the United States. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-23"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/active-theory/jobs/motion-designer",
    "source": "Himalayas",
    "title": "Motion Designer",
@@ -24706,30 +24756,6 @@
    ],
    "description": "Location: Remote. The role You'll turn graphics and illustration into motion. Explainers, brand videos, launch videos, social, UI animation. Real briefs, never spec. What you'll do Design and animate across launch videos, commercials, product explainers, social content, and brand campaigns Translate creative direction and storyboards into motion that nails the intended tone, pacing, and feel Export production-ready Lottie files and UI animations for handoff Work in tight cycles, first WIP fast, refine continuously Iterate quickly on feedback from creative leads and clients without losing the craft Work closely with producers, editors, designers, art directors, and illustrators What we're looking for A reel that shows timing, easing, and restraint Strong After Effects (expressions, rigging, clean comp management) Production experience exporting Lottie and UI animations The ability and appetite to work with AI video and image generation tools Comfortable in Figma, able to bring designs from Figma into After Effects You take feedback fast and integrate it without friction Nice to have Rive for product and UI motion Cavalry for procedural and generative motion Light 3D (C4D or Blender) for hybrid pieces Not for you if You need a locked brief and a long runway per task You take notes personally Originally posted on Himalayas",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/handshake/jobs/visual-design-professional",
-   "source": "Himalayas",
-   "title": "Visual Design Professional",
-   "company": "Handshake",
-   "url": "https://himalayas.app/companies/handshake/jobs/visual-design-professional?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-12-06",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Branding",
-    "Art direction"
-   ],
-   "description": "Overview Handshake is recruiting exceptional visual design professionals who have a keen eye for aesthetics. As a Handshake AI fellowship participant, you\u2019ll help advance the creative capabilities of Large Language Models (LLMs) in visual storytelling, brand design, and professional communication. The Handshake AI Fellowship program runs all year, with opportunities varying by design specialization. Details The position is remote and asynchronous - work independently from wherever you are. Flexible hours and the ability to work remotely, with no minimum commitment to hours. Project work includes and is not limited to developing domain-specific prompts/inputs and evaluating LLM responses. Dedicate time researching topics that are interesting to you, with the assistance of AI. Learn new skills while contributing to the changing world of AI across various disciplines. Placement into a project will be dependent on project availability. Qualifications Must have a bachelor's degree and have at least 2+ years of work experience in design Must have full-time work experience as a brand designer, product designer, digital designer, visual designer, creative or art directors Must have a design portfolio to showcase Ability to work independently and asynchronously within a distributed team and with AI research partners. Belief that your creative insight can surpass current AI in visualizing and explaining business concepts. Originally posted on Himalayas",
-   "first_seen": "2026-12-06",
    "last_seen": "2026-12-23"
   },
   {
@@ -25208,6 +25234,33 @@
    "last_seen": "2026-12-23"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/xsolla/jobs/graphic-designer-e-commerce-gaming",
+   "source": "Himalayas",
+   "title": "Graphic Designer \u2013 E-Commerce & Gaming",
+   "company": "Xsolla",
+   "url": "https://himalayas.app/companies/xsolla/jobs/graphic-designer-e-commerce-gaming?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Gaming",
+   "posted": "2026-12-02",
+   "pay": "USD 70,000-100,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "E-commerce",
+    "Figma",
+    "Adobe CC",
+    "Design systems",
+    "Accessibility"
+   ],
+   "description": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com. ABOUT YOU We are looking for a Graphic Designer \u2013 E-Commerce & Gaming who is highly collaborative, detail-oriented, and adaptable to join our creative team supporting high-velocity marketing work across e-commerce/corporate initiatives and gaming products . The best candidate will thrive in a fast-paced, highly collaborative environment and be excited to create performance-driven digital assets, evolve brand systems, and support multi-channel campaigns from concept to delivery . Strong visual design fundamentals (typography, composition, hierarchy, and brand consistency) are essential, along with experience producing assets for digital marketing, e-commerce experiences, and/or game marketing . The ability to manage multiple projects simultaneously, interpret stakeholder feedback quickly, and d \u2026 This includes 100% company-paid medical, dental, and vision plans, unlimited Flexible Time Off, and a personalized career roadmap for each employee. By investing in professional development through training and educational opportunities, we ensure that our team thrives both personally and professionally. Together, we\u2019re not just building a business; we\u2019re cultivating a community that values creativity, collaboration, and the transformative power of play. By submitting the following job application form, you consent to Xsolla processing your data for career-related inquiries and potential employment opportunities. We process your data in accordance with this Xsolla Privacy Notice for Job Applicants . Please direct any inquiries regarding your data privacy to . Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-23"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/duarte/jobs/senior-presentation-designer",
    "source": "Himalayas",
    "title": "Senior Presentation Designer",
@@ -25517,30 +25570,6 @@
    ],
    "description": "DLB Associates is a premier engineering and consulting firm specializing in innovative, mission-critical solutions across hyperscale data centers, advanced infrastructure, and high-performance building systems. With over four decades of expertise, we partner with some of the world\u2019s most influential companies to design and optimize environments that demand precision, scalability, and resilience. Join us and be part of a team where your voice matters, your work makes an impact, and your growth is a shared priority. Position Title : ICTDesignerIII Position Location : Remote - workvirtually fromanywhere in the United States Salary DLB recognizes salary ranges from jobboardsdo not necessarily reflect our pay ranges. In many instances we out-compete those ranges for well-qualified candidates. Job Summary TheICTDesignerIIIwill have the opportunity to work with senior design staff to advance their ICT design skills for commercial building design and construction. They will learn, through hands-on application, how to design a wide variety of low voltage projects. This person will work as part of the Engineering Team and interact closely with the Project Management Team to produce construction documents,assistin projectspecificationsandassistin the construction administration process. TheICTDesignerIIIwillreceive general instructions on routine work, detailed instructions on new projects,tasksor assignments. May work independently, consistently exercising discretion and independent judgment on individual work, or may work under immediate supervision. May serve as lead on routine pro \u2026 enge yourself and redefine standards in the AEC industry? Apply now and join our award-winning team!\u200b \u200bNOTICE TO THIRD PARTY AGENCIES: DLB does not accept unsolicited resumes from recruiters, employment agencies, or other staffing services. Unsolicited resumes include any resume or hiring document sent to DLB in the absence of a signed Service Agreement where DLB has expressly requested recruitment/staffing services specific to the position at hand. Any unsolicited resumes, including those submitted to hiring managers or other business leaders, will become the property of DLB and DLB will have the right to hire that candidate without reservation \u2013 no fee or other compensation will be owed or paid to the recruiter, employment agency, or other staffing service. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/exl-com/jobs/marketing-designer-direct-mail-digital",
-   "source": "Himalayas",
-   "title": "Marketing Designer- Direct Mail & Digital",
-   "company": "EXL",
-   "url": "https://himalayas.app/companies/exl-com/jobs/marketing-designer-direct-mail-digital?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-12-20",
-   "pay": "USD 53,000-70,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Branding",
-    "Print"
-   ],
-   "description": "Marketing Designer Remote, US $53,000-70,000 plus bonus plus benefits For more information on benefits and what we offer please visit us at The posted range is the hiring range for this role \u2014 a subset of the broader range available to employees over time \u2014 and reflects base salary across our national hiring scale. Final offers are based on several factors, including the candidate's skills and experience, internal pay equity, work location, market conditions for the role, and the specific scope and responsibilities of the position. The top of the range is reserved for candidates who notably exceed the requirements; the lower end applies to those with less experience or fewer preferred qualifications. For positions based in higher-cost zones (e.g., California, New York, New Jersey), actual compensation may exceed the posted range; your recruiter will share specifics during the process. We are seeking a talented and detail-oriented Senior Marketing Designer to support the development of integrated marketing campaigns across direct mail and digital channels for financial services, banking, lending, and insurance clients. This role is responsible for translating marketing strategy, customer insights, and campaign objectives into compelling creative solutions that drive engagement, acquisition, retention, and customer response. The designer should be capable of independently owning campaigns from concept through production. The ideal candidate combines strong visual design skills with an understanding of direct marketing, digital marketing, customer journey planning, and performance optimization. They are proficient in leveraging AI-powered creative tools and workflows to accelerate concept development, enhance creative quality, support content personalization, and improve production efficiency across print and digital channels. The candidate should demonstrate the ability to integrate emerging AI technologies responsibly while maintaining brand standards, compliance requirements, and creative excellence. Candidates must demonstrate practical experience incorporating AI-powered creative tools into the design process, including concept development, image creation, content ideation, personalization, and production workflows. A portfolio showcasing examples of AI-assisted creative development is strongly preferred. Originally posted on Himalayas",
-   "first_seen": "2026-12-20",
    "last_seen": "2026-12-23"
   },
   {
@@ -25928,6 +25957,30 @@
    ],
    "description": "Date Posted: 2026-10-12 Country: United States of America Location: US-KS-REMOTE Position Role Type: Remote U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access certain necessary systems. Security Clearance Type: None/Not Required Security Clearance Status: Not Required At RTX , the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world\u2019s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world. Join us and help shape the future of aerospace and defense. The following position is to join our RTX Enterprise Services team: The Enterprise Service Designer orchestrates cross-functional teams to design scalable, end-to-end enterprise services that deliver exceptional customer experiences and business value. By applying systems thinking and service design principles, this role facilitates the development of customer journeys, wing-to-wing value streams, service blueprints, workflows, and service roadmaps, aligning business, process, technology, and customer experience stakeholders to create standardized, digitally enabled service solutions. What You Will Do Core Responsibilities Orchestrate cross-functional teams to design end-to-end enterprise services. Facilitate the creation of w \u2026 40 days from the date the notice was posted. However, factors such as candidate flow and business necessity may require RTX to shorten or extend the application window. RTX is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability or veteran status, or any other applicable state or federal protected class. RTX provides affirmative action in employment for qualified Individuals with a Disability and Protected Veterans in compliance with Section 503 of the Rehabilitation Act and the Vietnam Era Veterans\u2019 Readjustment Assistance Act. Privacy Policy and Terms: Click on this link to read the Policy and Terms Originally posted on Himalayas",
    "first_seen": "2026-11-30",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/exl-com/jobs/marketing-designer-direct-mail-digital",
+   "source": "Himalayas",
+   "title": "Marketing Designer- Direct Mail & Digital",
+   "company": "EXL",
+   "url": "https://himalayas.app/companies/exl-com/jobs/marketing-designer-direct-mail-digital?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-20",
+   "pay": "USD 53,000-70,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Branding",
+    "Print"
+   ],
+   "description": "Marketing Designer Remote, US $53,000-70,000 plus bonus plus benefits For more information on benefits and what we offer please visit us at The posted range is the hiring range for this role \u2014 a subset of the broader range available to employees over time \u2014 and reflects base salary across our national hiring scale. Final offers are based on several factors, including the candidate's skills and experience, internal pay equity, work location, market conditions for the role, and the specific scope and responsibilities of the position. The top of the range is reserved for candidates who notably exceed the requirements; the lower end applies to those with less experience or fewer preferred qualifications. For positions based in higher-cost zones (e.g., California, New York, New Jersey), actual compensation may exceed the posted range; your recruiter will share specifics during the process. We are seeking a talented and detail-oriented Senior Marketing Designer to support the development of integrated marketing campaigns across direct mail and digital channels for financial services, banking, lending, and insurance clients. This role is responsible for translating marketing strategy, customer insights, and campaign objectives into compelling creative solutions that drive engagement, acquisition, retention, and customer response. The designer should be capable of independently owning campaigns from concept through production. The ideal candidate combines strong visual design skills with an understanding of direct marketing, digital marketing, customer journey planning, and performance optimization. They are proficient in leveraging AI-powered creative tools and workflows to accelerate concept development, enhance creative quality, support content personalization, and improve production efficiency across print and digital channels. The candidate should demonstrate the ability to integrate emerging AI technologies responsibly while maintaining brand standards, compliance requirements, and creative excellence. Candidates must demonstrate practical experience incorporating AI-powered creative tools into the design process, including concept development, image creation, content ideation, personalization, and production workflows. A portfolio showcasing examples of AI-assisted creative development is strongly preferred. Originally posted on Himalayas",
+   "first_seen": "2026-12-20",
    "last_seen": "2026-12-23"
   },
   {
