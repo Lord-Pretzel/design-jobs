@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:24:42+00:00",
+ "updated": "2026-12-26T16:42:31+00:00",
  "counts": {
   "Aquent": 44,
   "Company boards": 153,
@@ -8,7 +8,7 @@
   "Dribbble": 31,
   "Remote OK": 2,
   "Jobicy": 61,
-  "Himalayas": 1004
+  "Himalayas": 1006
  },
  "jobs": [
   {
@@ -1268,13 +1268,13 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Company boards:ogilvy:4757353005",
+   "id": "Company boards:ogilvy:4757364005",
    "source": "Company boards",
    "title": "2027 Ogilvy Creative Summer Internship",
    "company": "Ogilvy",
-   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
-   "city": "New York",
-   "state": "NY",
+   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
+   "city": "Chicago",
+   "state": "IL",
    "country": "",
    "workplace": "hybrid",
    "type": "Unknown",
@@ -1293,13 +1293,13 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Company boards:ogilvy:4757364005",
+   "id": "Company boards:ogilvy:4757353005",
    "source": "Company boards",
    "title": "2027 Ogilvy Creative Summer Internship",
    "company": "Ogilvy",
-   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
-   "city": "Chicago",
-   "state": "IL",
+   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
+   "city": "New York",
+   "state": "NY",
    "country": "",
    "workplace": "hybrid",
    "type": "Unknown",
@@ -2321,6 +2321,33 @@
    "last_seen": "2026-12-26"
   },
   {
+   "id": "Company boards:brex:8782403002",
+   "source": "Company boards",
+   "title": "Staff Brand Designer",
+   "company": "Brex",
+   "url": "https://www.brex.com/careers/8782403002?gh_jid=8782403002",
+   "city": "San Francisco",
+   "state": "CA",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Finance & Insurance",
+   "posted": "2026-09-03",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Branding",
+    "Figma",
+    "Adobe CC",
+    "Prototyping",
+    "Packaging"
+   ],
+   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do Brex is looking for a Staff brand designer to join the Design team, a cross-disciplinary group of creatives including product designers, brand designers, cont \u2026 Bonus points Motion, video, or illustration experience applied to brand systems or campaigns Experience art directing complex brand work with external creative partners Compensation The expected salary range for this role is $187,000 - $234,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-26"
+  },
+  {
    "id": "Company boards:brex:8782405002",
    "source": "Company boards",
    "title": "Staff Brand Designer",
@@ -2348,29 +2375,27 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Company boards:brex:8782403002",
+   "id": "Company boards:brex:8777953002",
    "source": "Company boards",
-   "title": "Staff Brand Designer",
+   "title": "Staff Product Designer",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8782403002?gh_jid=8782403002",
-   "city": "San Francisco",
-   "state": "CA",
+   "url": "https://www.brex.com/careers/8777953002?gh_jid=8777953002",
+   "city": "Seattle",
+   "state": "WA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
    "industry": "Finance & Insurance",
-   "posted": "2026-09-03",
+   "posted": "2026-09-02",
    "pay": "",
    "start": "",
    "duration": "",
    "tags": [
-    "Branding",
     "Figma",
-    "Adobe CC",
-    "Prototyping",
-    "Packaging"
+    "Packaging",
+    "Email"
    ],
-   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do Brex is looking for a Staff brand designer to join the Design team, a cross-disciplinary group of creatives including product designers, brand designers, cont \u2026 Bonus points Motion, video, or illustration experience applied to brand systems or campaigns Experience art directing complex brand work with external creative partners Compensation The expected salary range for this role is $187,000 - $234,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do You will work with Product and Engineering teams to successfully communicate, evolve, and execute a strong product design standard that showcases Brex as a le \u2026 ng on products in both B2B and B2C companies Experience writing/editing/contributing to documentation, training materials, and help articles to support product launches Compensation The expected salary range for this role is $240,000 - $300,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-26"
   },
@@ -2407,31 +2432,6 @@
    "url": "https://www.brex.com/careers/8777938002?gh_jid=8777938002",
    "city": "New York",
    "state": "NY",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Finance & Insurance",
-   "posted": "2026-09-02",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Packaging",
-    "Email"
-   ],
-   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do You will work with Product and Engineering teams to successfully communicate, evolve, and execute a strong product design standard that showcases Brex as a le \u2026 ng on products in both B2B and B2C companies Experience writing/editing/contributing to documentation, training materials, and help articles to support product launches Compensation The expected salary range for this role is $240,000 - $300,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "id": "Company boards:brex:8777953002",
-   "source": "Company boards",
-   "title": "Staff Product Designer",
-   "company": "Brex",
-   "url": "https://www.brex.com/careers/8777953002?gh_jid=8777953002",
-   "city": "Seattle",
-   "state": "WA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -3557,14 +3557,14 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Company boards:samsara:8358704",
+   "id": "Company boards:samsara:8358690",
    "source": "Company boards",
    "title": "Staff Product Designer",
    "company": "Samsara",
-   "url": "https://www.samsara.com/company/careers/roles/8358704?gh_jid=8358704",
+   "url": "https://www.samsara.com/company/careers/roles/8358690?gh_jid=8358690",
    "city": "",
    "state": "",
-   "country": "Canada",
+   "country": "",
    "workplace": "remote",
    "type": "Unknown",
    "industry": "Technology & Software",
@@ -3579,7 +3579,7 @@
     "Email",
     "Web"
    ],
-   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About this role: As a Staff Product Designer at Samsara, you will set a vision and ship work that shapes the way our customers and internal teams operate. You will partner closely with Product and Engineering leaders, set the interaction patterns and visual systems other designers build on, and build direct relationships with our most strategic customers. This is a remote role open to candidates residing in Canada. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact: helping to keep the l \u2026 quire any reasonable accommodations throughout the recruiting process. Our Commitment to Authenticity We use Tofu , a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara\u2019s Candidate Privacy Notice for more information. Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here .",
+   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About this role: As a Staff Product Designer at Samsara, you will set a vision and ship work that shapes the way our customers and internal teams operate. You will partner closely with Product and Engineering leaders, set the interaction patterns and visual systems other designers build on, and build direct relationships with our most strategic customers. This is a remote role open to candidates residing in the US. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact: helping to keep the l \u2026 quire any reasonable accommodations throughout the recruiting process. Our Commitment to Authenticity We use Tofu , a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara\u2019s Candidate Privacy Notice for more information. Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here .",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -3969,6 +3969,32 @@
    "last_seen": "2026-12-26"
   },
   {
+   "id": "Company boards:twitch:8792843002",
+   "source": "Company boards",
+   "title": "Director, Head of Creative",
+   "company": "Twitch",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792843002",
+   "city": "Los Angeles",
+   "state": "CA",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Gaming",
+   "posted": "2026-09-09",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Branding",
+    "Presentations",
+    "E-commerce"
+   ],
+   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-26"
+  },
+  {
    "id": "Company boards:twitch:8792844002",
    "source": "Company boards",
    "title": "Director, Head of Creative",
@@ -4001,32 +4027,6 @@
    "company": "Twitch",
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8792309002",
    "city": "San Francisco",
-   "state": "CA",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Gaming",
-   "posted": "2026-09-09",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Branding",
-    "Presentations",
-    "E-commerce"
-   ],
-   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "id": "Company boards:twitch:8792843002",
-   "source": "Company boards",
-   "title": "Director, Head of Creative",
-   "company": "Twitch",
-   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792843002",
-   "city": "Los Angeles",
    "state": "CA",
    "country": "",
    "workplace": "onsite",
@@ -6993,7 +6993,7 @@
     "E-commerce",
     "Apparel"
    ],
-   "description": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns What We're Looking For Proven experience editing for ecommerce, DTC, or fashion/jewelry brands Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise) Strong sense of pacing for short-form and product-focused content Able to take raw or B-roll-heavy footag \u2026 nication over Slack, with work tracked in Asana Scope & Structure Full-time, 40 hours per week, fully remote (outside the US) Engaged as a full-time international contractor through Deel, paid monthly in USD To Apply Please share: Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits How many short-form videos you typically edit in a full workday Your location, time zone, and the hours you can overlap with Pacific Time Please mention the word **INGENIOUSLY** and tag RNDguMjE3LjE4OS40Mw== when applying to show you read the job post completely (#RNDguMjE3LjE4OS40Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns What We're Looking For Proven experience editing for ecommerce, DTC, or fashion/jewelry brands Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise) Strong sense of pacing for short-form and product-focused content Able to take raw or B-roll-heavy footag \u2026 ay communication over Slack, with work tracked in Asana Scope & Structure Full-time, 40 hours per week, fully remote (outside the US) Engaged as a full-time international contractor through Deel, paid monthly in USD To Apply Please share: Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits How many short-form videos you typically edit in a full workday Your location, time zone, and the hours you can overlap with Pacific Time Please mention the word **INGENIOUSLY** and tag RMTM0LjMzLjcwLjk5 when applying to show you read the job post completely (#RMTM0LjMzLjcwLjk5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-26"
   },
@@ -7020,7 +7020,7 @@
     "Email",
     "E-commerce"
    ],
-   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ployment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RNDguMjE3LjE4OS40Mw== when applying to show you read the job post completely (#RNDguMjE3LjE4OS40Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ice - Employment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RMTM0LjMzLjcwLjk5 when applying to show you read the job post completely (#RMTM0LjMzLjcwLjk5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-26"
   },
@@ -10237,56 +10237,6 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/2d-graphic-design-image-editing-expert-gimp-remote",
-   "source": "Himalayas",
-   "title": "2D Graphic Design & Image Editing Expert (GIMP), Remote",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/2d-graphic-design-image-editing-expert-gimp-remote?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-11-28",
-   "pay": "USD 21-70 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Retouching"
-   ],
-   "description": "Role Title: 2D Graphic Design & Image Editing Expert (GIMP) Role Type: Contract Location: Remote In this role, you will use GIMP to complete real-world image editing tasks, record your screen, and explain your workflows step by step. Your expertise will help improve how AI systems understand and perform creative tasks. Scope of Work Perform image editing, photo retouching, and graphic design tasks using GIMP. Work with layers, backgrounds, colors, and other image editing tools. Demonstrate real-world GIMP workflows through screen recordings. Clearly explain and document each step of your editing process. Review image editing tasks and provide feedback to support AI model improvement. Ensure accuracy and quality in all completed tasks. Preferred Qualifications Strong hands-on experience using GIMP for professional image editing or graphic design. Must have access to GIMP and be comfortable recording and sharing your screen. Good understanding of image manipulation, photo retouching, and layer management. Ability to explain technical workflows clearly. Strong attention to detail and communication skills. Professional background in graphic design, digital art, or image editing. Experience documenting creative workflows or reviewing AI-generated images. Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/graphic-and-editorial-design-expert-remote",
-   "source": "Himalayas",
-   "title": "Graphic and Editorial Design Expert, Remote",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/graphic-and-editorial-design-expert-remote?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-11-28",
-   "pay": "USD 50-105 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Editorial",
-    "Figma",
-    "Adobe CC",
-    "Branding",
-    "Illustration"
-   ],
-   "description": "Role Title: Graphic and Editorial Design Expert Role Type: Contract Location: Remote Opportunity Snapshot Location: Fully remote, worldwide You\u2019ll need: Professional experience designing for print, web or publications for a company, studio, publisher or client Your tasks: Review designs and briefs, judge layout, readability and brief match, and explain your decisions in writing You\u2019ll review graphic and editorial design work and judge it: what works, what doesn\u2019t, and why. This is a good fit if you work as a graphic designer, editorial designer, layout designer or art director and make decisions about how a page, a publication or a brand piece looks and reads. Scope of Work Look at designs (posters, covers, page layouts, brand pieces) and judge which one is stronger for a given brief and audience. Check hierarchy, spacing, type choices, color and how text and images work together. Flag problems that would show up in production (wrong format, low resolution, margins, print color). Check that a design fits the brief and the brand or publication style. Write a short explanation for each decision so a reviewer can follow your reasoning. What we\u2019re looking for Professional work as a graphic designer, editorial designer, layout designer, publication designer, art director or brand designer. Daily use of professional tools such as InDesign, Illustrator, Photoshop or Figma. Experience with real jobs: briefs, revisions, production files and delivery to a client or publisher. Comfort explaining why one design works and another doesn\u2019t. Clear written English. Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/spiro/jobs/senior-graphic-designer-remote",
    "source": "Himalayas",
    "title": "Senior Graphic Designer - Remote",
@@ -10523,29 +10473,6 @@
     "Retouching"
    ],
    "description": "Role Title: Digital Artist Role Type: Contractor Location: Remote - US only micro1 is engaging Digital Artists to contribute their creative and technical expertise to a unique project focused on evaluating and enhancing AI-generated images. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. This opportunity is ideal for those who excel in visual analysis, detailed critique, and clear communication, leveraging both original creations and digital photography skills to advance the state of AI image modeling. Scope of Work Upload your own original digital images or photographs in line with provided project specifications. Conduct side-by-side evaluations of your artwork against AI-generated counterparts, documenting every visible difference and deviation. Identify and articulate issues related to anatomy, color, lighting, perspective, texture, and fine detail. Detect and describe common AI artifacts, including warped anatomy, smeared or broken textures, inconsistent shadows, and irregular reflections or text. Compose concise, visually precise written feedback using industry-standard terminology to describe each flaw, referencing specific locations within images. Deliver thorough, methodical reviews, prioritizing accuracy and visual detail over speed to maintain consistent quality across all assignments. Collaborate with project coordinators and other contributors to ensu \u2026 ital art, retouching, compositing, 3D rendering, graphic design, color grading, or photography, with a portfolio of original works. Proficiency in image editing and creation tools such as Photoshop, Lightroom, Procreate, Blender, or similar platforms. Exceptional written and verbal communication skills, with emphasis on descriptive and technical visual vocabulary. Demonstrated ability to detect subtle differences and accurately identify artifacts unique to AI-generated images. Basic understanding of AI image generation processes and knowledge of typical failure points (e.g., Midjourney, Stable Diffusion, Firefly, Flux experience is a plus). Experience in image evaluation, data annotation, or quality assurance in creative or technical projects is advantageous. Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/inkscape-design-specialist-remote-contract",
-   "source": "Himalayas",
-   "title": "Inkscape Design Specialist | Remote - Contract",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/inkscape-design-specialist-remote-contract?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-11-28",
-   "pay": "USD 25-70 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Illustration"
-   ],
-   "description": "Role Title: Inkscape Design Specialist Role Type: Contractor Location: Remote We are looking for experienced Inkscape specialists to support an AI training project. In this role, you will use Inkscape to complete real-world vector design tasks and explain your work step by step. Your expertise will help improve how AI systems understand graphic design workflows. Required Skills Inkscape Vector Graphics Design SVG Editing Graphic Design Illustration Logo Design Path Editing Scope of Work Create and edit vector graphics using Inkscape. Work with SVG files, illustrations, logos, and other design assets. Use Inkscape tools such as Bezier curves, node editing, layers, and path operations. Complete real-world design tasks and explain your workflow step by step. Review and improve existing vector designs. Create clear instructions and detailed prompts for advanced design tasks. Requirements Strong professional experience using Inkscape. Hands-on experience with vector graphics, SVG editing, and illustration. Good understanding of advanced Inkscape tools and design workflows. Access to Inkscape and ability to record your screen while completing tasks. English proficiency at B2 level or higher. Ability to explain technical and creative processes clearly. Preferred Qualifications A portfolio showcasing Inkscape or vector design projects. A relevant master's degree or PhD. Previous Human Data experience, such as data annotation, RLHF, or AI model evaluation. Originally posted on Himalayas",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-26"
   },
@@ -11312,33 +11239,6 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/graphic-designer-remote-contract",
-   "source": "Himalayas",
-   "title": "Graphic Designer | Remote - Contract",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/graphic-designer-remote-contract?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-12-10",
-   "pay": "USD 35-105 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Adobe CC",
-    "Branding",
-    "Illustration",
-    "Print"
-   ],
-   "description": "Role Title: Graphic Design Role Type: Contractor Location: Remote We are engaging Graphic Design experts to contribute creative expertise on a customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. Required Skills graphic design Scope of Work Deliver high-quality visual assets in alignment with provided guidelines and brand standards. Assess and critique existing graphic materials, providing actionable insights for enhancement and improvement. Create compelling digital illustrations, layouts, and graphics for diverse applications, ensuring consistency and innovation. Document and communicate creative decisions, methodologies, and design rationales clearly and thoroughly. Collaborate with project stakeholders via written and verbal channels to ensure deliverables meet expectations and requirements. Participate in iterative feedback cycles, refining and optimizing graphic outputs for clarity, usability, and impact. Maintain organized files and deliverables for seamless project handoffs and downstream usage. Preferred Qualifications Advanced proficiency in industry-standard graphic design tools (such as Adobe Creative Suite, Figma, or equivalent). Demonstrated portfolio showcasing expertise in digital, print, and/or branding projects. Exceptional written and verbal communication skills, with an emphasis on clarity and proactive collaboration. Experience providing constructive feedback and design critique in collaborative environments. Strong understanding of current design trends, visual storytelling, and user-centered design principles. Ability to manage multiple design deliverables, prioritize effectively, and work independently in a remote setting. Familiarity with AI, machine learning, or data-driven design workflows is a plus but not required. Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/paired-so/jobs/graphic-designer-for-a-us-dtc-brand",
    "source": "Himalayas",
    "title": "Graphic Designer for a US DTC Brand",
@@ -12064,33 +11964,6 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-contract",
-   "source": "Himalayas",
-   "title": "\ud83c\uddfa\ud83c\uddf8 UI/UX Designer - Remote, Contract",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-contract?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-12-02",
-   "pay": "USD 30-80 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Prototyping",
-    "Design systems",
-    "Accessibility",
-    "Branding"
-   ],
-   "description": "Role Title: UI/UX Designer Role Type: Contract Location: Remote (US Based) Required Skills Graphic Design UI/UX Design Typography Figma In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. Scope of Work Design visually compelling graphics, layouts, and interfaces that align with project objectives and user needs. Create and refine UI/UX wireframes, prototypes, and design systems using Figma. Apply advanced typography principles to enhance readability and brand consistency. Review, analyze, and provide feedback on design iterations with precision and clarity. Document design processes and articulate design decisions in both written and verbal formats. Contribute authentic, real-world insights on user interaction and usability best practices. Collaborate efficiently in a remote environment, submitting deliverables according to project milestones. Preferred Qualifications 5+ years of professional experience in Graphic or UI/UX Design, with a strong portfolio demonstrating impact. Expert-level proficiency in Figma and contemporary design tools. Deep understanding of typography, color theory, and layout design for digital products. Excellent written and verbal communication skills, with a focus on clarity and detail. Demonstrated ability to deliver constructive feedback and iterate on complex design challenges. Self-motivated contributor who thrives in autonomous, remote project settings. Familiarity with accessibility standards and inclusive design principles is a plus. Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/second-talent/jobs/facebook-ads-graphic-designer-us-market",
    "source": "Himalayas",
    "title": "Facebook Ads Graphic Designer - US Market",
@@ -12614,6 +12487,33 @@
    ],
    "description": "About Avalere Health United by one profound purpose: to reach EVERY PATIENT POSSIBLE . At Avalere Health , we ensure every patient is identified, treated, supported, and cared for. Equally. Our Advisory, Medical, and Marketing teams come together \u2013 powerfully and intentionally \u2013 to forge unconventional connections, building a future where healthcare is not a barrier and no patient is left behind. Achieving our mission starts with providing enriching, purpose-driven careers for our team that empower them to make a tangible impact on patient lives. We are committed to creating a culture where our employees are empowered to bring their whole selves to work and tap into the power of diverse backgrounds and skillsets to play a part in making a difference for every patient, everywhere. Our flexible approach to working allows our global teams to decide where they want to work, whether in-office or at home based on team and client need. Major city hubs in London, Manchester, Washington, D.C., and New York, and smaller offices globally, serve as collaboration hubs allowing our teams to come together when it matters. Homeworkers are equally supported, with dedicated social opportunities and resources. Our inclusive culture is at the heart of everything we do. We proudly support our employees in bringing their whole selves to work with our six Employee Network Groups \u2013 Diverse Ability, Family, Gender, LGBTQ+, Mental Health, and Race/Ethnicity. These groups provide opportunities to promote diversity, equity, and inclusion and to connect, learn, and socialise through regular meetings an \u2026 ith the option to work from anywhere across the globe two weeks each year. We provide 20 vacation days plus one personal well-being day, recognise 9 public holidays, along with gifted end-of-year holidays and an early Summer Friday finish in June, July, and August. Access free counselling through our employee assistance program and personalized health support. Our enhanced maternity, paternity, family leave, and fertility policies provide support across every stage of your family-planning journey. You can also benefit from continuous opportunities to professionally develop with on-demand training, support, and global mobility opportunities across the business. We encourage all applicants to read our candidate privacy notice before applying to Avalere Health . Originally posted on Himalayas",
    "first_seen": "2026-11-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/lumn-llc/jobs/graphic-designer",
+   "source": "Himalayas",
+   "title": "Graphic Designer",
+   "company": "LUMN, LLC",
+   "url": "https://himalayas.app/companies/lumn-llc/jobs/graphic-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-12-26",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Adobe CC",
+    "Branding",
+    "Illustration",
+    "Print",
+    "Presentations"
+   ],
+   "description": "LUMN is a quickly expanding marketing company that services hundreds of dental practices. We are looking for a truly amazing detail-oriented person to join our design team! This is a remote contract (1099) Graphic Design position that requires working knowledge and best practices in branding & brand presentation, web graphics, imagery, typography, and various print deliverables for client needs, and occasional wordpress help with Kadence. To be great at this job you need to understand brief interpretation regarding the industry, demographic, client values, typography, great tone and look/feel interpretation to execute a good brand, have creative and unique concepts, and color scheme/coordination. We have a world class Creative Director with who you will work with/mentor you and help you elevate your creative skill set along the way. Some additional design projects may be available pending skillset, availability, and bandwidth. NOTE: This will not involve ANY coding or case study research. (please provide a link to your portfolio with relevant experience) Necessary Skills - A very good working knowledge of the following: STRONG working knowledge of Adobe Illustrator, InDesign, and Photoshop Current brand and design trends and practices Polished and detailed design eye, precision matters (our clients are medical practitioners and need to look warm, friendly and professional) Creative & unique execution of design Ability to curb design pride and do what the client and/or the creative director needs. Needed to Start As of right now, our whole team is working remotely. This mean \u2026 erience with print design - willingness to learn if needed. Your experience matters more than a credential, your project execution matters more than your experience, but your attitude matters more than your project execution. Great attitude! THIS IS A MUST! We are a tight-knit team. Your attitude and personality matters just as much as your skill, if not more. Responsive communication (We use Slack) and quick (but reasonable) turnarounds. Company Culture - These are LUMN's core values and must be attributes you share: We Are Ridiculously Responsive Our Clients are our Friends We Take Pride in Our Craft We Are Givers (time, information, help) We practice Kaizen We Are Wise Stewards We Are Professional and Have Fun Salary: DOE - Either Hourly or by Project, TBD Originally posted on Himalayas",
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -13574,33 +13474,6 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/harold-jean-louis-inc/jobs/remote-internship-video-animator",
-   "source": "Himalayas",
-   "title": "REMOTE INTERNSHIP- Video Animator",
-   "company": "Harold Jean-Louis, Inc.",
-   "url": "https://himalayas.app/companies/harold-jean-louis-inc/jobs/remote-internship-video-animator?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Unknown",
-   "industry": "Not stated",
-   "posted": "2026-11-19",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Adobe CC",
-    "Illustration",
-    "Motion",
-    "Presentations",
-    "3D"
-   ],
-   "description": "Seeking a skilled, creative, driven animation designer/graphics designer to create short animated how to video\u2019s. In most cases, the script is fully written but there will be some projects where you will brainstorm with a team to write a script; create a storyboard, and ultimately create the animated videos. Requirements Strong skills in After Effects, flash, or 3D Studio Max, Video Editing (Premiere). Experience with the Adobe Creative Suite (especially InDesign, Photoshop, and Illustrator). You will be an outstanding visual storyteller who can communicate effectively through visuals Responsibilities include scriptwriting and storyboarding Please provide us with a portfolio of work examples. Currently enrolled in a bachelor\u2019s/ master\u2019s degree program in a related field. - Creative thinker and problem solver Knowledge of design fundamentals and principles - Motivation and passion Ability to work easily with different departments, or independently - Attention to detail - Prioritization skills Strong PPT and Keynote skills, including master slide and advanced animation skills We are seeking an intern that can work independently. The position will require a 10 - 15 hr. per week commitment. Students from any state within the United States are encouraged to apply. This internship will be done remotely- so all you need is an internet connection and you can do the work. All your information will be kept confidential according to EEO guidelines. Harold Jean-Louis, Inc. is part of a network that works on E-learning solutions. Within this network, employees get exposed to different industries and experiences. Industries that the teams will have access to are- podcasting, e-learning, manufacturing, and consulting. INTERNSHIP PROGRAM This fast-paced environment creates the perfect conditions to challenge everyone and provides a conducive space for each intern to get the most out of their time with the company. Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/performance-development-group/jobs/1099-visual-designers",
    "source": "Himalayas",
    "title": "1099 Visual Designers",
@@ -14167,6 +14040,31 @@
    "last_seen": "2026-12-26"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/icf/jobs/substation-physical-designer-remote",
+   "source": "Himalayas",
+   "title": "Substation Physical Designer - REMOTE",
+   "company": "ICF",
+   "url": "https://himalayas.app/companies/icf/jobs/substation-physical-designer-remote?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-26",
+   "pay": "USD 67,355-114,503 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Email",
+    "3D"
+   ],
+   "description": "Ready to make a difference? ICF is seeking a Substation Physical Designer to work on the physical layout design of high voltage substations at voltages from 12kV to 500kV with the goal of providing excellent quality work for our clients. We are a relentlessly client-focused group who are re-imagining, re-designing, and re-engineering the way electric utilities tackle industry problems. We are looking for passionate and innovative people who are constantly looking for ways to provide better quality engineering services for our clients. Why you will love working here: Quality of life: Fully remote, flexible schedule, work-life balance Investment in the community: Donation matching, volunteer opportunities Investment in you: Tuition reimbursement, access to professional development resources, 401k matching, Employee Stock Purchase Plan And many, many more (Ask your recruiter for more details!) The Ideal Candidate You are a highly motivated designer who takes pride in the services you provide. You ensure the project is done right and all deadlines are met. You should be proactive, self-sufficient, and able to productively work out of your home without supervision. You always strive to expand your knowledge and improve work processes to increase quality and efficiency. You are an active member of the team that works well with others and prioritizes the goals of the group. You enjoy taking on new responsibilities and learning new skill sets whenever needed. What you will be doing: Responsibilities include, but are not limited, the design and preparation of substation drawings tha \u2026 didates may require accommodation that involves the use of AI. If such an accommodation is needed, candidates are instructed to contact us in advance at . We are dedicated to providing the necessary support to ensure that all candidates have an equal opportunity to succeed. Pay Range There are multiple factors that are considered in determining final pay for a position, including, but not limited to, relevant work experience, skills, certifications and competencies that align to the specified role, geographic location, education and certifications as well as contract provisions regarding labor categories that are specific to the position. The pay range for this position based on full-time employment is: $67,355.00 - $114,503.00 Nationwide Remote Office (US99) Originally posted on Himalayas",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/crio/jobs/clinical-trial-study-design-specialist-data-management",
    "source": "Himalayas",
    "title": "Clinical Trial Study Design Specialist (Data Management)",
@@ -14236,33 +14134,6 @@
    ],
    "description": "Digital Animator - GenAI and Compositing (Temporary) Location: Remote Reporting to: Sr. Director of Animation $40-$50 per hour, depending on experience We invite YOU to be YOU! Pocket.watch is dedicated to surprising and delighting Generation Alpha, the most diverse generation yet, through digital-first content. We believe the best way to do that is by celebrating our differences, varied perspectives, and embracing all that makes us unique in a fair and equitable way. It\u2019s through our collective experiences that we innovate and unlock the infinite possibilities of the digital kid's landscape. Come play with us. Pocket.watch is currently seeking a talented Digital Animator that has the combined talents of compositing and animation and has embraced the addition of AI tools. The ideal candidate has 2+ years of Generative AI experience and 4 years of After Effects and Adobe CC experience. This is an excellent opportunity to get in on the ground floor of a trailblazing entertainment company and work with top industry executives. Responsibilities: Collaborate with other artists, directors and producers to create cutting edge visuals from concept to render. Complete shots and sequences using a combination of Gen AI workflows, Adobe CC tools, Compositing and Motion Graphics Work with the Director to break down scripts into sequences and shots focusing on visual storytelling. Other duties as assigned. Qualifications: Knowledge and Experience 4+ years of industry experience working with Adobe Creative Cloud applications including After Effects and Photoshop. 2+ years as a storyboard  \u2026 s, and other established protocols. Independent and self-driven; able to meet deadlines with minimal supervision in a fast-paced production environment. Work environment Work is remote and can be done in the environment of the employee\u2019s choosing. Physical demands Must have close visual acuity to perform the primary responsibilities of this position. Work is sedentary in nature and involves sitting most of the time. Must have good physical dexterity and the ability to constantly operate a computer, mouse, etc. Direct applicants only, please. PocketWatch, Inc. and its subsidiary and affiliated companies are Equal Opportunity Employers. Direct applicants only, please. PocketWatch, Inc. and its subsidiary and affiliated companies are Equal Opportunity Employers. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/prointegrate/jobs/ui-ux-designer",
-   "source": "Himalayas",
-   "title": "UI/UX Designer",
-   "company": "Prointegrate",
-   "url": "https://himalayas.app/companies/prointegrate/jobs/ui-ux-designer?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-12-25",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Prototyping",
-    "Design systems",
-    "Motion",
-    "Social"
-   ],
-   "description": "The Role We're looking for a UI/UX Designer with exceptional visual taste, strong product instincts, and a passion for crafting intuitive digital experiences. You'll own design across our websites, platforms, and digital products, translating complex workflows into elegant, intuitive, and scalable interfaces. This is a hands-on role for someone who thrives in a fast-moving environment, cares deeply about design quality, and knows how to leverage AI to accelerate creative exploration and execution. What You'll Be Doing Design beautiful, intuitive, and high-performing experiences across web, mobile, and internal platforms. Own the end-to-end design process, from early concepts and wireframes to high-fidelity interfaces and interactive prototypes. Build and evolve scalable design systems, ensuring consistency across products and experiences. Collaborate closely with engineering and product teams to turn complex requirements into polished, production-ready designs. Create compelling marketing assets, including landing pages, social media graphics, ads, email campaigns, and presentations. Leverage AI-powered design tools to accelerate ideation, asset creation, prototyping, and iteration. Continuously refine user experiences through feedback, usability insights, and thoughtful design decisions. Balance multiple projects, move quickly, and deliver exceptional work without compromising quality. What We're Looking For 3+ years of experience in UI/UX, product design, or a related discipline. An exceptional portfolio demonstrating outstanding visual design, UX thinking, and attention  \u2026 nment. Excellent communication skills and the ability to collaborate effectively across product, engineering, and marketing. Experience integrating AI tools into design workflows to improve creativity, speed, and output quality. Availability to collaborate during Pacific Time business hours . Preferred Qualifications Experience designing AI-native products, SaaS platforms, or complex B2B applications. Familiarity with frontend technologies and the ability to collaborate effectively with engineers on implementation details. Experience designing conversion-focused landing pages and digital marketing experiences. Familiarity with motion design, micro-interactions, or advanced prototyping. Experience working in early-stage startups or high-velocity product teams. Originally posted on Himalayas",
-   "first_seen": "2026-12-25",
    "last_seen": "2026-12-26"
   },
   {
@@ -17154,29 +17025,6 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/communications-marketing-design-expert-remote-contract",
-   "source": "Himalayas",
-   "title": "Communications/Marketing & Design Expert, Remote - Contract",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/communications-marketing-design-expert-remote-contract?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-12-04",
-   "pay": "USD 240-280 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Presentations"
-   ],
-   "description": "Role Title - Communications & Design Expert Role Type - Contract Location - Remote Required Skills: Professional written english Corporate communications Graphic design Content marketing Public relations Presentation design Information design Client deliverable review Messaging evaluation Feedback delivery Visual storytelling Audience analysis Attention to detail About the role We are looking for experienced Communications, Marketing, Public Relations, and Graphic Design professionals to review AI-generated documents, spreadsheets, and presentations. You will leverage your professional expertise to evaluate messaging, content structure, visual quality, and audience relevance while providing clear, actionable feedback. Requirements: At least 3 years of relevant full-time professional experience within the past 5 years. Strong professional written English. Experience creating or reviewing complex, client-facing professional deliverables. Hands-on experience shaping the messaging and structure of materials regularly produced for large audiences, multiple markets, business units, or a portfolio of clients. Relevant experience: Experience creating or reviewing professional reports, briefings, presentations, or guides in one or more of the following areas: Corporate communications. Product or content marketing. Sales enablement. Public relations and public affairs. Graphic design and information design. In-house or agency design. What we offer: Fully remote work. Contractor-based opportunity. The opportunity to help develop and improve AI-generated professional content. You don't need experience in all the areas listed above. If your background aligns with any of these specialties, we encourage you to apply! Originally posted on Himalayas",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/sme-careers/jobs/stem-technical-specialist-rubric-design",
    "source": "Himalayas",
    "title": "STEM & Technical Specialist \u2013 Rubric Design",
@@ -18798,33 +18646,6 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-full-time",
-   "source": "Himalayas",
-   "title": "UI/UX Designer | Remote - Full Time",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-full-time?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-23",
-   "pay": "USD 160,000-250,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Prototyping",
-    "Design systems",
-    "Motion",
-    "Social"
-   ],
-   "description": "Job Description Job Title: UI/UX Designer Job Type: Full-time Location: Remote The Role We're looking for a UI/UX Designer with exceptional visual taste, strong product instincts, and a passion for crafting intuitive digital experiences. You'll own design across our websites, platforms, and digital products, translating complex workflows into elegant, intuitive, and scalable interfaces. This is a hands-on role for someone who thrives in a fast-moving environment, cares deeply about design quality, and knows how to leverage AI to accelerate creative exploration and execution. Required Skills Ui/ux & product design Visual design & design systems Figma & interactive prototyping Ai-assisted design workflows What You'll Be Doing Design beautiful, intuitive, and high-performing experiences across web, mobile, and internal platforms. Own the end-to-end design process, from early concepts and wireframes to high-fidelity interfaces and interactive prototypes. Build and evolve scalable design systems, ensuring consistency across products and experiences. Collaborate closely with engineering and product teams to turn complex requirements into polished, production-ready designs. Create compelling marketing assets, including landing pages, social media graphics, ads, email campaigns, and presentations. Leverage AI-powered design tools to accelerate ideation, asset creation, prototyping, and iteration. Continuously refine user experiences through feedback, usability insights, and thoughtful design decisions. Balance multiple projects, move quickly, and deliver exceptional work without co \u2026 onment. Excellent communication skills and the ability to collaborate effectively across product, engineering, and marketing. Experience integrating AI tools into design workflows to improve creativity, speed, and output quality. Availability to collaborate during Pacific Time business hours. Preferred Qualifications Experience designing AI-native products, SaaS platforms, or complex B2B applications. Familiarity with frontend technologies and the ability to collaborate effectively with engineers on implementation details. Experience designing conversion-focused landing pages and digital marketing experiences. Familiarity with motion design, micro-interactions, or advanced prototyping. Experience working in early-stage startups or high-velocity product teams. Originally posted on Himalayas",
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-12-26"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/altr-solutions-inc/jobs/product-designer",
    "source": "Himalayas",
    "title": "Product Designer",
@@ -19144,6 +18965,54 @@
    "tags": [],
    "description": "Wilcore is hiring a Service Designer to support an enterprise cloud-based data and analytics platform for a federal health agency. The platform provides governed data storage, engineering and analytics tools, platform integrations, and policy controls for data practitioners across the enterprise. In this role you will streamline and modernize the platform's intake and onboarding to reduce time-to-value for customers, improve their experience, and increase visibility, and you will develop the service blueprints and change management approach that sustain adoption of platform capabilities over time. What you'll be doing: Contract Contingency Notice: This position is contingent upon contract award. Employment offers will be extended only upon successful contract award and client approval. Candidates may be considered and interviewed in advance to support rapid onboarding should the contract be awarded. Operate a Unified Intake Workflow: Optimize, publish, and operate a unified, well-documented intake workflow with automated tracking and clear status visibility for platform teams and customers. The workflow includes standardized request types, SLAs, roles and responsibilities, and escalation paths, and you will continuously improve service workflows to make them more streamlined, transparent, and efficient. Implement a Platform Routing Model: Implement a routing model that directs requests to the right platform and service lane, with published decision criteria and handoffs. Coordinate enterprise touchpoints required for onboarding by triggering the correct processes and record \u2026 evant Disciplinary Expertise: Expertise in the disciplines and technical areas related to the customer intake, onboarding, and enablement tasks described above. Bonus if you have: Experience facilitating change management and process improvement in a federal context Bachelor\u2019s degree in a relevant field is required. 10+ years of relevant professional experience is required. Applicants must be authorized to work in the United States. Must be able to obtain and maintain a federal Public Trust (Tier 2 / Moderate Risk) background investigation. Must reside and perform all work within the continental United States. Availability to attend meetings with client stakeholders between 8:00 a.m. and 6:00 p.m. Eastern Time. This position is contingent upon contract award. Originally posted on Himalayas",
    "first_seen": "2026-12-12",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/icf/jobs/substation-protection-control-designer-remote-9020735793",
+   "source": "Himalayas",
+   "title": "Substation Protection & Control Designer - Remote",
+   "company": "ICF",
+   "url": "https://himalayas.app/companies/icf/jobs/substation-protection-control-designer-remote-9020735793?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-11-24",
+   "pay": "USD 67,355-114,503 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Email"
+   ],
+   "description": "Ready to make a difference? ICF is seeking a Substation P&C Designer, to work on the design of relay and protection and control projects on high voltage substations at voltages from 12kV to 500kV under the direction of the Electrical Project Lead. We are a relentlessly client-focused group who are re-imagining, re-designing, and re-engineering the way electric utilities tackle industry problems. We're seeking passionate and innovative people who are constantly looking for ways to provide better quality engineering services for our clients. Why you will love working here: Quality of life: Flexible workplace arrangements, work-life balance Investment in you: Tuition reimbursement, access to professional development resources, 401k matching, Employee Stock Purchase Plan Investment of the community: Donation matching, volunteer opportunities And many, many more (Ask your recruiter for more details!) What you will be doing: Responsibilities include, but are not limited, to the design and preparation of the following Protection and Control Drawings: Substation Relay One Lines and Three Lines AC/DC Schematics Substation Panel Layouts Substation Wiring Diagram and Cable Schedule SCADA and Communication Diagrams Point to Point Wiring Diagrams Coordination with physical, settings, and drafting disciplines to ensure quality deliverables Interpret and incorporate vendor information into design deliverables Apply client standards related to the work Perform/ensure company\u2019s Quality assurance/Quality Control (QA/QC) processes are being followed on all design packages Continuous improveme \u2026 ndidates may require accommodation that involves the use of AI. If such an accommodation is needed, candidates are instructed to contact us in advance at . We are dedicated to providing the necessary support to ensure that all candidates have an equal opportunity to succeed. Pay Range There are multiple factors that are considered in determining final pay for a position, including, but not limited to, relevant work experience, skills, certifications and competencies that align to the specified role, geographic location, education and certifications as well as contract provisions regarding labor categories that are specific to the position. The pay range for this position based on full-time employment is: $67,355.00 - $114,503.00Nationwide Remote Office (US99) Originally posted on Himalayas",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/pavago/jobs/cabinet-designer-3455874879",
+   "source": "Himalayas",
+   "title": "Cabinet Designer",
+   "company": "Pavago",
+   "url": "https://himalayas.app/companies/pavago/jobs/cabinet-designer-3455874879?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-11-20",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Presentations"
+   ],
+   "description": "Cabinet designer Key Responsibilities Cabinet Design & Drafting : Produce accurate, detailed cabinet drawings and layouts using 2020 Design software, ensuring every project meets Cabry Design's quality and specification standards. Client-Ready Documentation : Prepare complete design packages including elevations, floor plans, and cut lists that are ready for client presentation and production hand-off. Design Iteration : Incorporate feedback from the internal team and clients into revised drawings efficiently, managing multiple revision cycles without losing accuracy or detail. Specification & Material Selection : Apply knowledge of cabinet construction, hardware, and finish options to select appropriate materials and components for each project. Cross-Team Coordination : Collaborate with the design and production teams at Cabry Design to ensure designs are buildable, on schedule, and aligned with project scope. Required Experience & Skills Demonstrated hands-on experience using 2020 Design software for cabinet layout, rendering, and documentation. Solid understanding of cabinet construction methods, joinery, hardware systems, and industry standard dimensions. Ability to read and produce accurate architectural drawings and translate client briefs into detailed, workable designs. Strong attention to detail and a track record of delivering clean, error-free design files ready for production. Clear written and verbal communication skills in English, sufficient to coordinate with colleagues and understand client requirements. Perfect Fit / Culture Takes full ownership of a desi \u2026 d design process while also flagging improvements when they spot a better way to do something. Typical Day You start the day by reviewing your active project queue and picking up any overnight feedback from the team. Most of your time is spent inside 2020 Design, building out cabinet layouts, refining elevations, and preparing documentation for production or client review. You may jump on a short coordination call with a colleague in the design department to align on a spec detail or resolve a measurement question. By the end of the day you have updated files uploaded and any outstanding questions flagged, so the project keeps moving without delay. Salary / Hours / Location Location : Remote, open to candidates in the Philippines, Pakistan, and Latin America. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
    "last_seen": "2026-12-26"
   },
   {
@@ -21893,29 +21762,6 @@
    "last_seen": "2026-12-26"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ux-ui-designer-remote-contact",
-   "source": "Himalayas",
-   "title": "UX/UI Designer | Remote - Contact",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/ux-ui-designer-remote-contact?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-11-25",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Web"
-   ],
-   "description": "Role Title: UX/UI Designer Role Type: Contractor Location: Remote - Northern America, Latin America, Europe, UK, Oceania. We are engaging UX/UI Designers to participate in a dynamic project focused on video annotation for advanced robotic arm tasks. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. As a contributor, you will assess and annotate videos of robotic arms completing various procedures, ensuring each session is accurately graded according to established guidelines. This opportunity is ideal for detail-oriented professionals interested in the intersection of UX/UI, video analysis, and AI training. Required Skills video annotation data labeling attention to detail written communication time management video annotation tools collaboration Scope of Work Review video footage of robotic arms completing specific tasks and annotate sessions as instructed. Apply detailed, accurate tags and grading based on provided guidelines and project requirements. Utilize video annotation tools to mark key actions, behaviors, and outcomes within each session. Document observations and rationales clearly and concisely for each annotated task. Collaborate with project trainers and fellow contributors to ensure consistency and quality across annotations. Provide feedback to enhance labeling guidelines and annotation processes as the project evolves. Meet project deliverables by o \u2026 pleted annotations within requested timeframes. Preferred Qualifications Background in UX/UI design, web design, video/music editing, photography, filmmaking, audiovisual production, robotics, or engineering (mechanical/electronics). Proven experience with video annotation or data labeling, ideally for AI training or machine learning purposes. Exceptional attention to detail, with a track record of producing high-quality, precise work. Strong written communication skills for clear documentation and collaboration. Familiarity with video annotation tools and digital content review workflows. Experience in collaborative project environments and comfort working with remote teams. Interest in robotics, advanced technologies, or AI-driven projects is a strong plus. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/figma/jobs/director-product-design-ai-context",
    "source": "Himalayas",
    "title": "Director, Product Design - AI & Context",
@@ -22092,31 +21938,6 @@
     "Packaging"
    ],
    "description": "Description/Responsibilities Our Staff Product Designer operates across teams, products, and strategic initiatives to create alignment, consistency, and scale. In this role you will serve as a senior design leader and strategic partner who drives organizational impact through influence rather than formal people management. Our ideal candidate balances deep craft expertise with product strategy, systems thinking, organizational leadership, and business acumen. Responsibilities: Strategic Design Leadership Lead large-scale initiatives spanning multiple products, customer journeys, or business domains. Drive alignment across teams around customer experience strategy and priorities. Identify opportunities for experience improvements across the product ecosystem. Establish best practices that improve consistency, efficiency, and quality. Design Systems & Governance Lead the evolution and governance of design systems and standards. Define reusable frameworks, interaction patterns, and scalable solutions. Partner with engineering teams to ensure successful implementation and adoption. Organizational Influence Serve as a trusted advisor to product and business leadership. Mentor senior designers and elevate overall design maturity. Facilitate decision-making across teams and functions. Champion accessibility, inclusive design, and customer-centered thinking throughout the organization. Scope of Ownership Owns: Multiple product areas Cross-product initiatives Design standards and best practices Design system evolution Influences: Multiple teams Directors and senior leaders Product p \u2026 providing access to in-person and virtual physical activity, social and mental enrichment programs, as well as a full suite of physical medicine and integrative health services. Our suite of services support health plans, employers, health systems and providers nationwide as they seek to reduce costs and improve health outcomes. Learn more at TivityHealth. Tivity Health is an equal employment opportunity employer and is committed to a proactive program of diversity development. Tivity Health will continue to recruit, hire, train, and promote into all job levels without regard to race, religion, gender, marital status, familial status, national origin, age, mental or physical disability, sexual orientation, gender identity, source of income, or veteran status. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/design-frontend-specialist-remote-contract",
-   "source": "Himalayas",
-   "title": "\ud83c\udf0d Design & Frontend Specialist, Remote - Contract",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/design-frontend-specialist-remote-contract?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-12-02",
-   "pay": "USD 90-140 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Design systems",
-    "Accessibility"
-   ],
-   "description": "Role Title: Design & Frontend Specialist Role Type: Contractor Location: Remote Required Skills: Product Design UX Design & User Research UI/Visual Design Design Systems (Figma) Frontend Engineering (JavaScript/Typescript React or Comparable) Accessibility Design & Techinical Rationale Writing Design Docs Research Reports RFCs/ADRs Trade-Offs Analysis Synthesis of Complex Information Analytical Writing Attention To Detail In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. This opportunity is ideal for professionals who excel at explaining the 'why' behind their design and technical decisions, and who are passionate about producing thorough, thoughtful written deliverables. Rather than execution, your primary contributions will be analytical and explanatory, focusing on trade-offs, constraints, user impact, and communicating complex concepts to varied audiences. Scope of Work: Analyze product and design challenges, and articulate decision-making rationales in clear, structured written English. Draft and refine design documents, usability reports, research summaries, RFCs/ADRs, and related analytical materials. Synthesize complex design and technical information into accessible, well-organized content tailored for diverse audiences. Evaluate and write about design systems (especially Figma workflows), accessibility considerations, and frontend architecture trade-offs.  \u2026 duct design, UX, UI/visual design, or frontend engineering (JavaScript/TypeScript, React or comparable frameworks). Demonstrated expertise in producing high-quality written deliverables (design docs, case studies, design system documentation, usability reports, RFCs/ADRs). Strong analytical skills with the ability to synthesize and clearly communicate complex or nuanced information. Proficiency with Figma and contemporary design systems, along with deep familiarity with accessibility best practices. Exceptional attention to detail and precision in analytical writing. Experience articulating and justifying technical or design trade-offs in written form for stakeholders. Background with leading universities or highly regarded organizations is especially valued. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-26"
   },
@@ -24507,30 +24328,6 @@
     "Illustration"
    ],
    "description": "Location: Remote. The role You'll turn graphics and illustration into motion. Explainers, brand videos, launch videos, social, UI animation. Real briefs, never spec. What you'll do Design and animate across launch videos, commercials, product explainers, social content, and brand campaigns Translate creative direction and storyboards into motion that nails the intended tone, pacing, and feel Export production-ready Lottie files and UI animations for handoff Work in tight cycles, first WIP fast, refine continuously Iterate quickly on feedback from creative leads and clients without losing the craft Work closely with producers, editors, designers, art directors, and illustrators What we're looking for A reel that shows timing, easing, and restraint Strong After Effects (expressions, rigging, clean comp management) Production experience exporting Lottie and UI animations The ability and appetite to work with AI video and image generation tools Comfortable in Figma, able to bring designs from Figma into After Effects You take feedback fast and integrate it without friction Nice to have Rive for product and UI motion Cavalry for procedural and generative motion Light 3D (C4D or Blender) for hybrid pieces Not for you if You need a locked brief and a long runway per task You take notes personally Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/mcneel-rhinoceros-3d-specialist-remote",
-   "source": "Himalayas",
-   "title": "McNeel Rhinoceros 3D Specialist, Remote",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/mcneel-rhinoceros-3d-specialist-remote?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-11-28",
-   "pay": "USD 150-150 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "3D",
-    "Packaging"
-   ],
-   "description": "Pay: Up to $150/hr Type: Contract Location: Remote Skills & technologies Geometry Repair Product Design Rhino Grasshopper Architecture 3D CAD Screen Recording AI Training Rhinoceros 3D NURBS Industrial Design Surface Modeling Key responsibilities Create realistic Rhino tasks: Develop professional 3D modeling challenges and document the task objectives and context. Prepare the work environment: Ensure Rhino, required models, reference drawings, plugins, and supporting assets are available before recording. Record task execution: Capture the steps involved in completing the Rhino task on your computer. Demonstrate professional modeling: Perform workflows involving NURBS surfaces, curves, solids, Boolean operations, model repairs, complex geometry, and design refinements. Document task context: Explain the intended model, source geometry, design constraints, and expected deliverable. Validate geometry: Check surface continuity, object integrity, units, tolerances, and downstream compatibility. Maintain submission quality: Ensure recordings, project files, and model outputs follow project guidelines. Your profile 3+ years of professional experience using Rhino in industrial design, product development, architecture, engineering, jewelry design, or related 3D modeling work. Strong proficiency in McNeel Rhinoceros 3D, including NURBS curves and surfaces, solids, Boolean operations, surface continuity, object organization, and geometry editing. Professional experience in commercial/industrial design, architecture, product design, mechanical design, or related creative engineering  \u2026 , reference images, plugins, and other necessary assets. A shareable professional portfolio is required, demonstrating 3D models, surface designs, industrial products, architectural geometry, or professional design packages. Strong attention to detail when evaluating geometry, surface continuity, naked edges, model tolerance, topology, and export integrity. Comfortable recording computer-based modeling workflows and managing technical project files. Reliable, self-directed, and capable of working independently in a remote contractor environment. English proficiency is not mandatory. Applicants from all language backgrounds are welcome. Previous experience with technical demonstrations, modeling tutorials, workflow documentation, or AI data training is a plus. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-26"
   },
@@ -27305,6 +27102,30 @@
    "last_seen": "2026-12-26"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/princeton10/jobs/associate-creative-director-copy",
+   "source": "Himalayas",
+   "title": "Associate Creative Director, Copy",
+   "company": "Princeton10",
+   "url": "https://himalayas.app/companies/princeton10/jobs/associate-creative-director-copy?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Healthcare & Wellness",
+   "posted": "2026-11-19",
+   "pay": "USD 140,000-190,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Branding",
+    "Presentations"
+   ],
+   "description": "We are looking for an Associate Creative Director, Copy to join our team. You will be responsible for driving creative strategies for our pharmaceutical clients. You have deep knowledge of pharmaceutical regulations and an ability to lead creative teams. You will lead a small team of copywriters. You will report to the Creative Director, Copy. This role is open to remote candidates in the United States with a preference for candidates in the Eastern time zone. Responsibilities Drive strategic, big-picture discussions. Lead briefs and presentations for pharmaceutical brands and serve as the copy expert for a brand across their HCP and DTC business Build strong client relationships through creative collaboration & support Present creative concepts and strategies to clients, collaborating with cross-functional teams. Provide insight and expertise about the brands, disease states, clinical trials and data, and competitive products, as well as on all relevant media and technology Determine skills and timing needed to achieve a successful campaign Accountable for producing assets that deliver on the defined creative strategy Assist in managing day-to-day operations of the copy team, including setting priorities, assigning resources, and ensuring project goals are achieved Work with the CDs to motivate and encourage the creative team to grow while maintaining strong collaborative relationships with other internal stakeholders. Stay abreast of industry, competitor, and cultural trends, pulling these references into creative ideas; influence industry trends and contribute to shaping \u2026 ith us? Apply online today. For this role, a copy of your work portfolio will also be required for future interview stages. Not an agency* The layer-laden teams. The prehistoric processes. The impersonal, ego-driven dog-and-pony shows. Take what you think you know about agencies and burn it. P10 was born of the idea that if something isn\u2019t working\u2014or could work better\u2014change it. And that\u2019s exactly what we did. We know that what we\u2019re not makes us who we are. And we\u2019re not just another agency. We are people driven by a palpable passion and purpose, felt by our clients from the very first conversation. P10 brings together a team of diverse, remote-only seasoned professionals to deliver exceptional value for our clients. Dare to do something different - join us. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-26"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/chainguard/jobs/sr-creative-producer-brand",
    "source": "Himalayas",
    "title": "Sr. Creative Producer, Brand",
@@ -27936,6 +27757,309 @@
    "last_seen": "2026-12-26"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/2d-graphic-design-image-editing-expert-gimp-remote",
+   "source": "Himalayas",
+   "title": "2D Graphic Design & Image Editing Expert (GIMP), Remote",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/2d-graphic-design-image-editing-expert-gimp-remote?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-11-28",
+   "pay": "USD 21-70 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Retouching"
+   ],
+   "description": "Role Title: 2D Graphic Design & Image Editing Expert (GIMP) Role Type: Contract Location: Remote In this role, you will use GIMP to complete real-world image editing tasks, record your screen, and explain your workflows step by step. Your expertise will help improve how AI systems understand and perform creative tasks. Scope of Work Perform image editing, photo retouching, and graphic design tasks using GIMP. Work with layers, backgrounds, colors, and other image editing tools. Demonstrate real-world GIMP workflows through screen recordings. Clearly explain and document each step of your editing process. Review image editing tasks and provide feedback to support AI model improvement. Ensure accuracy and quality in all completed tasks. Preferred Qualifications Strong hands-on experience using GIMP for professional image editing or graphic design. Must have access to GIMP and be comfortable recording and sharing your screen. Good understanding of image manipulation, photo retouching, and layer management. Ability to explain technical workflows clearly. Strong attention to detail and communication skills. Professional background in graphic design, digital art, or image editing. Experience documenting creative workflows or reviewing AI-generated images. Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/graphic-and-editorial-design-expert-remote",
+   "source": "Himalayas",
+   "title": "Graphic and Editorial Design Expert, Remote",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/graphic-and-editorial-design-expert-remote?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-11-28",
+   "pay": "USD 50-105 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Editorial",
+    "Figma",
+    "Adobe CC",
+    "Branding",
+    "Illustration"
+   ],
+   "description": "Role Title: Graphic and Editorial Design Expert Role Type: Contract Location: Remote Opportunity Snapshot Location: Fully remote, worldwide You\u2019ll need: Professional experience designing for print, web or publications for a company, studio, publisher or client Your tasks: Review designs and briefs, judge layout, readability and brief match, and explain your decisions in writing You\u2019ll review graphic and editorial design work and judge it: what works, what doesn\u2019t, and why. This is a good fit if you work as a graphic designer, editorial designer, layout designer or art director and make decisions about how a page, a publication or a brand piece looks and reads. Scope of Work Look at designs (posters, covers, page layouts, brand pieces) and judge which one is stronger for a given brief and audience. Check hierarchy, spacing, type choices, color and how text and images work together. Flag problems that would show up in production (wrong format, low resolution, margins, print color). Check that a design fits the brief and the brand or publication style. Write a short explanation for each decision so a reviewer can follow your reasoning. What we\u2019re looking for Professional work as a graphic designer, editorial designer, layout designer, publication designer, art director or brand designer. Daily use of professional tools such as InDesign, Illustrator, Photoshop or Figma. Experience with real jobs: briefs, revisions, production files and delivery to a client or publisher. Comfort explaining why one design works and another doesn\u2019t. Clear written English. Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/inkscape-design-specialist-remote-contract",
+   "source": "Himalayas",
+   "title": "Inkscape Design Specialist | Remote - Contract",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/inkscape-design-specialist-remote-contract?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-11-28",
+   "pay": "USD 25-70 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Illustration"
+   ],
+   "description": "Role Title: Inkscape Design Specialist Role Type: Contractor Location: Remote We are looking for experienced Inkscape specialists to support an AI training project. In this role, you will use Inkscape to complete real-world vector design tasks and explain your work step by step. Your expertise will help improve how AI systems understand graphic design workflows. Required Skills Inkscape Vector Graphics Design SVG Editing Graphic Design Illustration Logo Design Path Editing Scope of Work Create and edit vector graphics using Inkscape. Work with SVG files, illustrations, logos, and other design assets. Use Inkscape tools such as Bezier curves, node editing, layers, and path operations. Complete real-world design tasks and explain your workflow step by step. Review and improve existing vector designs. Create clear instructions and detailed prompts for advanced design tasks. Requirements Strong professional experience using Inkscape. Hands-on experience with vector graphics, SVG editing, and illustration. Good understanding of advanced Inkscape tools and design workflows. Access to Inkscape and ability to record your screen while completing tasks. English proficiency at B2 level or higher. Ability to explain technical and creative processes clearly. Preferred Qualifications A portfolio showcasing Inkscape or vector design projects. A relevant master's degree or PhD. Previous Human Data experience, such as data annotation, RLHF, or AI model evaluation. Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/graphic-designer-remote-contract",
+   "source": "Himalayas",
+   "title": "Graphic Designer | Remote - Contract",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/graphic-designer-remote-contract?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-12-10",
+   "pay": "USD 35-105 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Adobe CC",
+    "Branding",
+    "Illustration",
+    "Print"
+   ],
+   "description": "Role Title: Graphic Design Role Type: Contractor Location: Remote We are engaging Graphic Design experts to contribute creative expertise on a customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. Required Skills graphic design Scope of Work Deliver high-quality visual assets in alignment with provided guidelines and brand standards. Assess and critique existing graphic materials, providing actionable insights for enhancement and improvement. Create compelling digital illustrations, layouts, and graphics for diverse applications, ensuring consistency and innovation. Document and communicate creative decisions, methodologies, and design rationales clearly and thoroughly. Collaborate with project stakeholders via written and verbal channels to ensure deliverables meet expectations and requirements. Participate in iterative feedback cycles, refining and optimizing graphic outputs for clarity, usability, and impact. Maintain organized files and deliverables for seamless project handoffs and downstream usage. Preferred Qualifications Advanced proficiency in industry-standard graphic design tools (such as Adobe Creative Suite, Figma, or equivalent). Demonstrated portfolio showcasing expertise in digital, print, and/or branding projects. Exceptional written and verbal communication skills, with an emphasis on clarity and proactive collaboration. Experience providing constructive feedback and design critique in collaborative environments. Strong understanding of current design trends, visual storytelling, and user-centered design principles. Ability to manage multiple design deliverables, prioritize effectively, and work independently in a remote setting. Familiarity with AI, machine learning, or data-driven design workflows is a plus but not required. Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-contract",
+   "source": "Himalayas",
+   "title": "\ud83c\uddfa\ud83c\uddf8 UI/UX Designer - Remote, Contract",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-contract?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-12-02",
+   "pay": "USD 30-80 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Prototyping",
+    "Design systems",
+    "Accessibility",
+    "Branding"
+   ],
+   "description": "Role Title: UI/UX Designer Role Type: Contract Location: Remote (US Based) Required Skills Graphic Design UI/UX Design Typography Figma In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. Scope of Work Design visually compelling graphics, layouts, and interfaces that align with project objectives and user needs. Create and refine UI/UX wireframes, prototypes, and design systems using Figma. Apply advanced typography principles to enhance readability and brand consistency. Review, analyze, and provide feedback on design iterations with precision and clarity. Document design processes and articulate design decisions in both written and verbal formats. Contribute authentic, real-world insights on user interaction and usability best practices. Collaborate efficiently in a remote environment, submitting deliverables according to project milestones. Preferred Qualifications 5+ years of professional experience in Graphic or UI/UX Design, with a strong portfolio demonstrating impact. Expert-level proficiency in Figma and contemporary design tools. Deep understanding of typography, color theory, and layout design for digital products. Excellent written and verbal communication skills, with a focus on clarity and detail. Demonstrated ability to deliver constructive feedback and iterate on complex design challenges. Self-motivated contributor who thrives in autonomous, remote project settings. Familiarity with accessibility standards and inclusive design principles is a plus. Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/harold-jean-louis-inc/jobs/remote-internship-video-animator",
+   "source": "Himalayas",
+   "title": "REMOTE INTERNSHIP- Video Animator",
+   "company": "Harold Jean-Louis, Inc.",
+   "url": "https://himalayas.app/companies/harold-jean-louis-inc/jobs/remote-internship-video-animator?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Unknown",
+   "industry": "Not stated",
+   "posted": "2026-11-19",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Adobe CC",
+    "Illustration",
+    "Motion",
+    "Presentations",
+    "3D"
+   ],
+   "description": "Seeking a skilled, creative, driven animation designer/graphics designer to create short animated how to video\u2019s. In most cases, the script is fully written but there will be some projects where you will brainstorm with a team to write a script; create a storyboard, and ultimately create the animated videos. Requirements Strong skills in After Effects, flash, or 3D Studio Max, Video Editing (Premiere). Experience with the Adobe Creative Suite (especially InDesign, Photoshop, and Illustrator). You will be an outstanding visual storyteller who can communicate effectively through visuals Responsibilities include scriptwriting and storyboarding Please provide us with a portfolio of work examples. Currently enrolled in a bachelor\u2019s/ master\u2019s degree program in a related field. - Creative thinker and problem solver Knowledge of design fundamentals and principles - Motivation and passion Ability to work easily with different departments, or independently - Attention to detail - Prioritization skills Strong PPT and Keynote skills, including master slide and advanced animation skills We are seeking an intern that can work independently. The position will require a 10 - 15 hr. per week commitment. Students from any state within the United States are encouraged to apply. This internship will be done remotely- so all you need is an internet connection and you can do the work. All your information will be kept confidential according to EEO guidelines. Harold Jean-Louis, Inc. is part of a network that works on E-learning solutions. Within this network, employees get exposed to different industries and experiences. Industries that the teams will have access to are- podcasting, e-learning, manufacturing, and consulting. INTERNSHIP PROGRAM This fast-paced environment creates the perfect conditions to challenge everyone and provides a conducive space for each intern to get the most out of their time with the company. Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/prointegrate/jobs/ui-ux-designer",
+   "source": "Himalayas",
+   "title": "UI/UX Designer",
+   "company": "Prointegrate",
+   "url": "https://himalayas.app/companies/prointegrate/jobs/ui-ux-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-25",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Prototyping",
+    "Design systems",
+    "Motion",
+    "Social"
+   ],
+   "description": "The Role We're looking for a UI/UX Designer with exceptional visual taste, strong product instincts, and a passion for crafting intuitive digital experiences. You'll own design across our websites, platforms, and digital products, translating complex workflows into elegant, intuitive, and scalable interfaces. This is a hands-on role for someone who thrives in a fast-moving environment, cares deeply about design quality, and knows how to leverage AI to accelerate creative exploration and execution. What You'll Be Doing Design beautiful, intuitive, and high-performing experiences across web, mobile, and internal platforms. Own the end-to-end design process, from early concepts and wireframes to high-fidelity interfaces and interactive prototypes. Build and evolve scalable design systems, ensuring consistency across products and experiences. Collaborate closely with engineering and product teams to turn complex requirements into polished, production-ready designs. Create compelling marketing assets, including landing pages, social media graphics, ads, email campaigns, and presentations. Leverage AI-powered design tools to accelerate ideation, asset creation, prototyping, and iteration. Continuously refine user experiences through feedback, usability insights, and thoughtful design decisions. Balance multiple projects, move quickly, and deliver exceptional work without compromising quality. What We're Looking For 3+ years of experience in UI/UX, product design, or a related discipline. An exceptional portfolio demonstrating outstanding visual design, UX thinking, and attention  \u2026 nment. Excellent communication skills and the ability to collaborate effectively across product, engineering, and marketing. Experience integrating AI tools into design workflows to improve creativity, speed, and output quality. Availability to collaborate during Pacific Time business hours . Preferred Qualifications Experience designing AI-native products, SaaS platforms, or complex B2B applications. Familiarity with frontend technologies and the ability to collaborate effectively with engineers on implementation details. Experience designing conversion-focused landing pages and digital marketing experiences. Familiarity with motion design, micro-interactions, or advanced prototyping. Experience working in early-stage startups or high-velocity product teams. Originally posted on Himalayas",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/communications-marketing-design-expert-remote-contract",
+   "source": "Himalayas",
+   "title": "Communications/Marketing & Design Expert, Remote - Contract",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/communications-marketing-design-expert-remote-contract?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-12-04",
+   "pay": "USD 240-280 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Presentations"
+   ],
+   "description": "Role Title - Communications & Design Expert Role Type - Contract Location - Remote Required Skills: Professional written english Corporate communications Graphic design Content marketing Public relations Presentation design Information design Client deliverable review Messaging evaluation Feedback delivery Visual storytelling Audience analysis Attention to detail About the role We are looking for experienced Communications, Marketing, Public Relations, and Graphic Design professionals to review AI-generated documents, spreadsheets, and presentations. You will leverage your professional expertise to evaluate messaging, content structure, visual quality, and audience relevance while providing clear, actionable feedback. Requirements: At least 3 years of relevant full-time professional experience within the past 5 years. Strong professional written English. Experience creating or reviewing complex, client-facing professional deliverables. Hands-on experience shaping the messaging and structure of materials regularly produced for large audiences, multiple markets, business units, or a portfolio of clients. Relevant experience: Experience creating or reviewing professional reports, briefings, presentations, or guides in one or more of the following areas: Corporate communications. Product or content marketing. Sales enablement. Public relations and public affairs. Graphic design and information design. In-house or agency design. What we offer: Fully remote work. Contractor-based opportunity. The opportunity to help develop and improve AI-generated professional content. You don't need experience in all the areas listed above. If your background aligns with any of these specialties, we encourage you to apply! Originally posted on Himalayas",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-full-time",
+   "source": "Himalayas",
+   "title": "UI/UX Designer | Remote - Full Time",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-full-time?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-11-23",
+   "pay": "USD 160,000-250,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Prototyping",
+    "Design systems",
+    "Motion",
+    "Social"
+   ],
+   "description": "Job Description Job Title: UI/UX Designer Job Type: Full-time Location: Remote The Role We're looking for a UI/UX Designer with exceptional visual taste, strong product instincts, and a passion for crafting intuitive digital experiences. You'll own design across our websites, platforms, and digital products, translating complex workflows into elegant, intuitive, and scalable interfaces. This is a hands-on role for someone who thrives in a fast-moving environment, cares deeply about design quality, and knows how to leverage AI to accelerate creative exploration and execution. Required Skills Ui/ux & product design Visual design & design systems Figma & interactive prototyping Ai-assisted design workflows What You'll Be Doing Design beautiful, intuitive, and high-performing experiences across web, mobile, and internal platforms. Own the end-to-end design process, from early concepts and wireframes to high-fidelity interfaces and interactive prototypes. Build and evolve scalable design systems, ensuring consistency across products and experiences. Collaborate closely with engineering and product teams to turn complex requirements into polished, production-ready designs. Create compelling marketing assets, including landing pages, social media graphics, ads, email campaigns, and presentations. Leverage AI-powered design tools to accelerate ideation, asset creation, prototyping, and iteration. Continuously refine user experiences through feedback, usability insights, and thoughtful design decisions. Balance multiple projects, move quickly, and deliver exceptional work without co \u2026 onment. Excellent communication skills and the ability to collaborate effectively across product, engineering, and marketing. Experience integrating AI tools into design workflows to improve creativity, speed, and output quality. Availability to collaborate during Pacific Time business hours. Preferred Qualifications Experience designing AI-native products, SaaS platforms, or complex B2B applications. Familiarity with frontend technologies and the ability to collaborate effectively with engineers on implementation details. Experience designing conversion-focused landing pages and digital marketing experiences. Familiarity with motion design, micro-interactions, or advanced prototyping. Experience working in early-stage startups or high-velocity product teams. Originally posted on Himalayas",
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ux-ui-designer-remote-contact",
+   "source": "Himalayas",
+   "title": "UX/UI Designer | Remote - Contact",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/ux-ui-designer-remote-contact?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-11-25",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Web"
+   ],
+   "description": "Role Title: UX/UI Designer Role Type: Contractor Location: Remote - Northern America, Latin America, Europe, UK, Oceania. We are engaging UX/UI Designers to participate in a dynamic project focused on video annotation for advanced robotic arm tasks. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. As a contributor, you will assess and annotate videos of robotic arms completing various procedures, ensuring each session is accurately graded according to established guidelines. This opportunity is ideal for detail-oriented professionals interested in the intersection of UX/UI, video analysis, and AI training. Required Skills video annotation data labeling attention to detail written communication time management video annotation tools collaboration Scope of Work Review video footage of robotic arms completing specific tasks and annotate sessions as instructed. Apply detailed, accurate tags and grading based on provided guidelines and project requirements. Utilize video annotation tools to mark key actions, behaviors, and outcomes within each session. Document observations and rationales clearly and concisely for each annotated task. Collaborate with project trainers and fellow contributors to ensure consistency and quality across annotations. Provide feedback to enhance labeling guidelines and annotation processes as the project evolves. Meet project deliverables by o \u2026 pleted annotations within requested timeframes. Preferred Qualifications Background in UX/UI design, web design, video/music editing, photography, filmmaking, audiovisual production, robotics, or engineering (mechanical/electronics). Proven experience with video annotation or data labeling, ideally for AI training or machine learning purposes. Exceptional attention to detail, with a track record of producing high-quality, precise work. Strong written communication skills for clear documentation and collaboration. Familiarity with video annotation tools and digital content review workflows. Experience in collaborative project environments and comfort working with remote teams. Interest in robotics, advanced technologies, or AI-driven projects is a strong plus. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/design-frontend-specialist-remote-contract",
+   "source": "Himalayas",
+   "title": "\ud83c\udf0d Design & Frontend Specialist, Remote - Contract",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/design-frontend-specialist-remote-contract?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-12-02",
+   "pay": "USD 90-140 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Design systems",
+    "Accessibility"
+   ],
+   "description": "Role Title: Design & Frontend Specialist Role Type: Contractor Location: Remote Required Skills: Product Design UX Design & User Research UI/Visual Design Design Systems (Figma) Frontend Engineering (JavaScript/Typescript React or Comparable) Accessibility Design & Techinical Rationale Writing Design Docs Research Reports RFCs/ADRs Trade-Offs Analysis Synthesis of Complex Information Analytical Writing Attention To Detail In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters. This opportunity is ideal for professionals who excel at explaining the 'why' behind their design and technical decisions, and who are passionate about producing thorough, thoughtful written deliverables. Rather than execution, your primary contributions will be analytical and explanatory, focusing on trade-offs, constraints, user impact, and communicating complex concepts to varied audiences. Scope of Work: Analyze product and design challenges, and articulate decision-making rationales in clear, structured written English. Draft and refine design documents, usability reports, research summaries, RFCs/ADRs, and related analytical materials. Synthesize complex design and technical information into accessible, well-organized content tailored for diverse audiences. Evaluate and write about design systems (especially Figma workflows), accessibility considerations, and frontend architecture trade-offs.  \u2026 duct design, UX, UI/visual design, or frontend engineering (JavaScript/TypeScript, React or comparable frameworks). Demonstrated expertise in producing high-quality written deliverables (design docs, case studies, design system documentation, usability reports, RFCs/ADRs). Strong analytical skills with the ability to synthesize and clearly communicate complex or nuanced information. Proficiency with Figma and contemporary design systems, along with deep familiarity with accessibility best practices. Exceptional attention to detail and precision in analytical writing. Experience articulating and justifying technical or design trade-offs in written form for stakeholders. Background with leading universities or highly regarded organizations is especially valued. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/mcneel-rhinoceros-3d-specialist-remote",
+   "source": "Himalayas",
+   "title": "McNeel Rhinoceros 3D Specialist, Remote",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/mcneel-rhinoceros-3d-specialist-remote?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-11-28",
+   "pay": "USD 150-150 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "3D",
+    "Packaging"
+   ],
+   "description": "Pay: Up to $150/hr Type: Contract Location: Remote Skills & technologies Geometry Repair Product Design Rhino Grasshopper Architecture 3D CAD Screen Recording AI Training Rhinoceros 3D NURBS Industrial Design Surface Modeling Key responsibilities Create realistic Rhino tasks: Develop professional 3D modeling challenges and document the task objectives and context. Prepare the work environment: Ensure Rhino, required models, reference drawings, plugins, and supporting assets are available before recording. Record task execution: Capture the steps involved in completing the Rhino task on your computer. Demonstrate professional modeling: Perform workflows involving NURBS surfaces, curves, solids, Boolean operations, model repairs, complex geometry, and design refinements. Document task context: Explain the intended model, source geometry, design constraints, and expected deliverable. Validate geometry: Check surface continuity, object integrity, units, tolerances, and downstream compatibility. Maintain submission quality: Ensure recordings, project files, and model outputs follow project guidelines. Your profile 3+ years of professional experience using Rhino in industrial design, product development, architecture, engineering, jewelry design, or related 3D modeling work. Strong proficiency in McNeel Rhinoceros 3D, including NURBS curves and surfaces, solids, Boolean operations, surface continuity, object organization, and geometry editing. Professional experience in commercial/industrial design, architecture, product design, mechanical design, or related creative engineering  \u2026 , reference images, plugins, and other necessary assets. A shareable professional portfolio is required, demonstrating 3D models, surface designs, industrial products, architectural geometry, or professional design packages. Strong attention to detail when evaluating geometry, surface continuity, naked edges, model tolerance, topology, and export integrity. Comfortable recording computer-based modeling workflows and managing technical project files. Reliable, self-directed, and capable of working independently in a remote contractor environment. English proficiency is not mandatory. Applicants from all language backgrounds are welcome. Previous experience with technical demonstrations, modeling tutorials, workflow documentation, or AI data training is a plus. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-26"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/dcx-ph/jobs/home-based-promotional-graphic-designer-801738914",
    "source": "Himalayas",
    "title": "Home Based Promotional Graphic Designer",
@@ -27960,30 +28084,6 @@
    ],
    "description": "It's fun to work in a company where people truly BELIEVE in what they're doing! We're committed to bringing passion and customer focus to the business. This is a general consideration posting. The Promotional Graphic Designer position is a regularly sought after role and we will review applicants under this posting weekly to find ideal matches for clients as this position type comes open. The DCX Client Services - Home Based Promotional Graphic Designer that will work as a full-time employee for a growing business based in the United States. You will get a chance to learn new skills as well as demonstrate skills you've learned in the past. You will be responsible for closely following the instructions and processes outlined by our client. The daily tasks will vary so it will be necessary to be very flexible in this position. Other necessary characteristics of the job include having a strong attention to detail, ability to work well with co-workers, and a desire to learn new work skills. Ideal Candidates will be Demonstrable graphic design skills with a strong portfolio Able to give and receive constructive criticism A keen eye for aesthetics and details Strong attention to detail Effective time management skills and the ability to meet deadlines Role Details Industry: Promotions Work Shift: 8:00 AM - 5:00 PM CST (USA) Workdays: Monday through Friday (USA) Written and spoken English skill: Very Proficient Salary Range: 30,000-35,000 Job Responsibilities Responsible for creating virtual mockups and proofs to support sales staff. Responsible for vectorizing logos. Responsible  \u2026 most important goals by providing superior back-office services. We bring a mindset of quick response, attention to detail, and innovative ideas to all that we do for our customers. To our team members, we promise to be a company that is, first and foremost, dedicated to our employees. We aim to be a compassionate organization that looks after everyone's well-being through generous salaries, empathetic management, and growth-oriented training. We are always looking to offer perks in addition to pay, including work-from-home opportunities, travel allowances, meals, and more. We look forward to receiving your application and getting to know you better! If you like wild growth and working with happy, enthusiastic over-achievers, you'll enjoy your career with us! Originally posted on Himalayas",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/princeton10/jobs/associate-creative-director-copy",
-   "source": "Himalayas",
-   "title": "Associate Creative Director, Copy",
-   "company": "Princeton10",
-   "url": "https://himalayas.app/companies/princeton10/jobs/associate-creative-director-copy?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Healthcare & Wellness",
-   "posted": "2026-11-19",
-   "pay": "USD 140,000-190,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Branding",
-    "Presentations"
-   ],
-   "description": "We are looking for an Associate Creative Director, Copy to join our team. You will be responsible for driving creative strategies for our pharmaceutical clients. You have deep knowledge of pharmaceutical regulations and an ability to lead creative teams. You will lead a small team of copywriters. You will report to the Creative Director, Copy. This role is open to remote candidates in the United States with a preference for candidates in the Eastern time zone. Responsibilities Drive strategic, big-picture discussions. Lead briefs and presentations for pharmaceutical brands and serve as the copy expert for a brand across their HCP and DTC business Build strong client relationships through creative collaboration & support Present creative concepts and strategies to clients, collaborating with cross-functional teams. Provide insight and expertise about the brands, disease states, clinical trials and data, and competitive products, as well as on all relevant media and technology Determine skills and timing needed to achieve a successful campaign Accountable for producing assets that deliver on the defined creative strategy Assist in managing day-to-day operations of the copy team, including setting priorities, assigning resources, and ensuring project goals are achieved Work with the CDs to motivate and encourage the creative team to grow while maintaining strong collaborative relationships with other internal stakeholders. Stay abreast of industry, competitor, and cultural trends, pulling these references into creative ideas; influence industry trends and contribute to shaping \u2026 ith us? Apply online today. For this role, a copy of your work portfolio will also be required for future interview stages. Not an agency* The layer-laden teams. The prehistoric processes. The impersonal, ego-driven dog-and-pony shows. Take what you think you know about agencies and burn it. P10 was born of the idea that if something isn\u2019t working\u2014or could work better\u2014change it. And that\u2019s exactly what we did. We know that what we\u2019re not makes us who we are. And we\u2019re not just another agency. We are people driven by a palpable passion and purpose, felt by our clients from the very first conversation. P10 brings together a team of diverse, remote-only seasoned professionals to deliver exceptional value for our clients. Dare to do something different - join us. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
    "last_seen": "2026-12-26"
   },
   {
@@ -28084,30 +28184,6 @@
    ],
    "description": "Volunteer Opportunity: Motion Graphics Designer (Remote \u2013 US) Strengthen American Democracy with your motion design skills! WeVote \u2014a nonpartisan get-out-the-vote nonprofit startup and Fast Forward grantee\u2014is looking for a creative Motion Graphics Designer & Animator to join our 100% remote, all-volunteer Video Team. We build open-source mobile tools (like the WeVote Ballot Guide app) designed to help busy voters complete their voting experience in under 8 minutes. In this role, you\u2019ll craft eye-catching motion graphics and short-form video assets that bring civic engagement to life across social platforms. What You\u2019ll Do Design and animate dynamic motion graphics and reusable video templates for social media (TikTok, Instagram, YouTube, and more) Partner with producers, directors, and designers to shape creative concepts and recurring content series Adapt and optimize video assets for different digital channels while maintaining visual consistency and quality Brainstorm fresh storytelling ideas and keep project files and motion assets neatly organized What We\u2019re Looking For 2\u20133+ years of motion graphics design or video editing experience, backed by a portfolio or demo reel Strong command of Adobe Creative Cloud \u2014especially After Effects, Premiere Pro, and Illustrator Great eye for pacing, visual aesthetics, typography, and brand identity Comfort working collaboratively on deadlines and supporting fellow volunteers 2\u20133+ hours/week availability (with at least 1\u20132 hours overlapping US Pacific Time during core hours, M\u2013F, 9 a.m.\u20136 p.m.) and 3+ team meetings/month Based in the United States and committed to a 6+ month unpaid volunteer commitment Good to Know Compensation: 100% unpaid, volunteer position Location: Remote (U.S. residents only) #MotionGraphics #MotionDesign #VideoEditing #AfterEffects #CivicTech #NonprofitJobs #VolunteerOpportunity #RemoteWork #Animation #ContentCreation Originally posted on Himalayas",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/icf/jobs/substation-protection-control-designer-remote-9020735793",
-   "source": "Himalayas",
-   "title": "Substation Protection & Control Designer - Remote",
-   "company": "ICF",
-   "url": "https://himalayas.app/companies/icf/jobs/substation-protection-control-designer-remote-9020735793?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-24",
-   "pay": "USD 67,355-114,503 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Email"
-   ],
-   "description": "Ready to make a difference? ICF is seeking a Substation P&C Designer, to work on the design of relay and protection and control projects on high voltage substations at voltages from 12kV to 500kV under the direction of the Electrical Project Lead. We are a relentlessly client-focused group who are re-imagining, re-designing, and re-engineering the way electric utilities tackle industry problems. We're seeking passionate and innovative people who are constantly looking for ways to provide better quality engineering services for our clients. Why you will love working here: Quality of life: Flexible workplace arrangements, work-life balance Investment in you: Tuition reimbursement, access to professional development resources, 401k matching, Employee Stock Purchase Plan Investment of the community: Donation matching, volunteer opportunities And many, many more (Ask your recruiter for more details!) What you will be doing: Responsibilities include, but are not limited, to the design and preparation of the following Protection and Control Drawings: Substation Relay One Lines and Three Lines AC/DC Schematics Substation Panel Layouts Substation Wiring Diagram and Cable Schedule SCADA and Communication Diagrams Point to Point Wiring Diagrams Coordination with physical, settings, and drafting disciplines to ensure quality deliverables Interpret and incorporate vendor information into design deliverables Apply client standards related to the work Perform/ensure company\u2019s Quality assurance/Quality Control (QA/QC) processes are being followed on all design packages Continuous improveme \u2026 ndidates may require accommodation that involves the use of AI. If such an accommodation is needed, candidates are instructed to contact us in advance at . We are dedicated to providing the necessary support to ensure that all candidates have an equal opportunity to succeed. Pay Range There are multiple factors that are considered in determining final pay for a position, including, but not limited to, relevant work experience, skills, certifications and competencies that align to the specified role, geographic location, education and certifications as well as contract provisions regarding labor categories that are specific to the position. The pay range for this position based on full-time employment is: $67,355.00 - $114,503.00Nationwide Remote Office (US99) Originally posted on Himalayas",
-   "first_seen": "2026-11-24",
    "last_seen": "2026-12-25"
   },
   {
@@ -28212,30 +28288,6 @@
    ],
    "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Corporate Designer \u2014 Aesthetics Projects Type: Contract Compensation: $85\u2013$100/hour Location: Remote Commitment: 10 hours/week Role Responsibilities Compare AI-generated deliverables and score them on layout, typography, color, domain realism, and polish. Rework the strongest candidate to achieve reference quality. Provide clear justifications tied to specific evidence, such as cells, slides, or sections. Apply design judgment to real corporate client materials. Shape how AI models produce polished, publish-ready knowledge work. Qualifications Must-Have Background in design, marketing/comms, or knowledge-work specialization. Ability to spot subtle layout inconsistencies. Strong opinions on business deliverable quality, articulated in writing. Access to Microsoft PowerPoint, Word, and Excel . Application Process (Takes 20\u201330 mins to complete) Submit your resume. Complete the Corporate Designer calibration assessment (55 mins, untimed). Preference labelling (\u224845 min) : Evaluate three client deliverables and score them. Tooling & portfolio (\u224810 min) : Confirm access to PowerPoint, Word, and Excel, and upload 1\u20132 slide decks. Resources & Support For details about the interview process and platform information, please check: For any help or support, reach out to: PS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity. Originally posted on Himalayas",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/pavago/jobs/cabinet-designer-3455874879",
-   "source": "Himalayas",
-   "title": "Cabinet Designer",
-   "company": "Pavago",
-   "url": "https://himalayas.app/companies/pavago/jobs/cabinet-designer-3455874879?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Contract",
-   "industry": "Not stated",
-   "posted": "2026-11-20",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Presentations"
-   ],
-   "description": "Cabinet designer Key Responsibilities Cabinet Design & Drafting : Produce accurate, detailed cabinet drawings and layouts using 2020 Design software, ensuring every project meets Cabry Design's quality and specification standards. Client-Ready Documentation : Prepare complete design packages including elevations, floor plans, and cut lists that are ready for client presentation and production hand-off. Design Iteration : Incorporate feedback from the internal team and clients into revised drawings efficiently, managing multiple revision cycles without losing accuracy or detail. Specification & Material Selection : Apply knowledge of cabinet construction, hardware, and finish options to select appropriate materials and components for each project. Cross-Team Coordination : Collaborate with the design and production teams at Cabry Design to ensure designs are buildable, on schedule, and aligned with project scope. Required Experience & Skills Demonstrated hands-on experience using 2020 Design software for cabinet layout, rendering, and documentation. Solid understanding of cabinet construction methods, joinery, hardware systems, and industry standard dimensions. Ability to read and produce accurate architectural drawings and translate client briefs into detailed, workable designs. Strong attention to detail and a track record of delivering clean, error-free design files ready for production. Clear written and verbal communication skills in English, sufficient to coordinate with colleagues and understand client requirements. Perfect Fit / Culture Takes full ownership of a desi \u2026 d design process while also flagging improvements when they spot a better way to do something. Typical Day You start the day by reviewing your active project queue and picking up any overnight feedback from the team. Most of your time is spent inside 2020 Design, building out cabinet layouts, refining elevations, and preparing documentation for production or client review. You may jump on a short coordination call with a colleague in the design department to align on a spec detail or resolve a measurement question. By the end of the day you have updated files uploaded and any outstanding questions flagged, so the project keeps moving without delay. Salary / Hours / Location Location : Remote, open to candidates in the Philippines, Pakistan, and Latin America. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
    "last_seen": "2026-12-25"
   },
   {
