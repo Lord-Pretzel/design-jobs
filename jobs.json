@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29T13:16:06+00:00",
+ "updated": "2026-12-29T18:24:50+00:00",
  "counts": {
   "Aquent": 51,
-  "Company boards": 152,
+  "Company boards": 150,
   "Coroflot": 19,
   "We Work Remotely": 31,
   "Dribbble": 31,
   "Remote OK": 2,
-  "Jobicy": 66,
-  "Himalayas": 985
+  "Jobicy": 67,
+  "Himalayas": 988
  },
  "jobs": [
   {
@@ -1442,13 +1442,13 @@
    "last_seen": "2026-12-29"
   },
   {
-   "id": "Company boards:ogilvy:4757364005",
+   "id": "Company boards:ogilvy:4757353005",
    "source": "Company boards",
    "title": "2027 Ogilvy Creative Summer Internship",
    "company": "Ogilvy",
-   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
-   "city": "Chicago",
-   "state": "IL",
+   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
+   "city": "New York",
+   "state": "NY",
    "country": "",
    "workplace": "hybrid",
    "type": "Unknown",
@@ -1467,13 +1467,13 @@
    "last_seen": "2026-12-29"
   },
   {
-   "id": "Company boards:ogilvy:4757353005",
+   "id": "Company boards:ogilvy:4757364005",
    "source": "Company boards",
    "title": "2027 Ogilvy Creative Summer Internship",
    "company": "Ogilvy",
-   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
-   "city": "New York",
-   "state": "NY",
+   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
+   "city": "Chicago",
+   "state": "IL",
    "country": "",
    "workplace": "hybrid",
    "type": "Unknown",
@@ -2495,6 +2495,33 @@
    "last_seen": "2026-12-29"
   },
   {
+   "id": "Company boards:brex:8782403002",
+   "source": "Company boards",
+   "title": "Staff Brand Designer",
+   "company": "Brex",
+   "url": "https://www.brex.com/careers/8782403002?gh_jid=8782403002",
+   "city": "San Francisco",
+   "state": "CA",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Finance & Insurance",
+   "posted": "2026-09-03",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Branding",
+    "Figma",
+    "Adobe CC",
+    "Prototyping",
+    "Packaging"
+   ],
+   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do Brex is looking for a Staff brand designer to join the Design team, a cross-disciplinary group of creatives including product designers, brand designers, cont \u2026 Bonus points Motion, video, or illustration experience applied to brand systems or campaigns Experience art directing complex brand work with external creative partners Compensation The expected salary range for this role is $187,000 - $234,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-29"
+  },
+  {
    "id": "Company boards:brex:8782405002",
    "source": "Company boards",
    "title": "Staff Brand Designer",
@@ -2522,29 +2549,27 @@
    "last_seen": "2026-12-29"
   },
   {
-   "id": "Company boards:brex:8782403002",
+   "id": "Company boards:brex:8777953002",
    "source": "Company boards",
-   "title": "Staff Brand Designer",
+   "title": "Staff Product Designer",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8782403002?gh_jid=8782403002",
-   "city": "San Francisco",
-   "state": "CA",
+   "url": "https://www.brex.com/careers/8777953002?gh_jid=8777953002",
+   "city": "Seattle",
+   "state": "WA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
    "industry": "Finance & Insurance",
-   "posted": "2026-09-03",
+   "posted": "2026-09-02",
    "pay": "",
    "start": "",
    "duration": "",
    "tags": [
-    "Branding",
     "Figma",
-    "Adobe CC",
-    "Prototyping",
-    "Packaging"
+    "Packaging",
+    "Email"
    ],
-   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do Brex is looking for a Staff brand designer to join the Design team, a cross-disciplinary group of creatives including product designers, brand designers, cont \u2026 Bonus points Motion, video, or illustration experience applied to brand systems or campaigns Experience art directing complex brand work with external creative partners Compensation The expected salary range for this role is $187,000 - $234,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do You will work with Product and Engineering teams to successfully communicate, evolve, and execute a strong product design standard that showcases Brex as a le \u2026 ng on products in both B2B and B2C companies Experience writing/editing/contributing to documentation, training materials, and help articles to support product launches Compensation The expected salary range for this role is $240,000 - $300,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-29"
   },
@@ -2581,31 +2606,6 @@
    "url": "https://www.brex.com/careers/8777938002?gh_jid=8777938002",
    "city": "New York",
    "state": "NY",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Finance & Insurance",
-   "posted": "2026-09-02",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Packaging",
-    "Email"
-   ],
-   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do You will work with Product and Engineering teams to successfully communicate, evolve, and execute a strong product design standard that showcases Brex as a le \u2026 ng on products in both B2B and B2C companies Experience writing/editing/contributing to documentation, training materials, and help articles to support product launches Compensation The expected salary range for this role is $240,000 - $300,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "Company boards:brex:8777953002",
-   "source": "Company boards",
-   "title": "Staff Product Designer",
-   "company": "Brex",
-   "url": "https://www.brex.com/careers/8777953002?gh_jid=8777953002",
-   "city": "Seattle",
-   "state": "WA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -3626,33 +3626,6 @@
    "last_seen": "2026-12-29"
   },
   {
-   "id": "Company boards:samsara:8325219",
-   "source": "Company boards",
-   "title": "Creative Director",
-   "company": "Samsara",
-   "url": "https://www.samsara.com/company/careers/roles/8325219?gh_jid=8325219",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Unknown",
-   "industry": "Technology & Software",
-   "posted": "2026-12-02",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Adobe CC",
-    "Accessibility",
-    "Branding",
-    "Illustration"
-   ],
-   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About the role: Samsara is seeking a Creative Director to join our Corporate Marketing team and lead a new kind of creative organization: one where great craft and AI-native workflows are inseparable. You\u2019ll report to the Senior Director of Brand, Creative, & Content and guide the vision and execution of all creative, from large-scale integrated campaigns to channel-specific work. You\u2019ll evolve our visual brand language, identity system, photography, illustration, and video disciplines. We\u2019re looking for a creative leader who is deeply curious about AI, tr \u2026 quire any reasonable accommodations throughout the recruiting process. Our Commitment to Authenticity We use Tofu , a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara\u2019s Candidate Privacy Notice for more information. Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here .",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-29"
-  },
-  {
    "id": "Company boards:samsara:8358663",
    "source": "Company boards",
    "title": "Director, Product Design",
@@ -4117,6 +4090,32 @@
    "last_seen": "2026-12-29"
   },
   {
+   "id": "Company boards:twitch:8792843002",
+   "source": "Company boards",
+   "title": "Director, Head of Creative",
+   "company": "Twitch",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792843002",
+   "city": "Los Angeles",
+   "state": "CA",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Gaming",
+   "posted": "2026-09-09",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Branding",
+    "Presentations",
+    "E-commerce"
+   ],
+   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-29"
+  },
+  {
    "id": "Company boards:twitch:8792844002",
    "source": "Company boards",
    "title": "Director, Head of Creative",
@@ -4149,32 +4148,6 @@
    "company": "Twitch",
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8792309002",
    "city": "San Francisco",
-   "state": "CA",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Gaming",
-   "posted": "2026-09-09",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Branding",
-    "Presentations",
-    "E-commerce"
-   ],
-   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "Company boards:twitch:8792843002",
-   "source": "Company boards",
-   "title": "Director, Head of Creative",
-   "company": "Twitch",
-   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792843002",
-   "city": "Los Angeles",
    "state": "CA",
    "country": "",
    "workplace": "onsite",
@@ -4773,33 +4746,6 @@
    ],
    "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. NOTE: This role will require the candidate to be based in San Francisco Bay area. The community you will join: Airbnb is looking for a Creative Production Lead to join Studio (formerly known as Marcom) , a multi-disciplinary creative team within Airbnb\u2019s Marketing group spanning visual design, brand identity, copywriting, art direction, motion, and interactive. We are a global team, connected to every department in the company and outside agencies and creatives. Together with these partners, we develop concrete, creative solutions to answer sometimes vague or ambiguous problems. The Difference You Will Make: Creative Production Leads manage complex, multidisciplinary projects across all mediums. They organize teams, plan requirements with internal team members, and lead projects through the entire project lifecycle. They are passionate about creating work at the highest level of craftsmanship and are known for making meaningful contributions to the creative process. They are highly organized and known for creating processes that ensure projects run successfully. Creative Production Leads strongly understand which external vendors are doing the best work in the industry and area, always seeking new partners to elevate o \u2026 s Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb\u2019s hiring process: our open roles are posted on Airbnb\u2019s Career\u2019s Page at careers.airbnb.com, and our recruiters correspond only from @ airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We\u2019ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "Company boards:peloton:8399937",
-   "source": "Company boards",
-   "title": "Associate Creative Director, Design",
-   "company": "Peloton",
-   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399937",
-   "city": "New York",
-   "state": "NY",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Healthcare & Wellness",
-   "posted": "2026-11-23",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Design systems",
-    "Packaging",
-    "Branding",
-    "Print"
-   ],
-   "description": "ABOUT THE ROLE We are seeking an Associate Creative Director who is deeply dedicated to craft to lead our Core Brand and Visual Systems team. In this role, you will own the evolution and application of the Peloton Brand Identity across all channels (Campaigns, Site, Email, App, Retail, Packaging). You will help architect our design systems, ensuring that every pixel and print piece feels premium and distinctly Peloton. You will manage designers to execute high-volume, high-quality work that drives business performance without sacrificing brand integrity. This is an ideal role for a design leader who loves typography, grid systems, and scaling creative excellence. This is an exciting opportunity for someone who believes in design thinking, excels in collaboration, possesses a clear creative vision, and can navigate complex partnerships to deliver exceptional results. This role will report directly to our Creative Director of Brand Lab. YOUR DAILY IMPACT AT PELOTON Own and evolve the Global Brand Guidelines and Figma Design Systems, ensuring the wider team has the tools to create consistent work efficiently Oversee the art direction and design for high-visibility organic channels including .com, CRM/Email, and App store presence Work closely with the partner brand's creative teams, fostering a cohesive and collaborative environment to develop truly integrated creative systems Collaborate with retail teams to bring the brand to life in physical showrooms and through packaging/unboxing experiences Partner with growth marketing to raise the design standard of performance assets, \u2026  NOT charge any application, processing, or training fee at any stage of the recruitment or hiring process. All genuine job openings will be posted here on our careers page and all communications from the Peloton recruiting team and/or hiring managers will be from an @ onepeloton.com email address. If you have any doubts about the authenticity of an email, letter or telephone communication purportedly from, for, or on behalf of Peloton, please email applicantaccommodations@onepeloton.com before taking any further action in relation to the correspondence. Peloton does not accept unsolicited agency resumes. Agencies should not forward resumes to our jobs alias, Peloton employees or any other organization location. Peloton is not responsible for any agency fees related to unsolicited resumes.",
-   "first_seen": "2026-11-23",
    "last_seen": "2026-12-29"
   },
   {
@@ -7114,7 +7060,7 @@
     "E-commerce",
     "Apparel"
    ],
-   "description": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns What We're Looking For Proven experience editing for ecommerce, DTC, or fashion/jewelry brands Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise) Strong sense of pacing for short-form and product-focused content Able to take raw or B-roll-heavy footag \u2026  full-time international contractor through Deel, paid monthly in USD To Apply Please fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform Please share: Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits How many short-form videos you typically edit in a full workday Your location, time zone, and the hours you can overlap with Pacific Time Please mention the word **INGENIOUSLY** and tag RMTcyLjIwOC4xMDAuMTE5 when applying to show you read the job post completely (#RMTcyLjIwOC4xMDAuMTE5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns What We're Looking For Proven experience editing for ecommerce, DTC, or fashion/jewelry brands Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise) Strong sense of pacing for short-form and product-focused content Able to take raw or B-roll-heavy footag \u2026 ged as a full-time international contractor through Deel, paid monthly in USD To Apply Please fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform Please share: Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits How many short-form videos you typically edit in a full workday Your location, time zone, and the hours you can overlap with Pacific Time Please mention the word **INGENIOUSLY** and tag RMy40Mi4xNTcuMTI0 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTI0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-29"
   },
@@ -7141,8 +7087,29 @@
     "Email",
     "E-commerce"
    ],
-   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ployment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RMTcyLjIwOC4xMDAuMTE5 when applying to show you read the job post completely (#RMTcyLjIwOC4xMDAuMTE5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ice - Employment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RMy40Mi4xNTcuMTI0 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTI0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-10",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "id": "Jobicy:172158",
+   "source": "Jobicy",
+   "title": "Health Project Planner V",
+   "company": "CannonDesign",
+   "url": "https://jobicy.com/jobs/172158-health-project-planner-v",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-29",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [],
+   "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This position can be filled in our St. Louis, MO; Dallas, TX; Houston, TX offices. ABOUT THE ROLE You will perform in a lead high-level specialist role, as a subject matter expert on health projects, focused on team and client leadership, mentoring our people, and advancing the quality of our work. HERE'S WHAT YOU'LL DO Actively seek to further the state of the art within our industry and develop innovative solutions and responses as the needs of researchers evolve. Effectively collaborate with a project team to provide technical expertise in the programming and planning for projects. Lead user group meetings to collect and refine program needs and assess space utilization. Communicate planning concepts to project teams and owners, verbally and through graphic and written reports and work effectively with architectural designers to optimize plans that further owners\u2019 goals and objectives. Translate planning concepts into comprehensible terms for clients, designers, and project team members. Lead the development, modification and/or review of planning concepts and solutions. Lead the development of architectural drawings and specifications to translate planning concepts into project documentation for construction. Develop project scope, plan, and services during the contract process. Incorporate Integrated Sustainable Design solutions into projects. Develop and maintain excellent relationships with existing and potential clients. Provide guidance and advic \u2026 annonDesign is an Equal Opportunity Employer. CannonDesign is committed to maintaining a work environment that is free from any and all forms of unlawful discrimination and harassment. It is therefore the firm\u2019s policy to prohibit discrimination and harassment against any applicant, CannonDesign employee, vendor, contractor, or client on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, pregnancy, veteran status, genetic information, citizenship status, or any other basis prohibited by applicable law. It is also CannonDesign\u2019s policy to prohibit any and all forms of retaliation against any individual who has complained of harassing or discriminatory conduct, or participated in a firm or agency investigation into such complaints.",
+   "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
   {
@@ -9805,29 +9772,6 @@
     "Accessibility"
    ],
    "description": "In this hourly, remote contractor role, you will work as a Design & Creative Professional (SME) to create realistic, challenging computer-based tasks using professional graphic design, digital illustration, user interface design, layout, and creative production software.You will design practical creative tasks, document them clearly in SuperAnnotate, ensure your computer setup supports the task, and record yourself executing the workflow on your computer.Tasks may include creating and modifying graphic designs, developing editorial layouts, designing user interfaces, editing images, preparing marketing materials, building visual assets, creating digital illustrations, developing brand identities, producing presentation graphics, or completing professional design and creative production workflows.We are particularly interested in professionals experienced with Adobe InDesign, Adobe Illustrator, Figma, Adobe Photoshop, Canva, Adobe XD, and other Adobe Creative Cloud applications.This role is with SME Careers , a fast-growing AI Data Services company and subsidiary of SuperAnnotate, delivering training data for many of the world's largest AI companies and foundation-model labs. Your design and creative expertise will directly help improve the world's premier AI models by teaching them how experienced professionals complete real-world design, editing, and creative production workflows.Requirements:5+ years of professional experience in graphic design, digital design, creative production, animation, video editing, user interface design, illustration, industrial design, architect \u2026 inputs, relevant design specifications, reference materials, and expected deliverables so reviewers can understand the workflow and its intended result.Apply professional design principles: Follow appropriate visual design conventions, including composition, alignment, spacing, typography, color consistency, hierarchy, accessibility considerations, and file organization practices.Validate completed work: Review final layouts, illustrations, interfaces, edited images, or creative assets to ensure that the task was completed correctly and meets the intended design requirements.Maintain recording and submission quality: Ensure screen recordings are clear and complete and that submitted files, task descriptions, and supporting materials follow project guidelines. Originally posted on Himalayas",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/micro1/jobs/communications-design-expert",
-   "source": "Himalayas",
-   "title": "Communications & Design Expert",
-   "company": "micro1",
-   "url": "https://himalayas.app/companies/micro1/jobs/communications-design-expert?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-12-03",
-   "pay": "USD 240-280 / hourly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Presentations"
-   ],
-   "description": "Communications & Design Expert Remote | Contractor | $240\u2013$280 USD/hour About the role We are looking for experienced Communications, Marketing, Public Relations, and Graphic Design professionals to review AI-generated documents, spreadsheets, and presentations. You will leverage your professional expertise to evaluate messaging, content structure, visual quality, and audience relevance while providing clear, actionable feedback. Requirements At least 3 years of relevant full-time professional experience within the past 5 years. Strong professional written English. Experience creating or reviewing complex, client-facing professional deliverables. Hands-on experience shaping the messaging and structure of materials regularly produced for large audiences, multiple markets, business units, or a portfolio of clients. Relevant experience Experience creating or reviewing professional reports, briefings, presentations, or guides in one or more of the following areas: Corporate communications. Product or content marketing. Sales enablement. Public relations and public affairs. Graphic design and information design. In-house or agency design. What we offer Competitive compensation of $240\u2013$280 USD per hour. Fully remote work. Contractor-based opportunity. The opportunity to help develop and improve AI-generated professional content. You don't need experience in all the areas listed above. If your background aligns with any of these specialties, we encourage you to apply! Originally posted on Himalayas",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-29"
   },
@@ -14218,6 +14162,57 @@
    "last_seen": "2026-12-29"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/akamai-technologies/jobs/senior-ii-user-experience-designer",
+   "source": "Himalayas",
+   "title": "Senior II User Experience Designer",
+   "company": "Akamai Technologies",
+   "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-ii-user-experience-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-29",
+   "pay": "USD 119,600-215,400 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Prototyping",
+    "Design systems",
+    "Accessibility",
+    "Packaging",
+    "Social"
+   ],
+   "description": "Do you turn research and data into design decisions that make a measurable difference? Are you ready to shape intuitive experiences for cloud and developer products? Join our User Experience Team! Akamai's Delivery Business Unit is hiring a Senior II User Experience Designer for our enterprise cloud products and developer tools. You'll use research and product data to identify where users struggle and test improvements across UIs, APIs, CLIs and documentation. Partner with the best You'll lead design from discovery through launch, working with Product Management, Engineering, Research, Content, Analytics and Developer Relations. Your designs will support developers, operators, IT administrators and, increasingly, AI agents. You'll measure how design decisions affect task completion, product adoption, and customer satisfaction. As a Principal Lead UX designer, you will be responsible for: Leading end-to-end UX research and design initiatives, from problem discovery through launch and continuous improvement Planning and conducting user interviews, usability testing and surveys to uncover user needs and validate design solutions Analyzing behavioral data, product analytics and customer feedback to identify opportunities and inform design decisions Designing intuitive, accessible experiences across UIs, APIs, CLIs and documentation, while contributing to our design system Partnering with Product and Engineering to frame complex problems and balance user needs, business goals and technical constraints Defining success metrics and measuring design impact through task completion,  \u2026 y - the base salary for this position ranges from $119,600 - $215,400/year; a candidate\u2019s salary is determined by various factors including, but not limited to, relevant work experience, skills, certifications and location. Compensation for candidates outside the US will vary. The compensation package may also include incentive compensation opportunities in the form of annual bonus or incentives, equity awards and an Employee Stock Purchase Plan (ESPP). Akamai provides industry-leading benefits including healthcare, 401K savings plan, company holidays, vacation (in the form of PTO), sick time, family friendly benefits including parental leave and an employee assistance program including a focus on mental and financial wellness; Eligibility requirements apply. Originally posted on Himalayas",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/waymaker-resource-group/jobs/designer-draftsman",
+   "source": "Himalayas",
+   "title": "Designer - Draftsman",
+   "company": "Waymaker Resource Group",
+   "url": "https://himalayas.app/companies/waymaker-resource-group/jobs/designer-draftsman?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Contract",
+   "industry": "Not stated",
+   "posted": "2026-12-29",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Accessibility",
+    "3D"
+   ],
+   "description": "About Waymaker Resource Group , LLC Waymaker Resource Group is a client's \u2018single gateway\u2019 for large scale maintenance, construction and operational improvement projects. With a focus on long-term operational reliability and technology-led project delivery, Waymaker Resource Group has successfully provided both materials and equipment as well as critical staffing to multiple US federal, commercial and international clientele. Waymaker Resource Group is unlike any other project management or consulting firm you've worked with. Our focus on establishing a vast network of resources to aid our clients has allowed us to maintain the integrity and vision of every project we partner on. Designer / Draftsman We are seeking an experienced Designer / Draftsman for a remote contract assignment supporting the design and detailing of custom-fabricated metal assemblies, enclosures, and related industrial components. The ideal candidate will have a strong mechanical or electrical engineering background, advanced 3D CAD capabilities, and the ability to develop accurate, fabrication-ready designs while considering how components integrate into larger equipment and systems. Key Responsibilities Design and detail custom-fabricated metal assemblies, enclosures, supporting structures, and related components, with aluminum fabrication experience preferred. Develop and maintain 3D models, engineering drawings, bills of materials (BOMs), and technical documentation using Autodesk Inventor or comparable CAD software. Evaluate how fabricated components, conductive connections, and supporting structu \u2026 NEMA, UL, and IEC standards. Qualifications Bachelor's degree in Mechanical or Electrical Engineering required. 5+ years of experience designing and detailing custom-fabricated metal assemblies, enclosures, and related industrial components. Strong Autodesk Inventor experience or proficiency with comparable 3D CAD software. Demonstrated experience creating engineering drawings, BOMs, and technical documentation. Ability to understand complex equipment integration and interpret electrical, civil, and customer drawings. Working knowledge of ANSI, IEEE, NEMA, UL, and IEC standards. This is a remote contract opportunity for an experienced design professional to contribute specialized engineering and drafting expertise to custom equipment and fabrication projects. Originally posted on Himalayas",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/icf/jobs/substation-physical-designer-remote",
    "source": "Himalayas",
    "title": "Substation Physical Designer - REMOTE",
@@ -14821,27 +14816,6 @@
     "Packaging"
    ],
    "description": "Origins TCG, Koin Games Design, build, and balance cards for Origins TCG, with guidance from the Lead Card Designer. You'll take cards from the first concept through in-engine implementation, playtesting, and tuning. What the job is Design: create cards and mechanics that are fun, clear, and tied to theme and character. Build: implement and test your cards in-engine, using AI-assisted workflows. Balance: playtest, build decks, and help tune new and live cards. What it takes Game design experience, whether professional, academic, or personal projects Extensive experience playing TCGs or CCGs, with solid deckbuilding and card evaluation skills The ability to explain why a card design works or doesn't Some scripting, programming, or structured data experience, and comfort learning new tools Experience using AI tools to get work done, and the habit of checking their output Openness to feedback and a strong desire to learn What sets a candidate apart 1\u20132 years of professional game design, or card design on a shipped game High-level competitive play, such as top ranked ladder finishes or tournament results Unity and C# experience Proficiency with agentic development tools (Claude Code, Cursor, or similar) Experience with gameplay data or spreadsheets for balance work To apply Upload a resume and a portfolio of design work, which can include personal projects. Candidates who move forward will complete a short design test. Interview Overview: Below you'll find an outline of the interview plan for this role. Please note that while this is what we expect the process to look like; we  \u2026 igious grooming practice; sex; sexual orientation; genetic information; genetic characteristics; gender identity; gender expression; transgender status; military and veterans\u2019 status; HIV/AIDS status; physical or mental disability or medical condition unrelated to the person\u2019s ability to perform the career; or any other consideration made unlawful by federal, state or local laws, or the perception that anyone has any of those characteristics or is associated with a person who has or is perceived as having any of those characteristics. See more details on your right to work here. Note to Recruiters and Placement Agencies: We do not accept unsolicited agency resumes. Unsolicited resumes received will be considered our property and will be processed accordingly. Originally posted on Himalayas",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/aecom/jobs/senior-transportation-designer",
-   "source": "Himalayas",
-   "title": "Senior Transportation Designer",
-   "company": "AECOM",
-   "url": "https://himalayas.app/companies/aecom/jobs/senior-transportation-designer?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Industrial & Manufacturing",
-   "posted": "2026-12-22",
-   "pay": "USD 101,000-185,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [],
-   "description": "AECOM is seeking a Senior Transportation Designer to support major Design-Build transportation projects across the United States. This is an opportunity to contribute to complex highway, freeway, interchange, and roadway improvement projects while working alongside nationally recognized transportation engineers, designers, and construction professionals. In this role, you will apply your expertise in roadway geometrics, corridor and terrain modeling, earthwork analysis, and construction staging to develop practical, cost-effective design solutions for projects delivered through alternative delivery methods. You will play an important role throughout the design process, from preliminary concepts and design development through detailed roadway plans, technical reviews, and construction support. Your ability to understand construction requirements and develop designs that balance engineering standards, schedule, cost, and constructability will be especially valuable. The ideal candidate brings advanced Bentley OpenRoads Designer experience, a strong foundation in highway design, and the ability to coordinate with multidisciplinary teams in a fast-paced Design-Build environment. This position offers the opportunity to work on high-profile transportation programs nationwide, contribute to innovative project delivery approaches, and provide technical guidance to developing design staff. Key Responsibilities Develop roadway and highway designs for major Design-Build transportation projects throughout the United States, including urban freeways, rural highways, interchanges, and as \u2026 nsforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world\u2019s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM . With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. Originally posted on Himalayas",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-29"
   },
@@ -16910,6 +16884,30 @@
     "Packaging"
    ],
    "description": "Company Overview Allia Health Group (AHG) is a multi-entity healthcare organization spanning the Brello patient platform, HelloWellness, Southend Pharmacy (SEP), and Zito Care. Our product team builds the technology that connects patients, providers, and pharmacy operations across the group \u2014 from patient-facing mobile and web experiences to internal platforms that power daily operations. We're a small, high-ownership team where your work ships quickly and reaches real patients. Job Summary Allia Health Group is seeking a senior product designer to shape the end-to-end experience across our patient-facing platforms. You'll own the UI/UX design experience , each owning major product surfaces, and partner directly with product owners and engineering to take features from concept through ship. Our design workflow is not Figma-first. Ideation happens in code: we build designs and ship working prototypes using Lovable, Codex, and VS Code, so stakeholders and users react to the real thing before engineering builds it. You'll need to adapt to this workflow and be technical enough to create and use AI skills that optimize your design output. This role rewards designers who treat AI tooling as their medium, not an add-on. While owning the Design UI/UX experience overall. SCOPE OF OWNERSHIP Product UI/UX across the AHG portfolio \u2014 the Brello patient platform is the immediate priority, with surfaces across HelloWellness, pharmacy, and internal platforms over time End-to-end ownership from ideation through shipped experience: concept, information architecture, high-fidelity design, wor \u2026  in the United States without the need for current or future sponsorship. Equal Opportunity Employer Statement Allia Health Group is proud to be an Equal Opportunity Employer where we are committed to fostering a diverse and inclusive workplace. We are committed to cultivating a culture where all team members feel valued & respected. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender identity or expression, sexual orientation, national origin, genetic information, disability, age, veteran status, or any other characteristics protected by applicable law. If you have any questions or require immediate assistance or accommodations during the application or interview process, please contact us . Originally posted on Himalayas",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/ge-vernova/jobs/3d-substation-physical-designer",
+   "source": "Himalayas",
+   "title": "3D Substation Physical Designer",
+   "company": "GE Vernova",
+   "url": "https://himalayas.app/companies/ge-vernova/jobs/3d-substation-physical-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-29",
+   "pay": "USD 98,400-164,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "3D",
+    "Packaging"
+   ],
+   "description": "Job Description Summary We are looking for an experienced 3D Substation Physical Designer. A physical (primary) designer is responsible for supporting Electrical Substation Project Engineers and producing timely accurate drawing packages for complex power delivery projects & proposals. Packages include general arrangements of HVDC/AIS/FACTS substations with control buildings, plan views and elevations, equipment erection details structural / electrical details, Lightning, ground grid and foundation drawings, tray/conduit/trough drawings, duct bank drawings, and detailed bill of materials. As an experienced 3D Substation Physical Designer, you will develop 3D Models using Revit for HV Substations and generate electrical physical 2D drawings. Strong knowledge of Revit to implement GE BIM strategy and processes in line with ISO-19650 and our customers BIM requirements. Job Description Essential Responsibilities: As an experienced 3D Substation modeler, you will be involved in developing HV physical designs from the tender stages until the project hand over Develop substation drawings using working knowledge of the NEC, NESC and/or customer specifications Develop detailed substation layouts / elevations from Single Line Diagrams and basic sketches Develop detailed bills of material for substation power equipment, HV connectors, conduit / trough, and cable trays Coordinate and interface with P&C, civil and structure disciplines Complete complex drawing packages with minimal/no supervision from sketches provided by others Follow quality procedures and standard design processes Pe \u2026 ng contributions and company retirement contributions, as well as access to Fidelity resources and financial planning consultants. Other benefits include tuition assistance, adoption assistance, paid parental leave, disability benefits, life insurance, 12 paid holidays, and permissive time off. GE Vernova Inc. or its affiliates (collectively or individually, \u201c GE Vernova \u201d) sponsor certain employee benefit plans or programs GE Vernova reserves the right to terminate, amend, suspend, replace, or modify its benefit plans and programs at any time and for any reason, in its sole discretion. No individual has a vested right to any benefit under a GE Vernova welfare benefit plan or program. This document does not create a contract of employment with any individual. Originally posted on Himalayas",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-29"
   },
@@ -22509,33 +22507,6 @@
    "last_seen": "2026-12-29"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/pavago/jobs/ux-ui-designer-2370830894",
-   "source": "Himalayas",
-   "title": "UX/UI Designer",
-   "company": "Pavago",
-   "url": "https://himalayas.app/companies/pavago/jobs/ux-ui-designer-2370830894?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-19",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Adobe CC",
-    "Prototyping",
-    "Design systems",
-    "Accessibility"
-   ],
-   "description": "Job Title: UX/UI Designer Position Type: Full-Time, Remote Working Hours: U.S. client business hours (with flexibility for sprint reviews and design handoffs) About the Role Our client is seeking a UX/UI Designer to create intuitive, user-friendly, and visually engaging digital experiences across web and mobile platforms. This role is responsible for the complete design lifecycle \u2014 from user research and wireframing to high-fidelity interfaces, design systems, and developer collaboration. The ideal candidate combines strong UX thinking with polished visual design skills and understands how to balance user needs, accessibility, and business goals. You will work closely with product managers, developers, and stakeholders to design experiences that are both functional and visually compelling. This role is ideal for someone who enjoys solving user problems, iterating based on feedback, and creating seamless digital experiences that improve engagement, usability, and conversion. Responsibilities User Research & UX Analysis Conduct user interviews, usability tests, and surveys to understand user behavior and pain points \u2022 Translate research findings into personas, user journeys, workflows, and actionable design insights \u2022 Analyze product usage using tools such as Hotjar, FullStory, or Google Analytics \u2022 Identify friction points and opportunities to improve user experience Wireframing & Prototyping Create low-fidelity wireframes and high-fidelity prototypes using Figma, Adobe XD, or Sketch \u2022 Design intuitive user flows and interaction patterns \u2022 Iterate rapidly based on user feedb \u2026 s) Improved usability and user satisfaction scores \u2022 Increased task completion and reduced user friction/errors \u2022 On-time delivery of design assets for sprint cycles \u2022 Consistency between design specifications and implemented product experiences \u2022 Adoption and scalability of design systems across products \u2022 Positive stakeholder and user feedback on product usability and visual quality Interview Process Initial Phone Screen \u2022 Video Interview with Pavago Recruiter Portfolio Review + Practical Task (e.g., design a 3-screen onboarding flow) \u2022 Client Interview \u2022 Offer & Background Verification #UXDesigner #UIDesigner #ProductDesign #Figma #UserExperience #UserInterface #DesignSystems #WebDesign #MobileDesign #SaaS #RemoteWork #DigitalDesign #UXUIJobs #CreativeJobs Originally posted on Himalayas",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-29"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/pharmavise-corporation/jobs/ux-ui-designer",
    "source": "Himalayas",
    "title": "UX UI Designer",
@@ -25668,6 +25639,33 @@
    "last_seen": "2026-12-29"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/samsara/jobs/creative-director",
+   "source": "Himalayas",
+   "title": "Creative Director",
+   "company": "Samsara",
+   "url": "https://himalayas.app/companies/samsara/jobs/creative-director?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Technology & Software",
+   "posted": "2026-12-04",
+   "pay": "USD 127,960-205,650 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Adobe CC",
+    "Branding",
+    "Illustration",
+    "Motion"
+   ],
+   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara , we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About the role: Samsara is seeking a Creative Director to join our Corporate Marketing team and lead a new kind of creative organization: one where great craft and AI-native workflows are inseparable. You\u2019ll report to the Senior Director of Brand, Creative, & Content and guide the vision and execution of all creative, from large-scale integrated campaigns to channel-specific work. You\u2019ll evolve our visual brand language, identity system, photography, illustration, and video disciplines. We\u2019re looking for a creative leader who is deeply curious about AI, t \u2026 tions throughout the recruiting process. Our Commitment to Authenticity We use Tofu, a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara \u2019s Candidate Privacy Notice for more information. Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here. Originally posted on Himalayas",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/real-chemistry/jobs/21grams-creative-director-art",
    "source": "Himalayas",
    "title": "21GRAMS- Creative Director, Art",
@@ -27570,6 +27568,77 @@
    "last_seen": "2026-12-29"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/micro1/jobs/communications-design-expert",
+   "source": "Himalayas",
+   "title": "Communications & Design Expert",
+   "company": "micro1",
+   "url": "https://himalayas.app/companies/micro1/jobs/communications-design-expert?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-03",
+   "pay": "USD 240-280 / hourly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Presentations"
+   ],
+   "description": "Communications & Design Expert Remote | Contractor | $240\u2013$280 USD/hour About the role We are looking for experienced Communications, Marketing, Public Relations, and Graphic Design professionals to review AI-generated documents, spreadsheets, and presentations. You will leverage your professional expertise to evaluate messaging, content structure, visual quality, and audience relevance while providing clear, actionable feedback. Requirements At least 3 years of relevant full-time professional experience within the past 5 years. Strong professional written English. Experience creating or reviewing complex, client-facing professional deliverables. Hands-on experience shaping the messaging and structure of materials regularly produced for large audiences, multiple markets, business units, or a portfolio of clients. Relevant experience Experience creating or reviewing professional reports, briefings, presentations, or guides in one or more of the following areas: Corporate communications. Product or content marketing. Sales enablement. Public relations and public affairs. Graphic design and information design. In-house or agency design. What we offer Competitive compensation of $240\u2013$280 USD per hour. Fully remote work. Contractor-based opportunity. The opportunity to help develop and improve AI-generated professional content. You don't need experience in all the areas listed above. If your background aligns with any of these specialties, we encourage you to apply! Originally posted on Himalayas",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/aecom/jobs/senior-transportation-designer",
+   "source": "Himalayas",
+   "title": "Senior Transportation Designer",
+   "company": "AECOM",
+   "url": "https://himalayas.app/companies/aecom/jobs/senior-transportation-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Industrial & Manufacturing",
+   "posted": "2026-12-22",
+   "pay": "USD 101,000-185,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [],
+   "description": "AECOM is seeking a Senior Transportation Designer to support major Design-Build transportation projects across the United States. This is an opportunity to contribute to complex highway, freeway, interchange, and roadway improvement projects while working alongside nationally recognized transportation engineers, designers, and construction professionals. In this role, you will apply your expertise in roadway geometrics, corridor and terrain modeling, earthwork analysis, and construction staging to develop practical, cost-effective design solutions for projects delivered through alternative delivery methods. You will play an important role throughout the design process, from preliminary concepts and design development through detailed roadway plans, technical reviews, and construction support. Your ability to understand construction requirements and develop designs that balance engineering standards, schedule, cost, and constructability will be especially valuable. The ideal candidate brings advanced Bentley OpenRoads Designer experience, a strong foundation in highway design, and the ability to coordinate with multidisciplinary teams in a fast-paced Design-Build environment. This position offers the opportunity to work on high-profile transportation programs nationwide, contribute to innovative project delivery approaches, and provide technical guidance to developing design staff. Key Responsibilities Develop roadway and highway designs for major Design-Build transportation projects throughout the United States, including urban freeways, rural highways, interchanges, and as \u2026 nsforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world\u2019s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM . With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. Originally posted on Himalayas",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/pavago/jobs/ux-ui-designer-2370830894",
+   "source": "Himalayas",
+   "title": "UX/UI Designer",
+   "company": "Pavago",
+   "url": "https://himalayas.app/companies/pavago/jobs/ux-ui-designer-2370830894?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-11-19",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Adobe CC",
+    "Prototyping",
+    "Design systems",
+    "Accessibility"
+   ],
+   "description": "Job Title: UX/UI Designer Position Type: Full-Time, Remote Working Hours: U.S. client business hours (with flexibility for sprint reviews and design handoffs) About the Role Our client is seeking a UX/UI Designer to create intuitive, user-friendly, and visually engaging digital experiences across web and mobile platforms. This role is responsible for the complete design lifecycle \u2014 from user research and wireframing to high-fidelity interfaces, design systems, and developer collaboration. The ideal candidate combines strong UX thinking with polished visual design skills and understands how to balance user needs, accessibility, and business goals. You will work closely with product managers, developers, and stakeholders to design experiences that are both functional and visually compelling. This role is ideal for someone who enjoys solving user problems, iterating based on feedback, and creating seamless digital experiences that improve engagement, usability, and conversion. Responsibilities User Research & UX Analysis Conduct user interviews, usability tests, and surveys to understand user behavior and pain points \u2022 Translate research findings into personas, user journeys, workflows, and actionable design insights \u2022 Analyze product usage using tools such as Hotjar, FullStory, or Google Analytics \u2022 Identify friction points and opportunities to improve user experience Wireframing & Prototyping Create low-fidelity wireframes and high-fidelity prototypes using Figma, Adobe XD, or Sketch \u2022 Design intuitive user flows and interaction patterns \u2022 Iterate rapidly based on user feedb \u2026 s) Improved usability and user satisfaction scores \u2022 Increased task completion and reduced user friction/errors \u2022 On-time delivery of design assets for sprint cycles \u2022 Consistency between design specifications and implemented product experiences \u2022 Adoption and scalability of design systems across products \u2022 Positive stakeholder and user feedback on product usability and visual quality Interview Process Initial Phone Screen \u2022 Video Interview with Pavago Recruiter Portfolio Review + Practical Task (e.g., design a 3-screen onboarding flow) \u2022 Client Interview \u2022 Offer & Background Verification #UXDesigner #UIDesigner #ProductDesign #Figma #UserExperience #UserInterface #DesignSystems #WebDesign #MobileDesign #SaaS #RemoteWork #DigitalDesign #UXUIJobs #CreativeJobs Originally posted on Himalayas",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-29"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/sennos/jobs/digital-product-designer-contract-role",
    "source": "Himalayas",
    "title": "Digital Product Designer - Contract Role",
@@ -28473,30 +28542,6 @@
    "description": "Pay: Up to $150/hr Type: Contract Location: Remote Skills & technologies Geometry Repair Product Design Rhino Grasshopper Architecture 3D CAD Screen Recording AI Training Rhinoceros 3D NURBS Industrial Design Surface Modeling Key responsibilities Create realistic Rhino tasks: Develop professional 3D modeling challenges and document the task objectives and context. Prepare the work environment: Ensure Rhino, required models, reference drawings, plugins, and supporting assets are available before recording. Record task execution: Capture the steps involved in completing the Rhino task on your computer. Demonstrate professional modeling: Perform workflows involving NURBS surfaces, curves, solids, Boolean operations, model repairs, complex geometry, and design refinements. Document task context: Explain the intended model, source geometry, design constraints, and expected deliverable. Validate geometry: Check surface continuity, object integrity, units, tolerances, and downstream compatibility. Maintain submission quality: Ensure recordings, project files, and model outputs follow project guidelines. Your profile 3+ years of professional experience using Rhino in industrial design, product development, architecture, engineering, jewelry design, or related 3D modeling work. Strong proficiency in McNeel Rhinoceros 3D, including NURBS curves and surfaces, solids, Boolean operations, surface continuity, object organization, and geometry editing. Professional experience in commercial/industrial design, architecture, product design, mechanical design, or related creative engineering  \u2026 , reference images, plugins, and other necessary assets. A shareable professional portfolio is required, demonstrating 3D models, surface designs, industrial products, architectural geometry, or professional design packages. Strong attention to detail when evaluating geometry, surface continuity, naked edges, model tolerance, topology, and export integrity. Comfortable recording computer-based modeling workflows and managing technical project files. Reliable, self-directed, and capable of working independently in a remote contractor environment. English proficiency is not mandatory. Applicants from all language backgrounds are welcome. Previous experience with technical demonstrations, modeling tutorials, workflow documentation, or AI data training is a plus. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-26"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/ge-vernova/jobs/3d-substation-physical-designer",
-   "source": "Himalayas",
-   "title": "3D Substation Physical Designer",
-   "company": "GE Vernova",
-   "url": "https://himalayas.app/companies/ge-vernova/jobs/3d-substation-physical-designer?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-12-06",
-   "pay": "USD 98,400-164,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "3D",
-    "Packaging"
-   ],
-   "description": "Job Description Summary We are looking for an experienced 3D Substation Physical Designer. A physical (primary) designer is responsible for supporting Electrical Substation Project Engineers and producing timely accurate drawing packages for complex power delivery projects & proposals. Packages include general arrangements of HVDC/AIS/FACTS substations with control buildings, plan views and elevations, equipment erection details structural / electrical details, Lightning, ground grid and foundation drawings, tray/conduit/trough drawings, duct bank drawings, and detailed bill of materials. As an experienced 3D Substation Physical Designer, you will develop 3D Models using Revit for HV Substations and generate electrical physical 2D drawings. Strong knowledge of Revit to implement GE BIM strategy and processes in line with ISO-19650 and our customers BIM requirements. Job Description Essential Responsibilities: As an experienced 3D Substation modeler, you will be involved in developing HV physical designs from the tender stages until the project hand over Develop substation drawings using working knowledge of the NEC, NESC and/or customer specifications Develop detailed substation layouts / elevations from Single Line Diagrams and basic sketches Develop detailed bills of material for substation power equipment, HV connectors, conduit / trough, and cable trays Coordinate and interface with P&C, civil and structure disciplines Complete complex drawing packages with minimal/no supervision from sketches provided by others Follow quality procedures and standard design processes Pe \u2026 ng contributions and company retirement contributions, as well as access to Fidelity resources and financial planning consultants. Other benefits include tuition assistance, adoption assistance, paid parental leave, disability benefits, life insurance, 12 paid holidays, and permissive time off. GE Vernova Inc. or its affiliates (collectively or individually, \u201c GE Vernova \u201d) sponsor certain employee benefit plans or programs GE Vernova reserves the right to terminate, amend, suspend, replace, or modify its benefit plans and programs at any time and for any reason, in its sole discretion. No individual has a vested right to any benefit under a GE Vernova welfare benefit plan or program. This document does not create a contract of employment with any individual. Originally posted on Himalayas",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-25"
   },
   {
    "id": "Himalayas:https://himalayas.app/companies/premier-global-links/jobs/product-design-lead",
