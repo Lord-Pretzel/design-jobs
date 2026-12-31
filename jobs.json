@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:18:58+00:00",
+ "updated": "2026-12-31T22:34:58+00:00",
  "counts": {
   "Aquent": 48,
   "Company boards": 149,
@@ -1364,13 +1364,13 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Company boards:ogilvy:4757353005",
+   "id": "Company boards:ogilvy:4757364005",
    "source": "Company boards",
    "title": "2027 Ogilvy Creative Summer Internship",
    "company": "Ogilvy",
-   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
-   "city": "New York",
-   "state": "NY",
+   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
+   "city": "Chicago",
+   "state": "IL",
    "country": "",
    "workplace": "hybrid",
    "type": "Unknown",
@@ -1389,13 +1389,13 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Company boards:ogilvy:4757364005",
+   "id": "Company boards:ogilvy:4757353005",
    "source": "Company boards",
    "title": "2027 Ogilvy Creative Summer Internship",
    "company": "Ogilvy",
-   "url": "https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005",
-   "city": "Chicago",
-   "state": "IL",
+   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
+   "city": "New York",
+   "state": "NY",
    "country": "",
    "workplace": "hybrid",
    "type": "Unknown",
@@ -2056,18 +2056,18 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Company boards:stripe:8448104",
+   "id": "Company boards:stripe:8485545",
    "source": "Company boards",
    "title": "Product Designer, Revenue",
    "company": "Stripe",
-   "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+   "url": "https://stripe.com/jobs/search?gh_jid=8485545",
    "city": "",
    "state": "",
    "country": "",
    "workplace": "unknown",
    "type": "Unknown",
    "industry": "Finance & Insurance",
-   "posted": "2026-12-08",
+   "posted": "2026-12-17",
    "pay": "",
    "start": "",
    "duration": "",
@@ -2417,33 +2417,6 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Company boards:brex:8782403002",
-   "source": "Company boards",
-   "title": "Staff Brand Designer",
-   "company": "Brex",
-   "url": "https://www.brex.com/careers/8782403002?gh_jid=8782403002",
-   "city": "San Francisco",
-   "state": "CA",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Finance & Insurance",
-   "posted": "2026-09-03",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Branding",
-    "Figma",
-    "Adobe CC",
-    "Prototyping",
-    "Packaging"
-   ],
-   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do Brex is looking for a Staff brand designer to join the Design team, a cross-disciplinary group of creatives including product designers, brand designers, cont \u2026 Bonus points Motion, video, or illustration experience applied to brand systems or campaigns Experience art directing complex brand work with external creative partners Compensation The expected salary range for this role is $187,000 - $234,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-31"
-  },
-  {
    "id": "Company boards:brex:8782405002",
    "source": "Company boards",
    "title": "Staff Brand Designer",
@@ -2471,27 +2444,29 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Company boards:brex:8777953002",
+   "id": "Company boards:brex:8782403002",
    "source": "Company boards",
-   "title": "Staff Product Designer",
+   "title": "Staff Brand Designer",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8777953002?gh_jid=8777953002",
-   "city": "Seattle",
-   "state": "WA",
+   "url": "https://www.brex.com/careers/8782403002?gh_jid=8782403002",
+   "city": "San Francisco",
+   "state": "CA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
    "industry": "Finance & Insurance",
-   "posted": "2026-09-02",
+   "posted": "2026-09-03",
    "pay": "",
    "start": "",
    "duration": "",
    "tags": [
+    "Branding",
     "Figma",
-    "Packaging",
-    "Email"
+    "Adobe CC",
+    "Prototyping",
+    "Packaging"
    ],
-   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do You will work with Product and Engineering teams to successfully communicate, evolve, and execute a strong product design standard that showcases Brex as a le \u2026 ng on products in both B2B and B2C companies Experience writing/editing/contributing to documentation, training materials, and help articles to support product launches Compensation The expected salary range for this role is $240,000 - $300,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do Brex is looking for a Staff brand designer to join the Design team, a cross-disciplinary group of creatives including product designers, brand designers, cont \u2026 Bonus points Motion, video, or illustration experience applied to brand systems or campaigns Experience art directing complex brand work with external creative partners Compensation The expected salary range for this role is $187,000 - $234,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-31"
   },
@@ -2528,6 +2503,31 @@
    "url": "https://www.brex.com/careers/8777938002?gh_jid=8777938002",
    "city": "New York",
    "state": "NY",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Finance & Insurance",
+   "posted": "2026-09-02",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Packaging",
+    "Email"
+   ],
+   "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Design at Brex Design at Brex creates the experiences that make complex systems feel effortless through thoughtful, scalable design. Whether crafting interfaces, shaping product strategy, or harnessing AI to empower our users, we obsess over quality and clarity. This is a team where creativity meets high craft, and where designers grow by building for ambitious customers. What you\u2019ll do You will work with Product and Engineering teams to successfully communicate, evolve, and execute a strong product design standard that showcases Brex as a le \u2026 ng on products in both B2B and B2C companies Experience writing/editing/contributing to documentation, training materials, and help articles to support product launches Compensation The expected salary range for this role is $240,000 - $300,000. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package. Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "Company boards:brex:8777953002",
+   "source": "Company boards",
+   "title": "Staff Product Designer",
+   "company": "Brex",
+   "url": "https://www.brex.com/careers/8777953002?gh_jid=8777953002",
+   "city": "Seattle",
+   "state": "WA",
    "country": "",
    "workplace": "onsite",
    "type": "Unknown",
@@ -3020,6 +3020,32 @@
    "last_seen": "2026-12-31"
   },
   {
+   "id": "Company boards:robinhood:8469741",
+   "source": "Company boards",
+   "title": "Senior Product Designer",
+   "company": "Robinhood",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8469741?t=gh_src=&gh_jid=8469741",
+   "city": "New York",
+   "state": "NY",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Finance & Insurance",
+   "posted": "2026-12-09",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Prototyping",
+    "Design systems",
+    "Accessibility"
+   ],
+   "description": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. We're looking for an exceptional Senior Product Designer to help shape the future of our core platforms, products, and customer experiences. FinTech is one of the most complex and rapidly evolving spaces in technology, and the challenges we're tackling require deep innovation, critical thinking, and scale that don't always have strong precedents. You'll take on a highly influential role shaping vision and execution across key strategic initiatives. You'll partner with cross-functional leaders, contribute to high-impact decisions, guide complex projects from concept to completion, and mentor others on the team. This is a role for someone who leverages modern tools and cutting-edge methodologies as a core part of how they solve problems, and raises the bar for everyone around them. Th \u2026  forward to seeing your application. AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams. Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once. Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work\u2014welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-31"
+  },
+  {
    "id": "Company boards:robinhood:8469765",
    "source": "Company boards",
    "title": "Senior Product Designer",
@@ -3041,32 +3067,6 @@
     "Prototyping",
     "Accessibility",
     "Branding"
-   ],
-   "description": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. We're looking for an exceptional Senior Product Designer to help shape the future of our core platforms, products, and customer experiences. FinTech is one of the most complex and rapidly evolving spaces in technology, and the challenges we're tackling require deep innovation, critical thinking, and scale that don't always have strong precedents. You'll take on a highly influential role shaping vision and execution across key strategic initiatives. You'll partner with cross-functional leaders, contribute to high-impact decisions, guide complex projects from concept to completion, and mentor others on the team. This is a role for someone who leverages modern tools and cutting-edge methodologies as a core part of how they solve problems, and raises the bar for everyone around them. Th \u2026  forward to seeing your application. AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams. Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once. Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work\u2014welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Company boards:robinhood:8469741",
-   "source": "Company boards",
-   "title": "Senior Product Designer",
-   "company": "Robinhood",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8469741?t=gh_src=&gh_jid=8469741",
-   "city": "New York",
-   "state": "NY",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Finance & Insurance",
-   "posted": "2026-12-09",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Prototyping",
-    "Design systems",
-    "Accessibility"
    ],
    "description": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. We're looking for an exceptional Senior Product Designer to help shape the future of our core platforms, products, and customer experiences. FinTech is one of the most complex and rapidly evolving spaces in technology, and the challenges we're tackling require deep innovation, critical thinking, and scale that don't always have strong precedents. You'll take on a highly influential role shaping vision and execution across key strategic initiatives. You'll partner with cross-functional leaders, contribute to high-impact decisions, guide complex projects from concept to completion, and mentor others on the team. This is a role for someone who leverages modern tools and cutting-edge methodologies as a core part of how they solve problems, and raises the bar for everyone around them. Th \u2026  forward to seeing your application. AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams. Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once. Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work\u2014welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.",
    "first_seen": "2026-12-16",
@@ -3573,14 +3573,14 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Company boards:samsara:8358689",
+   "id": "Company boards:samsara:8358687",
    "source": "Company boards",
    "title": "Lead Product Designer",
    "company": "Samsara",
-   "url": "https://www.samsara.com/company/careers/roles/8358689?gh_jid=8358689",
+   "url": "https://www.samsara.com/company/careers/roles/8358687?gh_jid=8358687",
    "city": "",
    "state": "",
-   "country": "Canada",
+   "country": "",
    "workplace": "remote",
    "type": "Unknown",
    "industry": "Technology & Software",
@@ -3600,14 +3600,14 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Company boards:samsara:8358690",
+   "id": "Company boards:samsara:8358704",
    "source": "Company boards",
    "title": "Staff Product Designer",
    "company": "Samsara",
-   "url": "https://www.samsara.com/company/careers/roles/8358690?gh_jid=8358690",
+   "url": "https://www.samsara.com/company/careers/roles/8358704?gh_jid=8358704",
    "city": "",
    "state": "",
-   "country": "",
+   "country": "Canada",
    "workplace": "remote",
    "type": "Unknown",
    "industry": "Technology & Software",
@@ -3622,7 +3622,7 @@
     "Email",
     "Web"
    ],
-   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About this role: As a Staff Product Designer at Samsara, you will set a vision and ship work that shapes the way our customers and internal teams operate. You will partner closely with Product and Engineering leaders, set the interaction patterns and visual systems other designers build on, and build direct relationships with our most strategic customers. This is a remote role open to candidates residing in the US. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact: helping to keep the l \u2026 quire any reasonable accommodations throughout the recruiting process. Our Commitment to Authenticity We use Tofu , a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara\u2019s Candidate Privacy Notice for more information. Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here .",
+   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About this role: As a Staff Product Designer at Samsara, you will set a vision and ship work that shapes the way our customers and internal teams operate. You will partner closely with Product and Engineering leaders, set the interaction patterns and visual systems other designers build on, and build direct relationships with our most strategic customers. This is a remote role open to candidates residing in Canada. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact: helping to keep the l \u2026 quire any reasonable accommodations throughout the recruiting process. Our Commitment to Authenticity We use Tofu , a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara\u2019s Candidate Privacy Notice for more information. Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here .",
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31"
   },
@@ -4012,32 +4012,6 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Company boards:twitch:8792843002",
-   "source": "Company boards",
-   "title": "Director, Head of Creative",
-   "company": "Twitch",
-   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792843002",
-   "city": "Los Angeles",
-   "state": "CA",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Gaming",
-   "posted": "2026-09-09",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Branding",
-    "Presentations",
-    "E-commerce"
-   ],
-   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-31"
-  },
-  {
    "id": "Company boards:twitch:8792844002",
    "source": "Company boards",
    "title": "Director, Head of Creative",
@@ -4070,6 +4044,32 @@
    "company": "Twitch",
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8792309002",
    "city": "San Francisco",
+   "state": "CA",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Gaming",
+   "posted": "2026-09-09",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Branding",
+    "Presentations",
+    "E-commerce"
+   ],
+   "description": "About Us Twitch is the world\u2019s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We\u2019re about community, inside and out. You\u2019ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We\u2019re on a quest to empower live communities, so if this sounds good to you, see what we\u2019re up to on LinkedIn and X , and discover the projects we\u2019re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role As the Director, Head of Creative, you will shape and scale our global creative strategy, leading a high-performing team to deliver compelling, community-focused brand experiences. Reporting directly to the Chief Marketing Officer (CMO), you will partner with cross-functional leaders to drive innovation, optimize creative operations through scalable, AI-assisted processes, and ensure consistent, high-quality brand representation across global markets. This role requires a data-driven approach to strategy, a passion for fostering an inclusive team culture, and the ability to champion creative initiatives that raise the quality bar, while resonating with our diverse community of streamers and viewers. You can work from San Francisco, CA; Los Angeles, CA; Irvine, CA; Seattle, WA; or New York, NY. You Will: Lead and develop: Build and mentor a high-performing creative team, fostering a culture of psychological safety, inclusivity, and  \u2026 al Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, WA, Seattle - Annually $184,500 \u2014 $249,600 USD US, CA, San Francisco - Annually $203,000 \u2014 $274,600 USD US, NY, New York - Annually $203,000 \u2014 $274,600 USD US, CA, Los Angeles - Annually $184,500 \u2014 $249,600 USD US, CA, Irvine - Annually $184,500 \u2014 $249,600 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates.",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "Company boards:twitch:8792843002",
+   "source": "Company boards",
+   "title": "Director, Head of Creative",
+   "company": "Twitch",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8792843002",
+   "city": "Los Angeles",
    "state": "CA",
    "country": "",
    "workplace": "onsite",
@@ -6872,7 +6872,7 @@
     "E-commerce",
     "Apparel"
    ],
-   "description": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns What We're Looking For Proven experience editing for ecommerce, DTC, or fashion/jewelry brands Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise) Strong sense of pacing for short-form and product-focused content Able to take raw or B-roll-heavy footag \u2026  full-time international contractor through Deel, paid monthly in USD To Apply Please fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform Please share: Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits How many short-form videos you typically edit in a full workday Your location, time zone, and the hours you can overlap with Pacific Time Please mention the word **INGENIOUSLY** and tag RMTcyLjE3OS4yMzguMTQ= when applying to show you read the job post completely (#RMTcyLjE3OS4yMzguMTQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns What We're Looking For Proven experience editing for ecommerce, DTC, or fashion/jewelry brands Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise) Strong sense of pacing for short-form and product-focused content Able to take raw or B-roll-heavy footag \u2026  full-time international contractor through Deel, paid monthly in USD To Apply Please fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform Please share: Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits How many short-form videos you typically edit in a full workday Your location, time zone, and the hours you can overlap with Pacific Time Please mention the word **INGENIOUSLY** and tag RNTIuMjM3LjE0My40OQ== when applying to show you read the job post completely (#RNTIuMjM3LjE0My40OQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-31"
   },
@@ -6899,7 +6899,7 @@
     "Email",
     "E-commerce"
    ],
-   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ployment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RMTcyLjE3OS4yMzguMTQ= when applying to show you read the job post completely (#RMTcyLjE3OS4yMzguMTQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ployment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RNTIuMjM3LjE0My40OQ== when applying to show you read the job post completely (#RNTIuMjM3LjE0My40OQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-31"
   },
@@ -10709,33 +10709,6 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/marathon-petroleum-corporation/jobs/graphic-designer-remote",
-   "source": "Himalayas",
-   "title": "Graphic Designer - Remote",
-   "company": "Marathon Petroleum Corporation",
-   "url": "https://himalayas.app/companies/marathon-petroleum-corporation/jobs/graphic-designer-remote?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-01",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Adobe CC",
-    "Branding",
-    "Illustration",
-    "Motion",
-    "Print"
-   ],
-   "description": "The Graphic Designer working in collaboration with the Senior Graphic Designer is responsible for developing and updating creative initiatives and concepts that support marketing campaigns and efforts. To be successful in this position, a Graphic Designer must be detail-oriented, have strong project, time management skills and the ability to follow directions. Responsibilities: Develop and create/edit new and existing creatives for multiple mediums such as email, web & e-commerce, social media ads (organic and paid), video editing, point of sale materials, direct mail, print ads, online advertising, billboard, newsletter, event collateral, as well as other mediums Demonstrate a proven understanding of layout, type and color and ability to take direction to create complete layouts that effectively reflects the brand standards Support photography art direction, to include stock imagery selection and custom shoot production support Create layouts while maintaining the corporate identity standards and any third-party brand standards Collaborate with corporate office and stores to ensure content quality, accuracy, timeliness, appropriateness and adherence to corporate and vendor brand guidelines Proof artwork and preflight files for release into production while maintaining an updated list of creative deadlines for multiple vendors The ability to follow and apply brand guidelines Produce final files that image properly to printer specifications and send to print vendors Maintain and develop competency and awareness in the latest design trends to provide fresh/new creatives Prepa \u2026  preferred Submission of an online or digital portfolio is required for consideration Skills: Proficient in English, both written and verbal Possess strong skills in InDesign, Photoshop, Illustrator, Adobe XD, Must have very strong illustration and type setting skills. Desired experience with e-commerce and/or Web graphic design Video, animation, Adobe After Effects, Adobe Premiere, UI/UX experience or knowledge is a plus. Knowledge of Microsoft Office: Word, Excel, PowerPoint, Adobe Creative Cloud, Google Drive, Google Docs Possess a high level of both written and oral communication skills. Positive, motivated, collaborative team player with strong organizational and time management skills Ability to prioritize work to balance multiple projects and deadlines Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/infinisource-consulting-solutions/jobs/graphic-artist-with-fbi-consulting-experience-top-secret-needed",
    "source": "Himalayas",
    "title": "Graphic Artist with FBI consulting experience (Top Secret needed)",
@@ -12740,6 +12713,33 @@
    "last_seen": "2026-12-31"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/kindwiserich/jobs/graphic-designer",
+   "source": "Himalayas",
+   "title": "Graphic Designer",
+   "company": "Kindwiserich",
+   "url": "https://himalayas.app/companies/kindwiserich/jobs/graphic-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Unknown",
+   "industry": "Media & Entertainment",
+   "posted": "2026-12-31",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Adobe CC",
+    "Accessibility",
+    "Branding",
+    "Motion"
+   ],
+   "description": "This is the Sign You\u2019ve Been Looking For Tired of designing for brands that don\u2019t reflect your values? At KindWiseRich , we\u2019re on a mission to change the narrative. Here, you\u2019ll craft visuals that spread kindness , wisdom , and financial literacy \u2014helping people live their best lives. \ud83c\udf0d About Us KindWiseRich is an international media company creating meaningful content for YouTube, Facebook, TikTok, and Instagram. \ud83c\udf0d Our team operates remotely across 12 countries - Ukraine, England, Ireland, Scotland , the USA, Canada, Brazil, Mexico, Nigeria, South Africa, Kenya and India - bringing diverse perspectives to everything we create. \ud83c\udfaf Our Mission To inspire , educate , and unite people globally with content that empowers them to grow kinder, wiser, and financially stronger. \ud83d\udc41\ufe0f Our Vision We believe the world needs more than entertainment. We\u2019re building a platform for educational content grounded in science , practicality , and accessibility . \ud83c\udfa8 The Role: Senior Graphic Designer As our Senior Graphic Designer , you\u2019ll lead visual storytelling across platforms\u2014bringing strategy, creativity, and brand cohesion into every pixel. Your work will not only look good\u2014it\u2019ll feel meaningful and move people. \ud83d\udee0\ufe0f What You\u2019ll Do Design bold, strategic visuals for social media, marketing, branding, and product assets Develop and evolve visual systems to enhance our global brand identity Collaborate with writers, editors, strategists, and motion designers to translate ideas into compelling visual narratives Use data and feedback to iterate and improve designs for engagement and clarity Mentor j \u2026  simple\u2014just one informal, virtual coffee chat. Questions may include: \u201cWhat\u2019s your favorite book?\u201d \u201cWhich social cause speaks to you most?\u201d \ud83d\udce2 Please Read Carefully This is a volunteer position\u2014unpaid for now. We\u2019re completely transparent that as we scale financially, paying our team is a top priority. If volunteering isn\u2019t possible for you, we totally understand. \ud83d\udcad Why Volunteer? Creative Independence : We\u2019ve chosen not to take investors so our mission remains pure Meaningful Impact : You\u2019re helping shape something lasting Growth + Transparency : We grow together, and rewards follow \ud83d\ude80 Ready to Join Us? Act now\u2014others are already applying. This is a rare chance to help build something truly extraordinary. Let\u2019s make the world more Kind. Wise. Rich. \u2014together. Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-31"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/ecommaster-boxhero-underwear/jobs/graphic-designer",
    "source": "Himalayas",
    "title": "Graphic Designer",
@@ -14625,6 +14625,27 @@
    ],
    "description": "Leidos Engineering has an opportunity for a Substation Structural Designer to join our fast-paced and dynamic EPC Solutions organization. As a valued team member, you can look forward to a fast paced, diverse work environment and flexible work hours/work arrangements, as well as managers who will encourage career development and growth opportunities, including: Project Management Professional (PMP) Formal Mentorship programs Developmental Leadership training Technical Upskilling Oppportunities Management opportunities As a Substation Structural Designer you will join and guide a diverse team of designers and drafters in creating structural designs, calculations, and technical drawings for substation projects, ensuring compliance with industry standards, safety regulations, and project requirements. Key responsibilities include leading design reviews, mentoring junior designers, collaborating with other disciplines, managing project timelines, and staying updated on relevant technologies to ensure the structural integrity and successful delivery of projects. Effective communication supported by a philosophy of continuous improvement and teamwork is required. Primary Responsibilities: Resource allocation for direct reports and coordination with engineering manager. Identify and resolve project issues by keeping an open line of communication between the internal project team and the client. Interact directly with clients to review and resolve technical project related issues without supervision. Collaborate with engineers/designers across disciplines and identify/resolve poten \u2026 han anyone else dares. Original Posting: December 21, 2026 For U.S. Positions: While subject to change based on business needs, Leidos reasonably anticipates that this job requisition will remain open for at least 3 days with an anticipated close date of no earlier than 3 days after the original posting date as listed above. Pay Range: Pay Range $41,500.00 - $75,200.00 The Leidos pay range for this job level is a general guideline only and not a guarantee of compensation or salary. Additional factors considered in extending an offer include (but are not limited to) responsibilities of the job, education, experience, knowledge, skills, and abilities, as well as internal equity, alignment with market data, applicable bargaining agreement (if any), or other law. Originally posted on Himalayas",
    "first_seen": "2026-12-30",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/bravas/jobs/home-experience-designer",
+   "source": "Himalayas",
+   "title": "Home Experience Designer",
+   "company": "Bravas",
+   "url": "https://himalayas.app/companies/bravas/jobs/home-experience-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-20",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [],
+   "description": "At BRAVAS, we transform homes into extraordinary living experiences. As the nation\u2019s #1 luxury technology integrator, we design and deliver premium solutions - lighting, shades, A/V, networking, home automation, and more, that make life effortless, beautiful, and connected. We partner with homeowners, architects, builders, and designers on some of the most spectacular homes in the country. And we\u2019re growing. The Role The Home Experience Designer takes the input from the sales team and turns it into a functional, profitable system to install, across the full range of Bravas solutions, audio, video, lighting, shading, networking, and security. The solutions need to be accurate and competitive in order to help the sales team close more sales. This role bridges sales and engineering, translating a client's vision into a buildable design, and embodies our six core values: collaborative, accountable, proactive, curious, passionate, and creative. Responsibilities Researches products and makes recommendations to the sales team and buyer based on functionality across AV, lighting, shading, and other home systems. Produces documents to assist the technical department with installation, including plans, drawings, and elevations. Coordinates with sales and engineering to develop solutions based on client intake information, site assessments, and sales team instructions. Partners with the Design and Sales teams to ensure the client's vision is achieved and all necessary aspects of functionality are included. Ensures requirements from other trades are specified on drawings and communicat \u2026 rk with the nation\u2019s leader in smart home integration. Collaborative culture: A fun, supportive team that celebrates wins together. Growth opportunities: Gain exposure to the luxury design/build community and grow your career in sales. Competitive perks: Base salary + bonuses, medical/dental/vision, 401(k), PTO, and more. Ready to Join BRAVAS? If you\u2019re hungry to grow, love being out in the field, and are excited about bringing luxury experiences to life, we\u2019d love to meet you. Apply today and let\u2019s make something extraordinary together. We are an equal opportunity employer that does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+   "first_seen": "2026-11-30",
    "last_seen": "2026-12-31"
   },
   {
@@ -18851,30 +18872,6 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/icf/jobs/substation-protection-control-designer-remote-9020735793",
-   "source": "Himalayas",
-   "title": "Substation Protection & Control Designer - Remote",
-   "company": "ICF",
-   "url": "https://himalayas.app/companies/icf/jobs/substation-protection-control-designer-remote-9020735793?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-24",
-   "pay": "USD 67,355-114,503 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Email"
-   ],
-   "description": "Ready to make a difference? ICF is seeking a Substation P&C Designer, to work on the design of relay and protection and control projects on high voltage substations at voltages from 12kV to 500kV under the direction of the Electrical Project Lead. We are a relentlessly client-focused group who are re-imagining, re-designing, and re-engineering the way electric utilities tackle industry problems. We're seeking passionate and innovative people who are constantly looking for ways to provide better quality engineering services for our clients. Why you will love working here: Quality of life: Flexible workplace arrangements, work-life balance Investment in you: Tuition reimbursement, access to professional development resources, 401k matching, Employee Stock Purchase Plan Investment of the community: Donation matching, volunteer opportunities And many, many more (Ask your recruiter for more details!) What you will be doing: Responsibilities include, but are not limited, to the design and preparation of the following Protection and Control Drawings: Substation Relay One Lines and Three Lines AC/DC Schematics Substation Panel Layouts Substation Wiring Diagram and Cable Schedule SCADA and Communication Diagrams Point to Point Wiring Diagrams Coordination with physical, settings, and drafting disciplines to ensure quality deliverables Interpret and incorporate vendor information into design deliverables Apply client standards related to the work Perform/ensure company\u2019s Quality assurance/Quality Control (QA/QC) processes are being followed on all design packages Continuous improveme \u2026 ndidates may require accommodation that involves the use of AI. If such an accommodation is needed, candidates are instructed to contact us in advance at . We are dedicated to providing the necessary support to ensure that all candidates have an equal opportunity to succeed. Pay Range There are multiple factors that are considered in determining final pay for a position, including, but not limited to, relevant work experience, skills, certifications and competencies that align to the specified role, geographic location, education and certifications as well as contract provisions regarding labor categories that are specific to the position. The pay range for this position based on full-time employment is: $67,355.00 - $114,503.00Nationwide Remote Office (US99) Originally posted on Himalayas",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/suppli/jobs/product-designer-7162258444",
    "source": "Himalayas",
    "title": "Product Designer",
@@ -19903,6 +19900,31 @@
     "Accessibility"
    ],
    "description": "About the role Wealthfront is looking for a Senior Staff Product Designer to help drive design for our Investing products, reporting to the Design Director for Self-Directed Investing. Building great financial products requires digging diligently into the details to address complex problems with elegant solutions. We\u2019re seeking a designer who cares deeply about all aspects of a great product experience, from strategy to pattern to pixel. Wealthfront pioneered automated investing by offering broad access to sophisticated investing strategies at a fraction of the cost of traditional financial advisers. Our mission is to build a financial system that favors people over institutions. On this team, you would be a key part of expanding the ways we help our clients build long-term wealth through saving and investing. Success in this role requires strong collaboration skills, the ability to think in scalable systems/platforms, and a high bar for craft & execution. A passion for investing or experience building consumer financial technology products is highly desirable. Growing and managing your wealth is fundamental to being able to build the life you want with the people who matter most. This is a unique opportunity to be at the center of charting the next generation of technology innovation in investing products. If this gets you excited, we want to hear from you! Design at Wealthfront Designers at Wealthfront transform complex financial technology into simple and delightful experiences. Our commitment to our clients and high bar for craft set us apart from traditional financial  \u2026 -directed brokerage account offered by Wealthfront Brokerage LLC, Member of FINRA/SIPC. Clients are responsible for evaluating their investment opportunities and risks and making investment decisions. Investment management and advisory services\u2013which are not FDIC insured\u2013are provided by Wealthfront Advisers LLC (\u201c Wealthfront Advisers\u201d), an SEC-registered investment adviser. By \u201caward-winning products\u201d, please refer to wealthfront.com for more information. References to \u201cTotal Platform Assets\u201d and \u201cFunded Clients\u201d include clients with assets in products offered by both Wealthfront Advisers and Wealthfront Brokerage. These figures are as of August 31, 2026. Wealthfront Advisers and Wealthfront Brokerage are wholly owned subsidiaries of Wealthfront Corporation. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/curinos/jobs/senior-designer-ux",
+   "source": "Himalayas",
+   "title": "Senior Designer (UX)",
+   "company": "Informa Group Plc.",
+   "url": "https://himalayas.app/companies/curinos/jobs/senior-designer-ux?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Finance & Insurance",
+   "posted": "2026-12-31",
+   "pay": "USD 140,000-150,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Prototyping",
+    "Design systems",
+    "Accessibility"
+   ],
+   "description": "Curinos empowers financial institutions to put customers at the center of every decision. Our AI-first platform transforms proprietary data, advanced analytics and deep financial services expertise into timely recommendations - delivered right where teams work. The result: confident decisions, stronger customer relationships, and lasting, profitable growth. Curinos operates under a hybrid modality and has office locations in New York, Chicago, Boston, Seattle, Chicago, and Toronto. This role is open to remote candidates based in the United States or Canada and able to travel as needed. Job Description Curinos is seeking a Senior Designer (UX) to join our growing UX chapter within the Product & Technology organization. This individual will play a critical role in shaping user experiences across our product portfolio by leading design e orts within cross-functional product teams. Working closely with Product Managers and Engineers, this designer will bring a strong user-centered mindset to complex, data-driven products - balancing strategic thinking with hands-on execution. Reporting to the Director of User Experience, this role emphasizes deep craft, collaboration, and influence, helping ensure that UX is a core driver of product quality and business impact. Responsibilities Champion user-centered design Advocate for user needs by leveraging research, data, and feedback Plan and conduct user research and usability testing (in partnership with stakeholders where applicable) Iterate on designs based on insights, product analytics, and experimentation Own and deliver high-quali \u2026 tive formats, special requirements to access our buildings or adjusted interview formats please contact us at and we\u2019ll do everything we can to help. Inclusivity at Curinos: We believe strongly in the value of diversity and creating supportive, inclusive environments where our colleagues can succeed. As such, Curinos is proud to be an Equal Opportunity Employer. We do not discriminate on the basis of race, color, ancestry, national origin, religion, or religious creed, mental or physical disability, medical condition, genetic information, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender identity, gender expression, age, marital status, military or veteran status, citizenship, or other protected characteristics. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-31"
   },
@@ -24871,6 +24893,33 @@
    "last_seen": "2026-12-31"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/marathon-petroleum-corporation/jobs/graphic-designer-remote",
+   "source": "Himalayas",
+   "title": "Graphic Designer - Remote",
+   "company": "Marathon Petroleum Corporation",
+   "url": "https://himalayas.app/companies/marathon-petroleum-corporation/jobs/graphic-designer-remote?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-11-01",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Adobe CC",
+    "Branding",
+    "Illustration",
+    "Motion",
+    "Print"
+   ],
+   "description": "The Graphic Designer working in collaboration with the Senior Graphic Designer is responsible for developing and updating creative initiatives and concepts that support marketing campaigns and efforts. To be successful in this position, a Graphic Designer must be detail-oriented, have strong project, time management skills and the ability to follow directions. Responsibilities: Develop and create/edit new and existing creatives for multiple mediums such as email, web & e-commerce, social media ads (organic and paid), video editing, point of sale materials, direct mail, print ads, online advertising, billboard, newsletter, event collateral, as well as other mediums Demonstrate a proven understanding of layout, type and color and ability to take direction to create complete layouts that effectively reflects the brand standards Support photography art direction, to include stock imagery selection and custom shoot production support Create layouts while maintaining the corporate identity standards and any third-party brand standards Collaborate with corporate office and stores to ensure content quality, accuracy, timeliness, appropriateness and adherence to corporate and vendor brand guidelines Proof artwork and preflight files for release into production while maintaining an updated list of creative deadlines for multiple vendors The ability to follow and apply brand guidelines Produce final files that image properly to printer specifications and send to print vendors Maintain and develop competency and awareness in the latest design trends to provide fresh/new creatives Prepa \u2026  preferred Submission of an online or digital portfolio is required for consideration Skills: Proficient in English, both written and verbal Possess strong skills in InDesign, Photoshop, Illustrator, Adobe XD, Must have very strong illustration and type setting skills. Desired experience with e-commerce and/or Web graphic design Video, animation, Adobe After Effects, Adobe Premiere, UI/UX experience or knowledge is a plus. Knowledge of Microsoft Office: Word, Excel, PowerPoint, Adobe Creative Cloud, Google Drive, Google Docs Possess a high level of both written and oral communication skills. Positive, motivated, collaborative team player with strong organizational and time management skills Ability to prioritize work to balance multiple projects and deadlines Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-31"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/recom/jobs/videographer-and-video-editor",
    "source": "Himalayas",
    "title": "Videographer and Video Editor",
@@ -25773,6 +25822,33 @@
    "last_seen": "2026-12-31"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/beehiiv/jobs/creative-director-u-s",
+   "source": "Himalayas",
+   "title": "Creative Director (U.S.)",
+   "company": "beehiiv",
+   "url": "https://himalayas.app/companies/beehiiv/jobs/creative-director-u-s?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-31",
+   "pay": "USD 180,000-220,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Prototyping",
+    "Branding",
+    "Motion",
+    "Email",
+    "Presentations"
+   ],
+   "description": "beehiiv is where the world's best newsletters, podcasts, and digital products are built, grown, and distributed. The platform combines email, podcast hosting, websites, community, and digital products \u2014 connected to a single audience and a single set of tools to publish, grow, and monetize. As we approach $50M in annualized revenue and continue to grow almost 100% YoY, our rapidly growing product suite and incredibly strong brand position us for the next stage of hypergrowth. To fill one of our most strategic roles, we're hiring a Creative Director to help lead our incredible brand. You'll own beehiiv 's story, personality, and how we show up end to end: from the concept, to the brief, to the final cut. That covers brand campaigns, larger creator and media partnerships, content franchises, and the tentpole moments we want to own every year. We need an exceptionally creative strategist who's always thinking about how we can make a moment our own, and who has their finger on the pulse of what's happening in culture. You still make things, but you can also easily direct a room and sell your vision. You've made campaigns people talked about, and you pair ambitious storytelling with the operating rigor an always-on growth team needs. You'll originate ideas yourself, lead a small creative team, and bring in directors, agencies, and freelancers when they add something we don't have. You'll pitch the biggest bets yourself and build alignment to make them happen. Compensation will be based on experience. Ideally, you'll have: 8+ years leading creative for ambitious brands, ideally i \u2026 here's no room for B players \u2b50: the best makes everyone better. Maniacal sense of urgency \u26a1: speed is our superpower. Say what you think with positive intent \ud83d\udcac: disagree openly and give hard feedback directly, with the intent to help someone improve. User-obsessed \ud83d\udc1d: every decision starts with one question: how does this add value for the user? Ego comes second, winning comes first \ud83c\udfc6: we're here to create the best outcome; the team comes before the individual. We'll take care of you: Competitive salary Stock options Health, dental, and vision insurance 401(k) employer match Unlimited PTO (mandatory 10 days per year minimum) Annual in-person team offsite Unlimited book budget Monthly Wellness Days (every third Friday of the month) Salary: USD 180,000 - 220,000 Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-31"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/beffio/jobs/character-art-director-stylized-mobile-na-time-zones",
    "source": "Himalayas",
    "title": "Character Art Director (Stylized / Mobile | NA Time Zones)",
@@ -26159,6 +26235,33 @@
     "Illustration",
     "Presentations",
     "Editorial"
+   ],
+   "description": "About Avalere Health United by one profound purpose: to reach EVERY PATIENT POSSIBLE . At Avalere Health , we ensure every patient is identified, treated, supported, and cared for. Equally. Our Advisory, Medical, and Marketing teams come together \u2013 powerfully and intentionally \u2013 to forge unconventional connections, building a future where healthcare is not a barrier and no patient is left behind. Achieving our mission starts with providing enriching, purpose-driven careers for our team that empower them to make a tangible impact on patient lives. We are committed to creating a culture where our employees are empowered to bring their whole selves to work and tap into the power of diverse backgrounds and skillsets to play a part in making a difference for every patient, everywhere. Our flexible approach to working allows our global teams to decide where they want to work, whether in-office or at home based on team and client need. Major city hubs in London, Manchester, Washington, D.C., and New York, and smaller offices globally, serve as collaboration hubs allowing our teams to come together when it matters. Homeworkers are equally supported, with dedicated social opportunities and resources. Our inclusive culture is at the heart of everything we do. We proudly support our employees in bringing their whole selves to work with our six Employee Network Groups \u2013 Diverse Ability, Family, Gender, LGBTQ+, Mental Health, and Race/Ethnicity. These groups provide opportunities to promote diversity, equity, and inclusion and to connect, learn, and socialise through regular meetings an \u2026 ith the option to work from anywhere across the globe two weeks each year. We provide 20 vacation days plus one personal well-being day, recognise 9 public holidays, along with gifted end-of-year holidays and an early Summer Friday finish in June, July, and August. Access free counselling through our employee assistance program and personalized health support. Our enhanced maternity, paternity, family leave, and fertility policies provide support across every stage of your family-planning journey. You can also benefit from continuous opportunities to professionally develop with on-demand training, support, and global mobility opportunities across the business. We encourage all applicants to read our candidate privacy notice before applying to Avalere Health . Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/avalere-health/jobs/associate-creative-director-art-design",
+   "source": "Himalayas",
+   "title": "Associate Creative Director, Art/Design",
+   "company": "Avalere Health",
+   "url": "https://himalayas.app/companies/avalere-health/jobs/associate-creative-director-art-design?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Healthcare & Wellness",
+   "posted": "2026-12-31",
+   "pay": "USD 150,000-170,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Branding",
+    "Motion",
+    "Print",
+    "Presentations"
    ],
    "description": "About Avalere Health United by one profound purpose: to reach EVERY PATIENT POSSIBLE . At Avalere Health , we ensure every patient is identified, treated, supported, and cared for. Equally. Our Advisory, Medical, and Marketing teams come together \u2013 powerfully and intentionally \u2013 to forge unconventional connections, building a future where healthcare is not a barrier and no patient is left behind. Achieving our mission starts with providing enriching, purpose-driven careers for our team that empower them to make a tangible impact on patient lives. We are committed to creating a culture where our employees are empowered to bring their whole selves to work and tap into the power of diverse backgrounds and skillsets to play a part in making a difference for every patient, everywhere. Our flexible approach to working allows our global teams to decide where they want to work, whether in-office or at home based on team and client need. Major city hubs in London, Manchester, Washington, D.C., and New York, and smaller offices globally, serve as collaboration hubs allowing our teams to come together when it matters. Homeworkers are equally supported, with dedicated social opportunities and resources. Our inclusive culture is at the heart of everything we do. We proudly support our employees in bringing their whole selves to work with our six Employee Network Groups \u2013 Diverse Ability, Family, Gender, LGBTQ+, Mental Health, and Race/Ethnicity. These groups provide opportunities to promote diversity, equity, and inclusion and to connect, learn, and socialise through regular meetings an \u2026 ith the option to work from anywhere across the globe two weeks each year. We provide 20 vacation days plus one personal well-being day, recognise 9 public holidays, along with gifted end-of-year holidays and an early Summer Friday finish in June, July, and August. Access free counselling through our employee assistance program and personalized health support. Our enhanced maternity, paternity, family leave, and fertility policies provide support across every stage of your family-planning journey. You can also benefit from continuous opportunities to professionally develop with on-demand training, support, and global mobility opportunities across the business. We encourage all applicants to read our candidate privacy notice before applying to Avalere Health . Originally posted on Himalayas",
    "first_seen": "2026-11-29",
@@ -26848,6 +26951,29 @@
    "last_seen": "2026-12-31"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/avalere-health/jobs/vp-brand-strategy",
+   "source": "Himalayas",
+   "title": "VP, Brand Strategy",
+   "company": "Avalere Health",
+   "url": "https://himalayas.app/companies/avalere-health/jobs/vp-brand-strategy?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Healthcare & Wellness",
+   "posted": "2026-12-31",
+   "pay": "USD 170,000-210,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Branding"
+   ],
+   "description": "About Avalere Health United by one profound purpose: to reach EVERY PATIENT POSSIBLE . At Avalere Health , we ensure every patient is identified, treated, supported, and cared for. Equally. Our Advisory, Medical, and Marketing teams come together \u2013 powerfully and intentionally \u2013 to forge unconventional connections, building a future where healthcare is not a barrier and no patient is left behind. Achieving our mission starts with providing enriching, purpose-driven careers for our team that empower them to make a tangible impact on patient lives. We are committed to creating a culture where our employees are empowered to bring their whole selves to work and tap into the power of diverse backgrounds and skillsets to play a part in making a difference for every patient, everywhere. Our flexible approach to working allows our global teams to decide where they want to work, whether in-office or at home based on team and client need. Major city hubs in London, Manchester, Washington, D.C., and New York, and smaller offices globally, serve as collaboration hubs allowing our teams to come together when it matters. Homeworkers are equally supported, with dedicated social opportunities and resources. Our inclusive culture is at the heart of everything we do. We proudly support our employees in bringing their whole selves to work with our six Employee Network Groups \u2013 Diverse Ability, Family, Gender, LGBTQ+, Mental Health, and Race/Ethnicity. These groups provide opportunities to promote diversity, equity, and inclusion and to connect, learn, and socialise through regular meetings an \u2026 ith the option to work from anywhere across the globe two weeks each year. We provide 20 vacation days plus one personal well-being day, recognise 9 public holidays, along with gifted end-of-year holidays and an early Summer Friday finish in June, July, and August. Access free counselling through our employee assistance program and personalized health support. Our enhanced maternity, paternity, family leave, and fertility policies provide support across every stage of your family-planning journey. You can also benefit from continuous opportunities to professionally develop with on-demand training, support, and global mobility opportunities across the business. We encourage all applicants to read our candidate privacy notice before applying to Avalere Health . Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-31"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/netflix/jobs/senior-creative-technologist-games-genai",
    "source": "Himalayas",
    "title": "Senior Creative Technologist, Games GenAI",
@@ -27331,51 +27457,27 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/kindwiserich/jobs/graphic-designer",
+   "id": "Himalayas:https://himalayas.app/companies/icf/jobs/substation-protection-control-designer-remote-9020735793",
    "source": "Himalayas",
-   "title": "Graphic Designer",
-   "company": "Kindwiserich",
-   "url": "https://himalayas.app/companies/kindwiserich/jobs/graphic-designer?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Unknown",
-   "industry": "Media & Entertainment",
-   "posted": "2026-11-19",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Adobe CC",
-    "Accessibility",
-    "Branding",
-    "Motion"
-   ],
-   "description": "This is the Sign You\u2019ve Been Looking For Tired of designing for brands that don\u2019t reflect your values? At KindWiseRich , we\u2019re on a mission to change the narrative. Here, you\u2019ll craft visuals that spread kindness , wisdom , and financial literacy \u2014helping people live their best lives. \ud83c\udf0d About Us KindWiseRich is an international media company creating meaningful content for YouTube, Facebook, TikTok, and Instagram. \ud83c\udf0d Our team operates remotely across 12 countries - Ukraine, England, Ireland, Scotland , the USA, Canada, Brazil, Mexico, Nigeria, South Africa, Kenya and India - bringing diverse perspectives to everything we create. \ud83c\udfaf Our Mission To inspire , educate , and unite people globally with content that empowers them to grow kinder, wiser, and financially stronger. \ud83d\udc41\ufe0f Our Vision We believe the world needs more than entertainment. We\u2019re building a platform for educational content grounded in science , practicality , and accessibility . \ud83c\udfa8 The Role: Senior Graphic Designer As our Senior Graphic Designer , you\u2019ll lead visual storytelling across platforms\u2014bringing strategy, creativity, and brand cohesion into every pixel. Your work will not only look good\u2014it\u2019ll feel meaningful and move people. \ud83d\udee0\ufe0f What You\u2019ll Do Design bold, strategic visuals for social media, marketing, branding, and product assets Develop and evolve visual systems to enhance our global brand identity Collaborate with writers, editors, strategists, and motion designers to translate ideas into compelling visual narratives Use data and feedback to iterate and improve designs for engagement and clarity Mentor j \u2026  simple\u2014just one informal, virtual coffee chat. Questions may include: \u201cWhat\u2019s your favorite book?\u201d \u201cWhich social cause speaks to you most?\u201d \ud83d\udce2 Please Read Carefully This is a volunteer position\u2014unpaid for now. We\u2019re completely transparent that as we scale financially, paying our team is a top priority. If volunteering isn\u2019t possible for you, we totally understand. \ud83d\udcad Why Volunteer? Creative Independence : We\u2019ve chosen not to take investors so our mission remains pure Meaningful Impact : You\u2019re helping shape something lasting Growth + Transparency : We grow together, and rewards follow \ud83d\ude80 Ready to Join Us? Act now\u2014others are already applying. This is a rare chance to help build something truly extraordinary. Let\u2019s make the world more Kind. Wise. Rich. \u2014together. Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/bravas/jobs/home-experience-designer",
-   "source": "Himalayas",
-   "title": "Home Experience Designer",
-   "company": "Bravas",
-   "url": "https://himalayas.app/companies/bravas/jobs/home-experience-designer?utm_source=api",
+   "title": "Substation Protection & Control Designer - Remote",
+   "company": "ICF",
+   "url": "https://himalayas.app/companies/icf/jobs/substation-protection-control-designer-remote-9020735793?utm_source=api",
    "city": "",
    "state": "",
    "country": "",
    "workplace": "remote",
    "type": "Full-time",
    "industry": "Not stated",
-   "posted": "2026-12-20",
-   "pay": "",
+   "posted": "2026-11-24",
+   "pay": "USD 67,355-114,503 / annual",
    "start": "",
    "duration": "",
-   "tags": [],
-   "description": "At BRAVAS, we transform homes into extraordinary living experiences. As the nation\u2019s #1 luxury technology integrator, we design and deliver premium solutions - lighting, shades, A/V, networking, home automation, and more, that make life effortless, beautiful, and connected. We partner with homeowners, architects, builders, and designers on some of the most spectacular homes in the country. And we\u2019re growing. The Role The Home Experience Designer takes the input from the sales team and turns it into a functional, profitable system to install, across the full range of Bravas solutions, audio, video, lighting, shading, networking, and security. The solutions need to be accurate and competitive in order to help the sales team close more sales. This role bridges sales and engineering, translating a client's vision into a buildable design, and embodies our six core values: collaborative, accountable, proactive, curious, passionate, and creative. Responsibilities Researches products and makes recommendations to the sales team and buyer based on functionality across AV, lighting, shading, and other home systems. Produces documents to assist the technical department with installation, including plans, drawings, and elevations. Coordinates with sales and engineering to develop solutions based on client intake information, site assessments, and sales team instructions. Partners with the Design and Sales teams to ensure the client's vision is achieved and all necessary aspects of functionality are included. Ensures requirements from other trades are specified on drawings and communicat \u2026 rk with the nation\u2019s leader in smart home integration. Collaborative culture: A fun, supportive team that celebrates wins together. Growth opportunities: Gain exposure to the luxury design/build community and grow your career in sales. Competitive perks: Base salary + bonuses, medical/dental/vision, 401(k), PTO, and more. Ready to Join BRAVAS? If you\u2019re hungry to grow, love being out in the field, and are excited about bringing luxury experiences to life, we\u2019d love to meet you. Apply today and let\u2019s make something extraordinary together. We are an equal opportunity employer that does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
-   "first_seen": "2026-11-30",
+   "tags": [
+    "Packaging",
+    "Email"
+   ],
+   "description": "Ready to make a difference? ICF is seeking a Substation P&C Designer, to work on the design of relay and protection and control projects on high voltage substations at voltages from 12kV to 500kV under the direction of the Electrical Project Lead. We are a relentlessly client-focused group who are re-imagining, re-designing, and re-engineering the way electric utilities tackle industry problems. We're seeking passionate and innovative people who are constantly looking for ways to provide better quality engineering services for our clients. Why you will love working here: Quality of life: Flexible workplace arrangements, work-life balance Investment in you: Tuition reimbursement, access to professional development resources, 401k matching, Employee Stock Purchase Plan Investment of the community: Donation matching, volunteer opportunities And many, many more (Ask your recruiter for more details!) What you will be doing: Responsibilities include, but are not limited, to the design and preparation of the following Protection and Control Drawings: Substation Relay One Lines and Three Lines AC/DC Schematics Substation Panel Layouts Substation Wiring Diagram and Cable Schedule SCADA and Communication Diagrams Point to Point Wiring Diagrams Coordination with physical, settings, and drafting disciplines to ensure quality deliverables Interpret and incorporate vendor information into design deliverables Apply client standards related to the work Perform/ensure company\u2019s Quality assurance/Quality Control (QA/QC) processes are being followed on all design packages Continuous improveme \u2026 ndidates may require accommodation that involves the use of AI. If such an accommodation is needed, candidates are instructed to contact us in advance at . We are dedicated to providing the necessary support to ensure that all candidates have an equal opportunity to succeed. Pay Range There are multiple factors that are considered in determining final pay for a position, including, but not limited to, relevant work experience, skills, certifications and competencies that align to the specified role, geographic location, education and certifications as well as contract provisions regarding labor categories that are specific to the position. The pay range for this position based on full-time employment is: $67,355.00 - $114,503.00Nationwide Remote Office (US99) Originally posted on Himalayas",
+   "first_seen": "2026-11-24",
    "last_seen": "2026-12-31"
   },
   {
@@ -27480,31 +27582,6 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/curinos/jobs/senior-designer-ux",
-   "source": "Himalayas",
-   "title": "Senior Designer (UX)",
-   "company": "Informa Group Plc.",
-   "url": "https://himalayas.app/companies/curinos/jobs/senior-designer-ux?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Finance & Insurance",
-   "posted": "2026-11-19",
-   "pay": "USD 140,000-150,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Prototyping",
-    "Design systems",
-    "Accessibility"
-   ],
-   "description": "Curinos empowers financial institutions to put customers at the center of every decision. Our AI-first platform transforms proprietary data, advanced analytics and deep financial services expertise into timely recommendations - delivered right where teams work. The result: confident decisions, stronger customer relationships, and lasting, profitable growth. Curinos operates under a hybrid modality and has office locations in New York, Chicago, Boston, Seattle, Chicago, and Toronto. This role is open to remote candidates based in the United States or Canada and able to travel as needed. Job Description Curinos is seeking a Senior Designer (UX) to join our growing UX chapter within the Product & Technology organization. This individual will play a critical role in shaping user experiences across our product portfolio by leading design e orts within cross-functional product teams. Working closely with Product Managers and Engineers, this designer will bring a strong user-centered mindset to complex, data-driven products - balancing strategic thinking with hands-on execution. Reporting to the Director of User Experience, this role emphasizes deep craft, collaboration, and influence, helping ensure that UX is a core driver of product quality and business impact. Responsibilities Champion user-centered design Advocate for user needs by leveraging research, data, and feedback Plan and conduct user research and usability testing (in partnership with stakeholders where applicable) Iterate on designs based on insights, product analytics, and experimentation Own and deliver high-quali \u2026 tive formats, special requirements to access our buildings or adjusted interview formats please contact us at and we\u2019ll do everything we can to help. Inclusivity at Curinos: We believe strongly in the value of diversity and creating supportive, inclusive environments where our colleagues can succeed. As such, Curinos is proud to be an Equal Opportunity Employer. We do not discriminate on the basis of race, color, ancestry, national origin, religion, or religious creed, mental or physical disability, medical condition, genetic information, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender identity, gender expression, age, marital status, military or veteran status, citizenship, or other protected characteristics. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-31"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/instacart/jobs/product-designer-ii-l4-ads-experiences",
    "source": "Himalayas",
    "title": "Product Designer II (L4) - Ads Experiences",
@@ -27585,29 +27662,6 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/avalere-health/jobs/vp-brand-strategy",
-   "source": "Himalayas",
-   "title": "VP, Brand Strategy",
-   "company": "Avalere Health",
-   "url": "https://himalayas.app/companies/avalere-health/jobs/vp-brand-strategy?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Healthcare & Wellness",
-   "posted": "2026-11-19",
-   "pay": "USD 170,000-210,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Branding"
-   ],
-   "description": "About Avalere Health United by one profound purpose: to reach EVERY PATIENT POSSIBLE . At Avalere Health , we ensure every patient is identified, treated, supported, and cared for. Equally. Our Advisory, Medical, and Marketing teams come together \u2013 powerfully and intentionally \u2013 to forge unconventional connections, building a future where healthcare is not a barrier and no patient is left behind. Achieving our mission starts with providing enriching, purpose-driven careers for our team that empower them to make a tangible impact on patient lives. We are committed to creating a culture where our employees are empowered to bring their whole selves to work and tap into the power of diverse backgrounds and skillsets to play a part in making a difference for every patient, everywhere. Our flexible approach to working allows our global teams to decide where they want to work, whether in-office or at home based on team and client need. Major city hubs in London, Manchester, Washington, D.C., and New York, and smaller offices globally, serve as collaboration hubs allowing our teams to come together when it matters. Homeworkers are equally supported, with dedicated social opportunities and resources. Our inclusive culture is at the heart of everything we do. We proudly support our employees in bringing their whole selves to work with our six Employee Network Groups \u2013 Diverse Ability, Family, Gender, LGBTQ+, Mental Health, and Race/Ethnicity. These groups provide opportunities to promote diversity, equity, and inclusion and to connect, learn, and socialise through regular meetings an \u2026 ith the option to work from anywhere across the globe two weeks each year. We provide 20 vacation days plus one personal well-being day, recognise 9 public holidays, along with gifted end-of-year holidays and an early Summer Friday finish in June, July, and August. Access free counselling through our employee assistance program and personalized health support. Our enhanced maternity, paternity, family leave, and fertility policies provide support across every stage of your family-planning journey. You can also benefit from continuous opportunities to professionally develop with on-demand training, support, and global mobility opportunities across the business. We encourage all applicants to read our candidate privacy notice before applying to Avalere Health . Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-31"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/sawhorse-productions/jobs/roblox-2d-artist-ui-artist-graphic-designer-contract",
    "source": "Himalayas",
    "title": "Roblox 2D Artist / UI Artist / Graphic Designer (Contract)",
@@ -27683,33 +27737,6 @@
    ],
    "description": "ROLE We need someone who thinks about the click before they think about the font. Someone who studies YouTube because they\u2019re fascinated by what makes people stop scrolling. Who notices when a small channel breaks through, dissects the packaging, and can explain why it worked. Your role is to turn video topics into thumbnails that make the right viewer curious enough to watch. Our clients are health professionals and experts. Your work needs to capture attention while protecting their credibility. That requires audience psychology, strong creative judgment, excellent visual taste, and the ability to use AI to bring ideas to life. Before opening a design tool, you should be asking: Who is this video for, and what do they already care about? What problem, desire, fear, or unanswered question makes this topic compelling? What should the viewer understand or feel in the first second? How do the title and thumbnail work together? Does the video deliver on the expectation we\u2019re creating? Colors, fonts, and layout serve the idea. They cannot rescue a weak one. We have existing systems, references, and frameworks. You\u2019ll use them to move efficiently, while recognizing when a concept needs a different approach. You will own thumbnail concept development and execution, contribute to title discussions, and use performance feedback to improve future work. Great packaging creates tension. It introduces a contradiction, an unexpected consequence, or a gap between what viewers believe and what they\u2019re about to discover. The viewer should understand enough to care, while feeling that somet \u2026 I image tools in your workflow and can show how you direct, refine, and finish their outputs. We care about the quality of your judgment and results, beyond familiarity with a particular tool. Ownership and speed You can develop ideas, make decisions, meet deadlines, and incorporate feedback without needing someone to art-direct every detail. THIS ROLE IS NOT A FIT IF Your portfolio is primarily general graphic design, with little relevant YouTube work. Your explanation of a thumbnail starts and ends with colors, fonts, or brand consistency. You need every concept supplied before you can begin. You accept AI outputs without critically reviewing and refining them. You resist changing a design when evidence suggests a stronger direction. Salary: $4500-6k USD/mo Originally posted on Himalayas",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/beehiiv/jobs/creative-director-u-s",
-   "source": "Himalayas",
-   "title": "Creative Director (U.S.)",
-   "company": "beehiiv",
-   "url": "https://himalayas.app/companies/beehiiv/jobs/creative-director-u-s?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-19",
-   "pay": "USD 180,000-220,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Prototyping",
-    "Branding",
-    "Motion",
-    "Email",
-    "Presentations"
-   ],
-   "description": "beehiiv is where the world's best newsletters, podcasts, and digital products are built, grown, and distributed. The platform combines email, podcast hosting, websites, community, and digital products \u2014 connected to a single audience and a single set of tools to publish, grow, and monetize. As we approach $50M in annualized revenue and continue to grow almost 100% YoY, our rapidly growing product suite and incredibly strong brand position us for the next stage of hypergrowth. To fill one of our most strategic roles, we're hiring a Creative Director to help lead our incredible brand. You'll own beehiiv 's story, personality, and how we show up end to end: from the concept, to the brief, to the final cut. That covers brand campaigns, larger creator and media partnerships, content franchises, and the tentpole moments we want to own every year. We need an exceptionally creative strategist who's always thinking about how we can make a moment our own, and who has their finger on the pulse of what's happening in culture. You still make things, but you can also easily direct a room and sell your vision. You've made campaigns people talked about, and you pair ambitious storytelling with the operating rigor an always-on growth team needs. You'll originate ideas yourself, lead a small creative team, and bring in directors, agencies, and freelancers when they add something we don't have. You'll pitch the biggest bets yourself and build alignment to make them happen. Compensation will be based on experience. Ideally, you'll have: 8+ years leading creative for ambitious brands, ideally i \u2026 here's no room for B players \u2b50: the best makes everyone better. Maniacal sense of urgency \u26a1: speed is our superpower. Say what you think with positive intent \ud83d\udcac: disagree openly and give hard feedback directly, with the intent to help someone improve. User-obsessed \ud83d\udc1d: every decision starts with one question: how does this add value for the user? Ego comes second, winning comes first \ud83c\udfc6: we're here to create the best outcome; the team comes before the individual. We'll take care of you: Competitive salary Stock options Health, dental, and vision insurance 401(k) employer match Unlimited PTO (mandatory 10 days per year minimum) Annual in-person team offsite Unlimited book budget Monthly Wellness Days (every third Friday of the month) Salary: USD 180,000 - 220,000 Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
    "last_seen": "2026-12-30"
   },
   {
@@ -27871,33 +27898,6 @@
    ],
    "description": "About Barnstorm Barnstorm is an Emmy and VES-nominated visual effects studio based in Los Angeles and with operations in Vancouver, Montreal, Atlanta, NYC and the UK. We provide photo-realistic visual effects for a variety of episodic and select sequences in feature films. We pride ourselves in our artists\u2019 talent and dedication to producing world-class visual effects. Who You Are You are an experienced Motion Graphics Artist ready to jump into an exciting studio environment with a wide variety of projects. You have a strong eye for design, typography and timing, and you are comfortable taking graphics from concept through to final delivery. You have a strong creative vision and want to contribute those skills to a growing team and company. What You\u2019ll Do Design and animate motion graphics for episodic, feature film and advertising projects, including titles, screen graphics, UI/HUD elements and infographics Take concepts from style frames and storyboards through to final animation and delivery Integrate graphics with live-action footage, working closely with the Compositing team Collaborate with Leads, Supervisors and other artists to complete assigned tasks under tight deadlines and fast turnaround times Take direction from VFX Supervisors, Leads and VFX Producers to execute clients' vision to the highest standards What You Bring 4+ years of motion graphics experience in episodic, feature film and/or advertising A demo reel showing your motion graphics work, with a breakdown of what you did on each piece Advanced knowledge of After Effects, Photoshop and Illustrator Cinema 4D or other 3D software experience preferred Nuke compositing experience is a strong plus A strong sense of design, typography, color, composition and timing An ability to work with speed and accuracy in a high volume, fast-paced environment An ability to interpret supervisor and client notes quickly and independently About This Role This is a remote based role. Note: At this time we are only accepting applications from those artists legally eligible to work in the USA, located in NY. Salary: $35 - $55 / Hour Originally posted on Himalayas",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/avalere-health/jobs/associate-creative-director-art-design",
-   "source": "Himalayas",
-   "title": "Associate Creative Director, Art/Design",
-   "company": "Avalere Health",
-   "url": "https://himalayas.app/companies/avalere-health/jobs/associate-creative-director-art-design?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Healthcare & Wellness",
-   "posted": "2026-11-19",
-   "pay": "USD 150,000-170,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Branding",
-    "Motion",
-    "Print",
-    "Presentations"
-   ],
-   "description": "About Avalere Health United by one profound purpose: to reach EVERY PATIENT POSSIBLE . At Avalere Health , we ensure every patient is identified, treated, supported, and cared for. Equally. Our Advisory, Medical, and Marketing teams come together \u2013 powerfully and intentionally \u2013 to forge unconventional connections, building a future where healthcare is not a barrier and no patient is left behind. Achieving our mission starts with providing enriching, purpose-driven careers for our team that empower them to make a tangible impact on patient lives. We are committed to creating a culture where our employees are empowered to bring their whole selves to work and tap into the power of diverse backgrounds and skillsets to play a part in making a difference for every patient, everywhere. Our flexible approach to working allows our global teams to decide where they want to work, whether in-office or at home based on team and client need. Major city hubs in London, Manchester, Washington, D.C., and New York, and smaller offices globally, serve as collaboration hubs allowing our teams to come together when it matters. Homeworkers are equally supported, with dedicated social opportunities and resources. Our inclusive culture is at the heart of everything we do. We proudly support our employees in bringing their whole selves to work with our six Employee Network Groups \u2013 Diverse Ability, Family, Gender, LGBTQ+, Mental Health, and Race/Ethnicity. These groups provide opportunities to promote diversity, equity, and inclusion and to connect, learn, and socialise through regular meetings an \u2026 ith the option to work from anywhere across the globe two weeks each year. We provide 20 vacation days plus one personal well-being day, recognise 9 public holidays, along with gifted end-of-year holidays and an early Summer Friday finish in June, July, and August. Access free counselling through our employee assistance program and personalized health support. Our enhanced maternity, paternity, family leave, and fertility policies provide support across every stage of your family-planning journey. You can also benefit from continuous opportunities to professionally develop with on-demand training, support, and global mobility opportunities across the business. We encourage all applicants to read our candidate privacy notice before applying to Avalere Health . Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
    "last_seen": "2026-12-30"
   },
   {
