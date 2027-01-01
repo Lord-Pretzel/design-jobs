@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:38:43+00:00",
+ "updated": "2027-01-01T22:38:18+00:00",
  "counts": {
   "Aquent": 46,
   "Company boards": 143,
@@ -1999,18 +1999,18 @@
    "last_seen": "2027-01-01"
   },
   {
-   "id": "Company boards:stripe:8448104",
+   "id": "Company boards:stripe:8485545",
    "source": "Company boards",
    "title": "Product Designer, Revenue",
    "company": "Stripe",
-   "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+   "url": "https://stripe.com/jobs/search?gh_jid=8485545",
    "city": "",
    "state": "",
    "country": "",
    "workplace": "unknown",
    "type": "Unknown",
    "industry": "Finance & Insurance",
-   "posted": "2026-12-08",
+   "posted": "2026-12-17",
    "pay": "",
    "start": "",
    "duration": "",
@@ -2837,6 +2837,32 @@
    "last_seen": "2027-01-01"
   },
   {
+   "id": "Company boards:robinhood:8469741",
+   "source": "Company boards",
+   "title": "Senior Product Designer",
+   "company": "Robinhood",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8469741?t=gh_src=&gh_jid=8469741",
+   "city": "New York",
+   "state": "NY",
+   "country": "",
+   "workplace": "onsite",
+   "type": "Unknown",
+   "industry": "Finance & Insurance",
+   "posted": "2026-12-09",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Prototyping",
+    "Design systems",
+    "Accessibility"
+   ],
+   "description": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. We're looking for an exceptional Senior Product Designer to help shape the future of our core platforms, products, and customer experiences. FinTech is one of the most complex and rapidly evolving spaces in technology, and the challenges we're tackling require deep innovation, critical thinking, and scale that don't always have strong precedents. You'll take on a highly influential role shaping vision and execution across key strategic initiatives. You'll partner with cross-functional leaders, contribute to high-impact decisions, guide complex projects from concept to completion, and mentor others on the team. This is a role for someone who leverages modern tools and cutting-edge methodologies as a core part of how they solve problems, and raises the bar for everyone around them. Th \u2026  forward to seeing your application. AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams. Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once. Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work\u2014welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.",
+   "first_seen": "2026-12-16",
+   "last_seen": "2027-01-01"
+  },
+  {
    "id": "Company boards:robinhood:8469765",
    "source": "Company boards",
    "title": "Senior Product Designer",
@@ -2858,32 +2884,6 @@
     "Prototyping",
     "Accessibility",
     "Branding"
-   ],
-   "description": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. We're looking for an exceptional Senior Product Designer to help shape the future of our core platforms, products, and customer experiences. FinTech is one of the most complex and rapidly evolving spaces in technology, and the challenges we're tackling require deep innovation, critical thinking, and scale that don't always have strong precedents. You'll take on a highly influential role shaping vision and execution across key strategic initiatives. You'll partner with cross-functional leaders, contribute to high-impact decisions, guide complex projects from concept to completion, and mentor others on the team. This is a role for someone who leverages modern tools and cutting-edge methodologies as a core part of how they solve problems, and raises the bar for everyone around them. Th \u2026  forward to seeing your application. AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams. Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once. Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work\u2014welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.",
-   "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "id": "Company boards:robinhood:8469741",
-   "source": "Company boards",
-   "title": "Senior Product Designer",
-   "company": "Robinhood",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8469741?t=gh_src=&gh_jid=8469741",
-   "city": "New York",
-   "state": "NY",
-   "country": "",
-   "workplace": "onsite",
-   "type": "Unknown",
-   "industry": "Finance & Insurance",
-   "posted": "2026-12-09",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Prototyping",
-    "Design systems",
-    "Accessibility"
    ],
    "description": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. We're looking for an exceptional Senior Product Designer to help shape the future of our core platforms, products, and customer experiences. FinTech is one of the most complex and rapidly evolving spaces in technology, and the challenges we're tackling require deep innovation, critical thinking, and scale that don't always have strong precedents. You'll take on a highly influential role shaping vision and execution across key strategic initiatives. You'll partner with cross-functional leaders, contribute to high-impact decisions, guide complex projects from concept to completion, and mentor others on the team. This is a role for someone who leverages modern tools and cutting-edge methodologies as a core part of how they solve problems, and raises the bar for everyone around them. Th \u2026  forward to seeing your application. AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams. Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once. Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work\u2014welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.",
    "first_seen": "2026-12-16",
@@ -6551,7 +6551,7 @@
     "E-commerce",
     "Apparel"
    ],
-   "description": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns What We're Looking For Proven experience editing for ecommerce, DTC, or fashion/jewelry brands Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise) Strong sense of pacing for short-form and product-focused content Able to take raw or B-roll-heavy footag \u2026 ged as a full-time international contractor through Deel, paid monthly in USD To Apply Please fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform Please share: Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits How many short-form videos you typically edit in a full workday Your location, time zone, and the hours you can overlap with Pacific Time Please mention the word **INGENIOUSLY** and tag RNC4xNDkuMjQ2Ljg5 when applying to show you read the job post completely (#RNC4xNDkuMjQ2Ljg5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visual direction set by the creative team Organic Social First videos optimized for TikTok and Reels featuring trends and translating our brand into culturally relevant and digestible video content Paid social creative for Meta and TikTok, including ad variations, new hooks, and fast iterations for testing, plus pulling from our video archive each week to reskin past footage into fresh creative Long-form video such as founder interviews, brand stories, and YouTube content, plus short-form cutdowns What We're Looking For Proven experience editing for ecommerce, DTC, or fashion/jewelry brands Comfortable working across formats: vertical social, square, 16:9 CTV/ads, and platform-specific specs (Meta, TikTok, YouTube, Videowise) Strong sense of pacing for short-form and product-focused content Able to take raw or B-roll-heavy footag \u2026  full-time international contractor through Deel, paid monthly in USD To Apply Please fill out our application form: https://docs.google.com/forms/d/e/1FAIpQLSc1Yn69wa7B6e-W-8Mk8OEeC9OzJYpW2snf282oafIOF2Xvgg/viewform Please share: Reel or portfolio link with examples across at least two of: PDP/product video, founder/talking-head content, campaign edits, UGC-style edits How many short-form videos you typically edit in a full workday Your location, time zone, and the hours you can overlap with Pacific Time Please mention the word **INGENIOUSLY** and tag RMTcyLjE4NC4yMTEuMTQ3 when applying to show you read the job post completely (#RMTcyLjE4NC4yMTEuMTQ3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-24",
    "last_seen": "2027-01-01"
   },
@@ -6578,7 +6578,7 @@
     "Email",
     "E-commerce"
    ],
-   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ice - Employment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RNC4xNDkuMjQ2Ljg5 when applying to show you read the job post completely (#RNC4xNDkuMjQ2Ljg5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. We\u00e2\u0080\u0099re building the system that replaces the many tools owners use to run their business. It powers everything from the restaurant\u00e2\u0080\u0099s website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically. Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it. Using Owner should feel like having a team of great operators, engineers, and marketers working for you. Our vision We\u00e2\u0080\u0099re starting by helping independent restaurants succeed online. But it\u00e2\u0080\u0099s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive. Once we nail the solution for restaurants \u00e2\u0080\u0093 we\u00e2\u0080\u0099ll scale it into every other local business type. In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age. Our traction Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com website. More importantly, we\u00e2\u0080\u0099ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees. Our team Our team is now in the low hundreds. We\u00e2\u0080\u0099ve got top talent from the  \u2026 ployment Scams Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address. We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as \"phishing\" or \u00e2\u0080\u009cspam\u00e2\u0080\u009d and do not respond. #LI-AB1 Please mention the word **DOMINATE** and tag RMTcyLjE4NC4yMTEuMTQ3 when applying to show you read the job post completely (#RMTcyLjE4NC4yMTEuMTQ3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "first_seen": "2026-12-10",
    "last_seen": "2027-01-01"
   },
@@ -7014,6 +7014,30 @@
    "last_seen": "2027-01-01"
   },
   {
+   "id": "Jobicy:172451",
+   "source": "Jobicy",
+   "title": "Product Owner",
+   "company": "Makai Labs",
+   "url": "https://jobicy.com/jobs/172451-product-owner-6",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-28",
+   "pay": "USD 120,000-130,000 / yearly",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Email"
+   ],
+   "description": "Product Owner About Makai Makai uses best-in-class AI and data to solve real-world operational and strategic challenges at scale. We help businesses with enterprise automation, human-machine teaming, product design and development, and market intelligence. Until now, people have had to learn and adapt to software. Makai creates solutions that adapt to people because technology will never be 100% accurate. People are essential for all of our human-machine teaming solutions. About the role Makai Labs is seeking a Product Owner with a strong sense of ownership, urgency, and communication. You\u2019ll play a critical role translating business strategy into actionable development work \u2014 managing product backlogs, defining clear user stories, and ensuring that engineering and design teams have what they need to execute efficiently. The ideal candidate is detail-oriented, thrives in fast-paced environments, and excels at keeping cross-functional teams aligned through crisp documentation and proactive communication. The ideal candidate will be able to Collaborate with stakeholders and Product Managers to define and prioritize product features and user stories. Write detailed specs, acceptance criteria, and documentation that remove ambiguity and guide development. Analyze and document business requirements, ensuring that technical teams understand the why behind every feature. Communicate proactively \u2014 especially through email and asynchronous channels \u2014 keeping teams aligned and informed. Identify opportunities for process improvement and efficiency across teams and workflows. Balance  \u2026 . Excellent communication and documentation skills \u2014 responsive and concise. Highly organized and proactive, with strong follow-through. Experience working cross-functionally in fast-moving or startup environments. Familiarity with Jira, Confluence, and Figma preferred. Nice-to-haves Experience with SaaS, AI, or ML Experience with product marketing and crafting go-to-market strategies Core values for Makai employees Be a flexible, innovative and creative thinker Be congenial and a team player Be self-sufficient Be self-driven with an ownership mentality Have a strong work ethic Benefits Fully remote role, Eastern time zone Opportunities to work in-person with local colleagues Generous PTO Flexible work schedule Free health insurance 401(k) matching Career growth & development opportunities",
+   "first_seen": "2026-12-28",
+   "last_seen": "2027-01-01"
+  },
+  {
    "id": "Jobicy:171613",
    "source": "Jobicy",
    "title": "Senior Product Designer",
@@ -7038,30 +7062,6 @@
    ],
    "description": "Who We Are Popl is defining a new category we call In-Person Go-To-Market. We help revenue teams turn real-world interactions \u2014 trade shows, conferences, field events, and meetings \u2014 into measurable pipeline and revenue. Our AI-native platform powers event lead capture, enrichment, and real-time CRM sync, transforming every badge scan into a high-quality, actionable lead. In a world where digital channels are saturated, we're building the infrastructure that makes in-person GTM measurable, scalable, and revenue-driving. Our mission is simple: help companies around the world turn in-person events into a measurable & scalable growth channel. About the Role We are looking for a Senior Product Designer to design across the Popl platform, from web to mobile and occasionally marketing content on our website. We are growing our in-house design team to unify and elevate the product. You will help evolve our design system, strengthen our design process, raise the bar for user experience, and be a key designer across the web and mobile products. We are looking for a senior-level IC who is excellent in Figma and comfortable designing complex, multi-step workflows in simple and intuitive ways. This role requires someone who thrives in fast-paced environments, is confident making decisions, and wants to build alongside a small design team at a pivotal stage of Popl's growth. You will inherit an already mature, feature-rich product and you will report directly to the Chief Product Officer. What You\u2019ll Do Design across web and mobile: Design across Popl\u2019s web dashboard and mobile app, own \u2026 gn or branding capability (web assets, icons, simple illustrations) Why join us? Be part of a rocket-ship startup redefining how professionals connect and grow. Work closely with experienced leaders and cross-functional teams to shape our financial strategy. Make a measurable impact in a role critical to our long-term success. Fully remote Competitive salary Meaningful equity Full insurance & benefits Unlimited PTO $150 monthly wellness credit Constant daily learning Popl is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We do not discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other protected characteristic.",
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "id": "Jobicy:172451",
-   "source": "Jobicy",
-   "title": "Product Owner",
-   "company": "Makai Labs",
-   "url": "https://jobicy.com/jobs/172451-product-owner-6",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-12-28",
-   "pay": "USD 120,000-130,000 / yearly",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Email"
-   ],
-   "description": "Product Owner About Makai Makai uses best-in-class AI and data to solve real-world operational and strategic challenges at scale. We help businesses with enterprise automation, human-machine teaming, product design and development, and market intelligence. Until now, people have had to learn and adapt to software. Makai creates solutions that adapt to people because technology will never be 100% accurate. People are essential for all of our human-machine teaming solutions. About the role Makai Labs is seeking a Product Owner with a strong sense of ownership, urgency, and communication. You\u2019ll play a critical role translating business strategy into actionable development work \u2014 managing product backlogs, defining clear user stories, and ensuring that engineering and design teams have what they need to execute efficiently. The ideal candidate is detail-oriented, thrives in fast-paced environments, and excels at keeping cross-functional teams aligned through crisp documentation and proactive communication. The ideal candidate will be able to Collaborate with stakeholders and Product Managers to define and prioritize product features and user stories. Write detailed specs, acceptance criteria, and documentation that remove ambiguity and guide development. Analyze and document business requirements, ensuring that technical teams understand the why behind every feature. Communicate proactively \u2014 especially through email and asynchronous channels \u2014 keeping teams aligned and informed. Identify opportunities for process improvement and efficiency across teams and workflows. Balance  \u2026 . Excellent communication and documentation skills \u2014 responsive and concise. Highly organized and proactive, with strong follow-through. Experience working cross-functionally in fast-moving or startup environments. Familiarity with Jira, Confluence, and Figma preferred. Nice-to-haves Experience with SaaS, AI, or ML Experience with product marketing and crafting go-to-market strategies Core values for Makai employees Be a flexible, innovative and creative thinker Be congenial and a team player Be self-sufficient Be self-driven with an ownership mentality Have a strong work ethic Benefits Fully remote role, Eastern time zone Opportunities to work in-person with local colleagues Generous PTO Flexible work schedule Free health insurance 401(k) matching Career growth & development opportunities",
-   "first_seen": "2026-12-28",
    "last_seen": "2027-01-01"
   },
   {
@@ -10408,6 +10408,33 @@
    "last_seen": "2027-01-01"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/marathon-petroleum-corporation/jobs/graphic-designer-remote",
+   "source": "Himalayas",
+   "title": "Graphic Designer - Remote",
+   "company": "Marathon Petroleum Corporation",
+   "url": "https://himalayas.app/companies/marathon-petroleum-corporation/jobs/graphic-designer-remote?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2027-01-01",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Adobe CC",
+    "Branding",
+    "Illustration",
+    "Motion",
+    "Print"
+   ],
+   "description": "The Graphic Designer working in collaboration with the Senior Graphic Designer is responsible for developing and updating creative initiatives and concepts that support marketing campaigns and efforts. To be successful in this position, a Graphic Designer must be detail-oriented, have strong project, time management skills and the ability to follow directions. Responsibilities: Develop and create/edit new and existing creatives for multiple mediums such as email, web & e-commerce, social media ads (organic and paid), video editing, point of sale materials, direct mail, print ads, online advertising, billboard, newsletter, event collateral, as well as other mediums Demonstrate a proven understanding of layout, type and color and ability to take direction to create complete layouts that effectively reflects the brand standards Support photography art direction, to include stock imagery selection and custom shoot production support Create layouts while maintaining the corporate identity standards and any third-party brand standards Collaborate with corporate office and stores to ensure content quality, accuracy, timeliness, appropriateness and adherence to corporate and vendor brand guidelines Proof artwork and preflight files for release into production while maintaining an updated list of creative deadlines for multiple vendors The ability to follow and apply brand guidelines Produce final files that image properly to printer specifications and send to print vendors Maintain and develop competency and awareness in the latest design trends to provide fresh/new creatives Prepa \u2026  preferred Submission of an online or digital portfolio is required for consideration Skills: Proficient in English, both written and verbal Possess strong skills in InDesign, Photoshop, Illustrator, Adobe XD, Must have very strong illustration and type setting skills. Desired experience with e-commerce and/or Web graphic design Video, animation, Adobe After Effects, Adobe Premiere, UI/UX experience or knowledge is a plus. Knowledge of Microsoft Office: Word, Excel, PowerPoint, Adobe Creative Cloud, Google Drive, Google Docs Possess a high level of both written and oral communication skills. Positive, motivated, collaborative team player with strong organizational and time management skills Ability to prioritize work to balance multiple projects and deadlines Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2027-01-01"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/infinisource-consulting-solutions/jobs/graphic-artist-with-fbi-consulting-experience-top-secret-needed",
    "source": "Himalayas",
    "title": "Graphic Artist with FBI consulting experience (Top Secret needed)",
@@ -10510,33 +10537,6 @@
     "Presentations"
    ],
    "description": "Grafana Labs is a remote-first, open-source powerhouse, and they are seeking a versatile visual designer and video producer. The role involves transforming complex ideas into clear, compelling stories through video and design projects, collaborating with various teams to enhance product presentation and customer understanding. Drive video & design projects Work cross-functionally with Product Marketing, Content, Design, Web, and Product to scope and develop video content, Google Slides templates and decks, infographics, event materials, and polished marketing assets Use found footage from long-form webinars to make supercuts and easily-consumable video content Design and prototype graphics that convey information in a digestible way for desktop, mobile, slides, and print Assist people who are currently creating with editing, production, and design help Enlist new creators by providing tools, templates, and resources that make it easy for anyone at Grafana to record and publish videos or create high-quality visual content Help script and storyboard projects along with subject matter experts, content and design teammates Polish existing creators output\u2014add intros, outros, audio engineering, captions, motion graphics, layout refinements, visual hierarchy improvements, and overall editing Create basic technical standards, design documentation, and brand alignment guidelines for PMM materials Help unify the planning/production/posting process for video and visual content across the PMM org Help shoot interviews and b-roll on-location Help source, coordinate with, and supervise contractors and other creators as needed Qualification Video editingVisual designStorytellingGraphic designCollaboration skillsCuriosityProblem-solving attitudeCommunication skills Required A portfolio of videos, slide decks, and visual assets that communicate technical concepts Significant experience designing high-impact and beautiful digital or marketing solutions for SaaS, B2B, or technical products Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/dcx-ph/jobs/home-based-promotional-graphic-designer-801738914",
-   "source": "Himalayas",
-   "title": "Home Based Promotional Graphic Designer",
-   "company": "DCX PH",
-   "url": "https://himalayas.app/companies/dcx-ph/jobs/home-based-promotional-graphic-designer-801738914?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-12-26",
-   "pay": "USD 30,000-35,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Motion",
-    "Adobe CC",
-    "Packaging",
-    "Illustration",
-    "Presentations"
-   ],
-   "description": "It's fun to work in a company where people truly BELIEVE in what they're doing! We're committed to bringing passion and customer focus to the business. This is a general consideration posting. The Promotional Graphic Designer position is a regularly sought after role and we will review applicants under this posting weekly to find ideal matches for clients as this position type comes open. The DCX Client Services - Home Based Promotional Graphic Designer that will work as a full-time employee for a growing business based in the United States. You will get a chance to learn new skills as well as demonstrate skills you've learned in the past. You will be responsible for closely following the instructions and processes outlined by our client. The daily tasks will vary so it will be necessary to be very flexible in this position. Other necessary characteristics of the job include having a strong attention to detail, ability to work well with co-workers, and a desire to learn new work skills. Ideal Candidates will be Demonstrable graphic design skills with a strong portfolio Able to give and receive constructive criticism A keen eye for aesthetics and details Strong attention to detail Effective time management skills and the ability to meet deadlines Role Details Industry: Promotions Work Shift: 8:00 AM - 5:00 PM CST (USA) Workdays: Monday through Friday (USA) Written and spoken English skill: Very Proficient Salary Range: 30,000-35,000 Job Responsibilities Responsible for creating virtual mockups and proofs to support sales staff. Responsible for vectorizing logos. Responsible  \u2026 most important goals by providing superior back-office services. We bring a mindset of quick response, attention to detail, and innovative ideas to all that we do for our customers. To our team members, we promise to be a company that is, first and foremost, dedicated to our employees. We aim to be a compassionate organization that looks after everyone's well-being through generous salaries, empathetic management, and growth-oriented training. We are always looking to offer perks in addition to pay, including work-from-home opportunities, travel allowances, meals, and more. We look forward to receiving your application and getting to know you better! If you like wild growth and working with happy, enthusiastic over-achievers, you'll enjoy your career with us! Originally posted on Himalayas",
    "first_seen": "2026-11-25",
    "last_seen": "2027-01-01"
   },
@@ -23793,6 +23793,33 @@
    "last_seen": "2027-01-01"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/dcx-ph/jobs/home-based-promotional-graphic-designer-801738914",
+   "source": "Himalayas",
+   "title": "Home Based Promotional Graphic Designer",
+   "company": "DCX PH",
+   "url": "https://himalayas.app/companies/dcx-ph/jobs/home-based-promotional-graphic-designer-801738914?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-12-26",
+   "pay": "USD 30,000-35,000 / annual",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Motion",
+    "Adobe CC",
+    "Packaging",
+    "Illustration",
+    "Presentations"
+   ],
+   "description": "It's fun to work in a company where people truly BELIEVE in what they're doing! We're committed to bringing passion and customer focus to the business. This is a general consideration posting. The Promotional Graphic Designer position is a regularly sought after role and we will review applicants under this posting weekly to find ideal matches for clients as this position type comes open. The DCX Client Services - Home Based Promotional Graphic Designer that will work as a full-time employee for a growing business based in the United States. You will get a chance to learn new skills as well as demonstrate skills you've learned in the past. You will be responsible for closely following the instructions and processes outlined by our client. The daily tasks will vary so it will be necessary to be very flexible in this position. Other necessary characteristics of the job include having a strong attention to detail, ability to work well with co-workers, and a desire to learn new work skills. Ideal Candidates will be Demonstrable graphic design skills with a strong portfolio Able to give and receive constructive criticism A keen eye for aesthetics and details Strong attention to detail Effective time management skills and the ability to meet deadlines Role Details Industry: Promotions Work Shift: 8:00 AM - 5:00 PM CST (USA) Workdays: Monday through Friday (USA) Written and spoken English skill: Very Proficient Salary Range: 30,000-35,000 Job Responsibilities Responsible for creating virtual mockups and proofs to support sales staff. Responsible for vectorizing logos. Responsible  \u2026 most important goals by providing superior back-office services. We bring a mindset of quick response, attention to detail, and innovative ideas to all that we do for our customers. To our team members, we promise to be a company that is, first and foremost, dedicated to our employees. We aim to be a compassionate organization that looks after everyone's well-being through generous salaries, empathetic management, and growth-oriented training. We are always looking to offer perks in addition to pay, including work-from-home opportunities, travel allowances, meals, and more. We look forward to receiving your application and getting to know you better! If you like wild growth and working with happy, enthusiastic over-achievers, you'll enjoy your career with us! Originally posted on Himalayas",
+   "first_seen": "2026-11-25",
+   "last_seen": "2027-01-01"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/alice-olivia/jobs/sr-designer-cut-sew-innovation",
    "source": "Himalayas",
    "title": "Sr. Designer, Cut & Sew Innovation",
@@ -24609,6 +24636,33 @@
     "Branding"
    ],
    "description": "The 3D Motion Graphics Artist at Negativ Design is a dynamic creative role responsible for conceptualizing and producing visually stunning motion graphics and 3D animations that bring stories to life. This position involves working collaboratively with clients and internal teams to deliver captivating visual content that aligns with strategic goals and enhances brand presence. The role combines creativity, technical expertise, and project management to deliver animations that engage and inspire audiences across various platforms. Responsibilities Creative Direction & Animation Development: Develop creative concepts and execute high-quality 3D animations and motion graphics for diverse projects. Lead brainstorming sessions to establish animation direction and visual storytelling strategies. Stay updated on animation trends and technologies to create innovative solutions. 3D Design & Motion Graphics Execution: Create 3D models, textures, and animations using industry-standard tools (e.g., Cinema 4D, Redshift). Design dynamic motion graphics and video assets for digital and broadcast platforms. Integrate 3D animations seamlessly with 2D motion graphics for cohesive visual narratives. Client Collaboration: Partner with clients to understand their vision, objectives, and brand identity for motion design projects. Present concepts, storyboards, and animations effectively, incorporating feedback to refine deliverables. Maintain clear communication with clients to ensure alignment and satisfaction throughout the project lifecycle. Project Management: Manage multiple animation proje \u2026 hift, After Effects, and Adobe Creative Suite. Portfolio showcasing innovative 3D motion graphics and animation projects. Exposure to modeling, texturing, lighting, and rendering for 3D animations. Understanding of animation principles, typography, and visual storytelling. Experience collaborating with clients and presenting creative concepts effectively. Ability to manage multiple projects and meet tight deadlines in a fast-paced environment. Strong teamwork, mentorship, and communication skills. Familiarity with emerging technologies like AR/VR and interactive 3D design is a plus. Highlights Craft compelling 3D motion graphics and animations that elevate client brands, collaborating with a talented team to deliver innovative visual content across platforms. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Himalayas:https://himalayas.app/companies/optimity-advisors/jobs/lead-digital-product-designer",
+   "source": "Himalayas",
+   "title": "Lead Digital Product Designer",
+   "company": "Optimity Advisors",
+   "url": "https://himalayas.app/companies/optimity-advisors/jobs/lead-digital-product-designer?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2027-01-01",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Figma",
+    "Adobe CC",
+    "Prototyping",
+    "Design systems",
+    "Accessibility"
+   ],
+   "description": "Position Overview We are seeking a dynamic and talented Lead Digital Product Designer who can apply expertise in user experience design, visual design, and digital strategy to create and execute design solutions that meet the client\u2019s business goals. Our ideal candidate understands how people think, operate, and interact with complex sets of data and is comfortable working with designers, developers, data analysts, and product managers to design the user experience for digital products. We are looking for someone who is competent in all aspects of the design process, bring Lean UX methods and strategic thinking into enterprise projects, and establish and grow relationships with clients. Responsibilities Engagement Delivery and Management Serving in lead capacity on large, complex projects, create user experiences and visual design strategies and solutions for projects based on business objectives and user research Serve as subject matter expert in the defined UX and brand standards and the execution of visual, interaction, and motion design Facilitate internal team communication, bridging the gap between visual design, functional development, and content Communicate the value of UX, UI, and design thinking to clients Lead client engagements from a UX perspective Lead participatory design activities, e.g., client workshops, card sorting, to understand vision, business model, and user needs and behaviors Serve as the voice of the user while meeting the needs of the client Combine UX thinking with design execution to produce usable and intuitive user interfaces Illustrate user \u2026 crum development process Experience with designing and implementing web accessibility for web and mobile If you would like to be considered for the position, please apply directly to our site using the following link: Optimity Advisors is an EEO/AA, Veteran, and People with Disabilities employer. Optimity Advisors is a specialized management consulting and advisory firm that focuses on strategy, operations and IT. Our company is comprised of professional advisors with deep domain expertise in strategy, operational transformation, business intelligence, technology and regulatory compliance. We combine industry expertise and integrated solutions to help companies enhance stakeholder value, improve operations, and address performance and risk-related challenges. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
    "last_seen": "2027-01-01"
   },
@@ -25646,29 +25700,29 @@
    "last_seen": "2027-01-01"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/community-phone/jobs/creative-director",
+   "id": "Himalayas:https://himalayas.app/companies/eversana/jobs/vp-group-creative-director-copy-pharma-ad-agency-experience-required",
    "source": "Himalayas",
-   "title": "Creative Director",
-   "company": "Community Phone",
-   "url": "https://himalayas.app/companies/community-phone/jobs/creative-director?utm_source=api",
+   "title": "VP, Group Creative Director- Copy (Pharma Ad Agency Experience Required)",
+   "company": "EVERSANA",
+   "url": "https://himalayas.app/companies/eversana/jobs/vp-group-creative-director-copy-pharma-ad-agency-experience-required?utm_source=api",
    "city": "",
    "state": "",
    "country": "",
    "workplace": "remote",
    "type": "Full-time",
    "industry": "Not stated",
-   "posted": "2026-11-19",
-   "pay": "",
+   "posted": "2026-12-13",
+   "pay": "USD 201,880-270,000 / annual",
    "start": "",
    "duration": "",
    "tags": [
     "Packaging",
-    "Branding",
-    "Motion",
+    "Print",
+    "Presentations",
     "Web",
     "Art direction"
    ],
-   "description": "About Us There are 55 million Americans over 65 living at home, and their families are anxious in ways that go far beyond \"I hope mom's alright.\" We built a phone that works out of the box, AI check-in calls that surface how she's really doing, and a family app that replaces daily dread with peace of mind. Families tell us they used to wake up with a knot in their stomach. They don't anymore. We are customer-obsessed to an unusual degree. When we had a major network outage, everyone, including recruiters, engineers, and marketers, got on the phone with customers. That's not a policy. It's just who we are. It is working, with tens of thousands of families trusting us. But most of the people who need us have never heard of us. By the end of 2027, we expect half of America's seniors will know who we are. You will be the author of what they see. This isn't about directing a campaign. It's about building a courageous, iconic household brand close to scratch, with real budget and real creative license behind you. We aren't trying to rent attention. We want the kind of organic awareness that comes from people recognizing us, remembering us, and telling each other about us. If that's what you want to spend the next few years on, we'd love to talk. What you'll own You will set our creative direction as we scale from 50% in 2027. That\u2019s millions of impressions. Super-bowl-commercial scale. You'll decide how Community Phone looks everywhere it shows up: TV, paid social, web, direct mail, the box, and our social channels. A family should recognize the same brand whether they see us at  \u2026 designed packaging and unboxing for a consumer hardware or DTC product. You've worked on eldercare, health-adjacent, or other trust-sensitive consumer brands. How we work We're a fast-growing, YC-backed company built on curiosity, a bias toward action, and a founder mindset. We'd rather ship something small and learn than debate it for a month. You'll report directly to our Cofounder who runs Revenue and Operations, and you'll have a very direct line from your work to customers who will tell you, often within the same day, whether you got it right. How to apply Send us your portfolio, including the consumer brand you're proudest of building and what happened to it in market. Tell us briefly why building a brand for this kind of customer is interesting to you. Originally posted on Himalayas",
+   "description": "WHAT DOES A VP, GROUP CREATIVE DIRECTOR DO? As the VP, Group Creative Director at EVERSANA INTOUCH, you will lead the creative vision and strategy for a group of brands, ensuring the delivery of innovative and impactful creative solutions. This role requires a visionary leader with a deep understanding of creative strategy, execution, and management, who can drive excellence and innovation in creative delivery. You will work closely with cross-functional teams, including Creative, Account, and Technology, to develop and implement creative strategies that align with business goals and client needs. The VP will also oversee the creative team, fostering a culture of creativity, collaboration, and continuous improvement. . Think AND execute. Exceptional conceptual abilities and art direction talent within a multimedia landscape. Make smart look pretty. Be curious. Must have an unquenchable thirst for knowledge \u2014 of the problem, the possible solutions and our target \u2014 in order to sculpt the big ideas that matter. Inspire. Set expectations of high work standards by exposing your teams to excellent creative in-industry, in-category or anywhere excellent creative is found. Push it. Leverage industry knowledge and creative chops to push past the safe option into compelling, uncharted territories. Push it real good. Be a leader and team player. Ability to guide creative and collaborate as part of a larger team in an ever-changing environment. Bring laughs. Leave ego. Present the vision. Eloquently explain every aspect of a creative solution and how it solves the client challenge. Thi \u2026 ia services, enterprise solutions and data analytics services for clients. We get fired up when people talk about getting\u2014and staying\u2014healthy. That\u2019s where we find our inspiration: in the very human experiences of patients, doctors, and even each other. Then, we collaborate on ways to make caring for one\u2019s health more achievable, connecting patients and physicians with the information and tools they need. We embrace diversity in backgrounds and experiences. Improving patient lives around the world is a priority, and we need people from all backgrounds and swaths of life to help build the future of the healthcare and the life sciences industry. We believe our people make all the difference in cultivating an inclusive culture that embraces our cultural beliefs. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
    "last_seen": "2027-01-01"
   },
@@ -26845,33 +26899,6 @@
    "last_seen": "2027-01-01"
   },
   {
-   "id": "Himalayas:https://himalayas.app/companies/eversana/jobs/vp-group-creative-director-copy-pharma-ad-agency-experience-required",
-   "source": "Himalayas",
-   "title": "VP, Group Creative Director- Copy (Pharma Ad Agency Experience Required)",
-   "company": "EVERSANA",
-   "url": "https://himalayas.app/companies/eversana/jobs/vp-group-creative-director-copy-pharma-ad-agency-experience-required?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-12-13",
-   "pay": "USD 201,880-270,000 / annual",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Packaging",
-    "Print",
-    "Presentations",
-    "Web",
-    "Art direction"
-   ],
-   "description": "WHAT DOES A VP, GROUP CREATIVE DIRECTOR DO? As the VP, Group Creative Director at EVERSANA INTOUCH, you will lead the creative vision and strategy for a group of brands, ensuring the delivery of innovative and impactful creative solutions. This role requires a visionary leader with a deep understanding of creative strategy, execution, and management, who can drive excellence and innovation in creative delivery. You will work closely with cross-functional teams, including Creative, Account, and Technology, to develop and implement creative strategies that align with business goals and client needs. The VP will also oversee the creative team, fostering a culture of creativity, collaboration, and continuous improvement. . Think AND execute. Exceptional conceptual abilities and art direction talent within a multimedia landscape. Make smart look pretty. Be curious. Must have an unquenchable thirst for knowledge \u2014 of the problem, the possible solutions and our target \u2014 in order to sculpt the big ideas that matter. Inspire. Set expectations of high work standards by exposing your teams to excellent creative in-industry, in-category or anywhere excellent creative is found. Push it. Leverage industry knowledge and creative chops to push past the safe option into compelling, uncharted territories. Push it real good. Be a leader and team player. Ability to guide creative and collaborate as part of a larger team in an ever-changing environment. Bring laughs. Leave ego. Present the vision. Eloquently explain every aspect of a creative solution and how it solves the client challenge. Thi \u2026 ia services, enterprise solutions and data analytics services for clients. We get fired up when people talk about getting\u2014and staying\u2014healthy. That\u2019s where we find our inspiration: in the very human experiences of patients, doctors, and even each other. Then, we collaborate on ways to make caring for one\u2019s health more achievable, connecting patients and physicians with the information and tools they need. We embrace diversity in backgrounds and experiences. Improving patient lives around the world is a priority, and we need people from all backgrounds and swaths of life to help build the future of the healthcare and the life sciences industry. We believe our people make all the difference in cultivating an inclusive culture that embraces our cultural beliefs. Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2027-01-01"
-  },
-  {
    "id": "Himalayas:https://himalayas.app/companies/cyera-com/jobs/senior-director-storytelling-brand",
    "source": "Himalayas",
    "title": "Senior Director, Storytelling & Brand",
@@ -27181,6 +27208,33 @@
    "last_seen": "2027-01-01"
   },
   {
+   "id": "Himalayas:https://himalayas.app/companies/community-phone/jobs/creative-director",
+   "source": "Himalayas",
+   "title": "Creative Director",
+   "company": "Community Phone",
+   "url": "https://himalayas.app/companies/community-phone/jobs/creative-director?utm_source=api",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "type": "Full-time",
+   "industry": "Not stated",
+   "posted": "2026-11-19",
+   "pay": "",
+   "start": "",
+   "duration": "",
+   "tags": [
+    "Packaging",
+    "Branding",
+    "Motion",
+    "Web",
+    "Art direction"
+   ],
+   "description": "About Us There are 55 million Americans over 65 living at home, and their families are anxious in ways that go far beyond \"I hope mom's alright.\" We built a phone that works out of the box, AI check-in calls that surface how she's really doing, and a family app that replaces daily dread with peace of mind. Families tell us they used to wake up with a knot in their stomach. They don't anymore. We are customer-obsessed to an unusual degree. When we had a major network outage, everyone, including recruiters, engineers, and marketers, got on the phone with customers. That's not a policy. It's just who we are. It is working, with tens of thousands of families trusting us. But most of the people who need us have never heard of us. By the end of 2027, we expect half of America's seniors will know who we are. You will be the author of what they see. This isn't about directing a campaign. It's about building a courageous, iconic household brand close to scratch, with real budget and real creative license behind you. We aren't trying to rent attention. We want the kind of organic awareness that comes from people recognizing us, remembering us, and telling each other about us. If that's what you want to spend the next few years on, we'd love to talk. What you'll own You will set our creative direction as we scale from 50% in 2027. That\u2019s millions of impressions. Super-bowl-commercial scale. You'll decide how Community Phone looks everywhere it shows up: TV, paid social, web, direct mail, the box, and our social channels. A family should recognize the same brand whether they see us at  \u2026 designed packaging and unboxing for a consumer hardware or DTC product. You've worked on eldercare, health-adjacent, or other trust-sensitive consumer brands. How we work We're a fast-growing, YC-backed company built on curiosity, a bias toward action, and a founder mindset. We'd rather ship something small and learn than debate it for a month. You'll report directly to our Cofounder who runs Revenue and Operations, and you'll have a very direct line from your work to customers who will tell you, often within the same day, whether you got it right. How to apply Send us your portfolio, including the consumer brand you're proudest of building and what happened to it in market. Tell us briefly why building a brand for this kind of customer is interesting to you. Originally posted on Himalayas",
+   "first_seen": "2026-11-29",
+   "last_seen": "2027-01-01"
+  },
+  {
    "id": "Himalayas:https://himalayas.app/companies/virtualitics/jobs/sr-product-designer",
    "source": "Himalayas",
    "title": "Sr Product Designer",
@@ -27253,33 +27307,6 @@
     "Prototyping"
    ],
    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world's largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Product Design team defines and delivers user-facing experiences across Stripe . Product Designers work closely with engineers, product managers, researchers, strategists, operations, data scientists, and marketers to shape products from early strategy through launch and iteration. You'll join the Risk team, where design shapes how businesses get started on Stripe , stay compliant, and grow with confidence. Stripe 's ability to innovate, expand globally, and serve the world's most ambitious companies depends on world-class risk management. Bu \u2026  spaces and driving clarity through design A track record of influencing cross-functional teams and product direction Preferred qualifications Thrive in environments where the opportunity spans systems, strategy, and 0-1 product thinking Enjoy turning complex systems, policies, and edge cases into elegant product experiences Are energized by ambiguous, strategic problem spaces\u2014not just well-defined execution Are an influential storyteller who can align partners around a clear point of view Can move fluidly between big-picture thinking and interaction-level craft Know how to build trust through design, especially in high-stakes or sensitive user moments Work well across disciplines and build credibility with technical, operational, and policy-oriented partners Originally posted on Himalayas",
-   "first_seen": "2026-11-29",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/optimity-advisors/jobs/lead-digital-product-designer",
-   "source": "Himalayas",
-   "title": "Lead Digital Product Designer",
-   "company": "Optimity Advisors",
-   "url": "https://himalayas.app/companies/optimity-advisors/jobs/lead-digital-product-designer?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-19",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Figma",
-    "Adobe CC",
-    "Prototyping",
-    "Design systems",
-    "Accessibility"
-   ],
-   "description": "Position Overview We are seeking a dynamic and talented Lead Digital Product Designer who can apply expertise in user experience design, visual design, and digital strategy to create and execute design solutions that meet the client\u2019s business goals. Our ideal candidate understands how people think, operate, and interact with complex sets of data and is comfortable working with designers, developers, data analysts, and product managers to design the user experience for digital products. We are looking for someone who is competent in all aspects of the design process, bring Lean UX methods and strategic thinking into enterprise projects, and establish and grow relationships with clients. Responsibilities Engagement Delivery and Management Serving in lead capacity on large, complex projects, create user experiences and visual design strategies and solutions for projects based on business objectives and user research Serve as subject matter expert in the defined UX and brand standards and the execution of visual, interaction, and motion design Facilitate internal team communication, bridging the gap between visual design, functional development, and content Communicate the value of UX, UI, and design thinking to clients Lead client engagements from a UX perspective Lead participatory design activities, e.g., client workshops, card sorting, to understand vision, business model, and user needs and behaviors Serve as the voice of the user while meeting the needs of the client Combine UX thinking with design execution to produce usable and intuitive user interfaces Illustrate user \u2026 crum development process Experience with designing and implementing web accessibility for web and mobile If you would like to be considered for the position, please apply directly to our site using the following link: Optimity Advisors is an EEO/AA, Veteran, and People with Disabilities employer. Optimity Advisors is a specialized management consulting and advisory firm that focuses on strategy, operations and IT. Our company is comprised of professional advisors with deep domain expertise in strategy, operational transformation, business intelligence, technology and regulatory compliance. We combine industry expertise and integrated solutions to help companies enhance stakeholder value, improve operations, and address performance and risk-related challenges. Originally posted on Himalayas",
    "first_seen": "2026-11-29",
    "last_seen": "2027-01-01"
   },
@@ -27444,33 +27471,6 @@
    "tags": [],
    "description": "At BRAVAS, we transform homes into extraordinary living experiences. As the nation\u2019s #1 luxury technology integrator, we design and deliver premium solutions - lighting, shades, A/V, networking, home automation, and more, that make life effortless, beautiful, and connected. We partner with homeowners, architects, builders, and designers on some of the most spectacular homes in the country. And we\u2019re growing. The Role The Home Experience Designer takes the input from the sales team and turns it into a functional, profitable system to install, across the full range of Bravas solutions, audio, video, lighting, shading, networking, and security. The solutions need to be accurate and competitive in order to help the sales team close more sales. This role bridges sales and engineering, translating a client's vision into a buildable design, and embodies our six core values: collaborative, accountable, proactive, curious, passionate, and creative. Responsibilities Researches products and makes recommendations to the sales team and buyer based on functionality across AV, lighting, shading, and other home systems. Produces documents to assist the technical department with installation, including plans, drawings, and elevations. Coordinates with sales and engineering to develop solutions based on client intake information, site assessments, and sales team instructions. Partners with the Design and Sales teams to ensure the client's vision is achieved and all necessary aspects of functionality are included. Ensures requirements from other trades are specified on drawings and communicat \u2026 rk with the nation\u2019s leader in smart home integration. Collaborative culture: A fun, supportive team that celebrates wins together. Growth opportunities: Gain exposure to the luxury design/build community and grow your career in sales. Competitive perks: Base salary + bonuses, medical/dental/vision, 401(k), PTO, and more. Ready to Join BRAVAS? If you\u2019re hungry to grow, love being out in the field, and are excited about bringing luxury experiences to life, we\u2019d love to meet you. Apply today and let\u2019s make something extraordinary together. We are an equal opportunity employer that does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Himalayas:https://himalayas.app/companies/marathon-petroleum-corporation/jobs/graphic-designer-remote",
-   "source": "Himalayas",
-   "title": "Graphic Designer - Remote",
-   "company": "Marathon Petroleum Corporation",
-   "url": "https://himalayas.app/companies/marathon-petroleum-corporation/jobs/graphic-designer-remote?utm_source=api",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "type": "Full-time",
-   "industry": "Not stated",
-   "posted": "2026-11-01",
-   "pay": "",
-   "start": "",
-   "duration": "",
-   "tags": [
-    "Adobe CC",
-    "Branding",
-    "Illustration",
-    "Motion",
-    "Print"
-   ],
-   "description": "The Graphic Designer working in collaboration with the Senior Graphic Designer is responsible for developing and updating creative initiatives and concepts that support marketing campaigns and efforts. To be successful in this position, a Graphic Designer must be detail-oriented, have strong project, time management skills and the ability to follow directions. Responsibilities: Develop and create/edit new and existing creatives for multiple mediums such as email, web & e-commerce, social media ads (organic and paid), video editing, point of sale materials, direct mail, print ads, online advertising, billboard, newsletter, event collateral, as well as other mediums Demonstrate a proven understanding of layout, type and color and ability to take direction to create complete layouts that effectively reflects the brand standards Support photography art direction, to include stock imagery selection and custom shoot production support Create layouts while maintaining the corporate identity standards and any third-party brand standards Collaborate with corporate office and stores to ensure content quality, accuracy, timeliness, appropriateness and adherence to corporate and vendor brand guidelines Proof artwork and preflight files for release into production while maintaining an updated list of creative deadlines for multiple vendors The ability to follow and apply brand guidelines Produce final files that image properly to printer specifications and send to print vendors Maintain and develop competency and awareness in the latest design trends to provide fresh/new creatives Prepa \u2026  preferred Submission of an online or digital portfolio is required for consideration Skills: Proficient in English, both written and verbal Possess strong skills in InDesign, Photoshop, Illustrator, Adobe XD, Must have very strong illustration and type setting skills. Desired experience with e-commerce and/or Web graphic design Video, animation, Adobe After Effects, Adobe Premiere, UI/UX experience or knowledge is a plus. Knowledge of Microsoft Office: Word, Excel, PowerPoint, Adobe Creative Cloud, Google Drive, Google Docs Possess a high level of both written and oral communication skills. Positive, motivated, collaborative team player with strong organizational and time management skills Ability to prioritize work to balance multiple projects and deadlines Originally posted on Himalayas",
-   "first_seen": "2026-11-25",
    "last_seen": "2026-12-31"
   },
   {
